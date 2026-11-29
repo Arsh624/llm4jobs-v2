@@ -41538,6 +41538,13 @@
 },
 "2026-11-21"
 ],
+"rescue:greenhouse:waymo:8427947": [
+{
+"note": "Requires significant engineering experience.",
+"senior": true
+},
+"2026-11-29"
+],
 "rescue:greenhouse:wonderschool:7792214003": [
 {
 "note": "Requires leadership and extensive experience.",
@@ -82788,6 +82795,16 @@
 },
 "2026-11-18"
 ],
+"workday:salesforce:JR368439|v3|73908d": [
+{
+"chance": 3,
+"level": "mid",
+"min_years": 2,
+"note": "Requires 2+ years of applied machine learning experience.",
+"us_ok": true
+},
+"2026-11-29"
+],
 "workday:salesforce:JR368548-1|v3|73908d": [
 {
 "chance": 2,
@@ -84543,7 +84560,7 @@
 "Block": {
 "alerted": false,
 "streak": 0,
-"typical": 183
+"typical": 184
 },
 "Boku": {
 "alerted": false,
@@ -85123,7 +85140,7 @@
 "ElevenLabs": {
 "alerted": false,
 "streak": 0,
-"typical": 109
+"typical": 108
 },
 "EliseAI": {
 "alerted": false,
@@ -86104,7 +86121,7 @@
 "Mastercard": {
 "alerted": false,
 "streak": 0,
-"typical": 37
+"typical": 36
 },
 "MatX": {
 "alerted": false,
@@ -86485,7 +86502,7 @@
 "Offstream": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 841,
+"streak": 842,
 "typical": 1
 },
 "Oklo": {
@@ -86516,7 +86533,7 @@
 "One Medical": {
 "alerted": false,
 "streak": 0,
-"typical": 372
+"typical": 373
 },
 "OneSchema": {
 "alerted": false,
@@ -86931,7 +86948,7 @@
 "Quip": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 624,
+"streak": 625,
 "typical": 5
 },
 "Quora": {
@@ -87172,7 +87189,7 @@
 "Salesforce": {
 "alerted": false,
 "streak": 0,
-"typical": 61
+"typical": 62
 },
 "Salient": {
 "alerted": false,
@@ -87272,7 +87289,7 @@
 "Shield AI": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~39)",
-"streak": 809,
+"streak": 810,
 "typical": 39
 },
 "Short Story": {
@@ -87558,7 +87575,7 @@
 "Synopsys": {
 "alerted": false,
 "streak": 0,
-"typical": 777
+"typical": 774
 },
 "T-Mobile": {
 "alerted": false,
@@ -87948,7 +87965,7 @@
 "Wells Fargo": {
 "alerted": false,
 "streak": 0,
-"typical": 62
+"typical": 64
 },
 "Wingspan": {
 "alerted": false,
@@ -101133,6 +101150,7 @@
 "greenhouse:block:5493825008": "2026-11-24",
 "greenhouse:block:5494600008": "2026-11-25",
 "greenhouse:block:5494606008": "2026-11-25",
+"greenhouse:block:5495678008": "2026-11-29",
 "greenhouse:boku:6226598004": "2026-11-23",
 "greenhouse:boku:6231904004": "2026-10-30",
 "greenhouse:boku:6238366004": "2026-10-30",
@@ -109685,6 +109703,7 @@
 "greenhouse:waymo:8407651": "2026-11-21",
 "greenhouse:waymo:8415223": "2026-11-25",
 "greenhouse:waymo:8422771": "2026-11-28",
+"greenhouse:waymo:8427947": "2026-11-29",
 "greenhouse:wehrtyou:1229082": "2026-10-30",
 "greenhouse:wehrtyou:7326870": "2026-11-19",
 "greenhouse:wehrtyou:8324911": "2026-10-29",
@@ -141025,6 +141044,7 @@
 "workday:salesforce:JR368433-1": "2026-11-19",
 "workday:salesforce:JR368437": "2026-11-18",
 "workday:salesforce:JR368438": "2026-11-18",
+"workday:salesforce:JR368439": "2026-11-29",
 "workday:salesforce:JR368441": "2026-11-15",
 "workday:salesforce:JR368442": "2026-11-16",
 "workday:salesforce:JR368443-1": "2026-11-23",
@@ -151431,6 +151451,7 @@
 "salesforce|global integrated campaigns analyst": "2026-11-25",
 "salesforce|gtm strategy and operations associate analyst": "2026-11-17",
 "salesforce|gtm strategy operations associate salesforce security practice": "2026-11-21",
+"salesforce|machine learning engineer mts": "2026-11-29",
 "salesforce|renewals innovation analyst emerging talent": "2026-11-18",
 "salesforce|research scientist salesforce ai research": "2026-10-22",
 "salesforce|security governance engineer secure build change": "2026-11-02",
@@ -152031,9 +152052,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 4,
+"calls": 6,
 "date": "2026-11-29",
-"usd": 0.00028
+"usd": 0.000606
 },
 "years": {
 "amazon:10583340": [
