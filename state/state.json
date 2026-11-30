@@ -9240,6 +9240,16 @@
 },
 "2026-11-23"
 ],
+"ashby:perplexity:a095d600-f2a8-456b-bfc5-a6767be0a90b|v3|73908d": [
+{
+"chance": 4,
+"level": "mid",
+"min_years": 2,
+"note": "Requires significant experience in specific AI areas.",
+"us_ok": true
+},
+"2026-11-30"
+],
 "ashby:perplexity:c23c4d82-3c53-432b-8a00-2e400ccdf3ea|v3|73908d": [
 {
 "chance": 8,
@@ -9280,6 +9290,16 @@
 },
 "2026-10-22"
 ],
+"ashby:perplexity:db7270c8-3eeb-45aa-b759-b65b9638c4a0|v3|73908d": [
+{
+"chance": 8,
+"level": "entry",
+"min_years": null,
+"note": "Targets early-career engineers; new grads welcome.",
+"us_ok": true
+},
+"2026-11-30"
+],
 "ashby:perplexity:e916f0c8-5a31-4bb6-b4e3-7c4a64b95fda|v3|73908d": [
 {
 "chance": 2,
@@ -9289,6 +9309,16 @@
 "us_ok": true
 },
 "2026-11-13"
+],
+"ashby:perplexity:ec527647-fa98-4a40-bd7b-531daceab188|v3|73908d": [
+{
+"chance": 2,
+"level": "mid",
+"min_years": 2,
+"note": "Requires 2+ years of experience in distributed systems.",
+"us_ok": true
+},
+"2026-11-30"
 ],
 "ashby:phantom:0c422449-5b05-41ee-a000-0d5c04f78bea|v3|73908d": [
 {
@@ -27272,6 +27302,13 @@
 "senior": true
 },
 "2026-11-19"
+],
+"rescue:ashby:perplexity:9f00b1f1-f32c-40ec-a513-bed3a3c6da8d": [
+{
+"note": "Requires significant experience and leadership skills.",
+"senior": true
+},
+"2026-11-30"
 ],
 "rescue:ashby:perplexity:a2c00e70-8d38-441a-8633-ff1dbfbc94ee": [
 {
@@ -65507,6 +65544,13 @@
 },
 "2026-11-26"
 ],
+"rescue:workday:nttlimited:R-151460": [
+{
+"note": "Requires seasoned level experience.",
+"senior": true
+},
+"2026-11-30"
+],
 "rescue:workday:nttlimited:R-151645": [
 {
 "note": "Requires significant experience in leadership roles.",
@@ -84293,7 +84337,7 @@
 "Agoda": {
 "alerted": false,
 "streak": 0,
-"typical": 324
+"typical": 325
 },
 "Ai2": {
 "alerted": false,
@@ -85133,7 +85177,7 @@
 "Databricks": {
 "alerted": false,
 "streak": 0,
-"typical": 887
+"typical": 888
 },
 "Datafold": {
 "alerted": false,
@@ -85443,7 +85487,7 @@
 "Figma": {
 "alerted": false,
 "streak": 0,
-"typical": 140
+"typical": 138
 },
 "Figure AI": {
 "alerted": false,
@@ -85694,7 +85738,7 @@
 "HPE / Juniper Networks": {
 "alerted": false,
 "streak": 0,
-"typical": 70
+"typical": 72
 },
 "HUD": {
 "alerted": false,
@@ -85739,7 +85783,7 @@
 "Harvey": {
 "alerted": false,
 "streak": 0,
-"typical": 387
+"typical": 386
 },
 "Headlands Technologies": {
 "alerted": false,
@@ -85944,7 +85988,7 @@
 "Intuit": {
 "alerted": false,
 "streak": 0,
-"typical": 600
+"typical": 599
 },
 "Invert": {
 "alerted": false,
@@ -86309,7 +86353,7 @@
 "Medtronic": {
 "alerted": false,
 "streak": 0,
-"typical": 1
+"typical": 2
 },
 "Mercor": {
 "alerted": false,
@@ -86479,7 +86523,7 @@
 "NTT DATA": {
 "alerted": false,
 "streak": 0,
-"typical": 54
+"typical": 57
 },
 "NVIDIA": {
 "alerted": false,
@@ -86550,7 +86594,7 @@
 "New Relic": {
 "alerted": false,
 "streak": 0,
-"typical": 41
+"typical": 42
 },
 "NewsBreak": {
 "alerted": false,
@@ -86660,7 +86704,7 @@
 "Offstream": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 861,
+"streak": 862,
 "typical": 1
 },
 "Oklo": {
@@ -86706,7 +86750,7 @@
 "OpenAI": {
 "alerted": false,
 "streak": 0,
-"typical": 877
+"typical": 875
 },
 "OpenEvidence": {
 "alerted": false,
@@ -86911,7 +86955,7 @@
 "Pindrop": {
 "alerted": false,
 "streak": 0,
-"typical": 20
+"typical": 19
 },
 "Pinecone": {
 "alerted": false,
@@ -87106,7 +87150,7 @@
 "Quip": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 644,
+"streak": 645,
 "typical": 5
 },
 "Quora": {
@@ -87287,7 +87331,7 @@
 "Rocket Lab": {
 "alerted": false,
 "streak": 0,
-"typical": 554
+"typical": 555
 },
 "Rocket Lawyer": {
 "alerted": false,
@@ -87347,7 +87391,7 @@
 "Salesforce": {
 "alerted": false,
 "streak": 0,
-"typical": 64
+"typical": 66
 },
 "Salient": {
 "alerted": false,
@@ -87447,7 +87491,7 @@
 "Shield AI": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~39)",
-"streak": 829,
+"streak": 830,
 "typical": 39
 },
 "Short Story": {
@@ -87483,7 +87527,7 @@
 "SimplifyJobs (new grad list)": {
 "alerted": false,
 "streak": 0,
-"typical": 3166
+"typical": 3164
 },
 "SimplyInsured": {
 "alerted": false,
@@ -87583,7 +87627,7 @@
 "Sony Interactive (PlayStation)": {
 "alerted": false,
 "streak": 0,
-"typical": 209
+"typical": 208
 },
 "Sourcegraph": {
 "alerted": false,
@@ -87733,7 +87777,7 @@
 "Synopsys": {
 "alerted": false,
 "streak": 0,
-"typical": 774
+"typical": 777
 },
 "T-Mobile": {
 "alerted": false,
@@ -88123,7 +88167,7 @@
 "Wells Fargo": {
 "alerted": false,
 "streak": 0,
-"typical": 69
+"typical": 68
 },
 "Wingspan": {
 "alerted": false,
@@ -92960,6 +93004,7 @@
 "ashby:perplexity:179dfb70-1190-4e92-9f9a-a63218d36ca4": "2026-11-21",
 "ashby:perplexity:190962f1-a955-4690-8025-6943dcbf063c": "2026-11-13",
 "ashby:perplexity:27dd2e43-e2b0-48e8-a339-b2842b4c3298": "2026-10-30",
+"ashby:perplexity:27fd5ab3-472e-42c8-b7b0-2526d42507a5": "2026-11-30",
 "ashby:perplexity:2a5aa5f6-596b-45c3-84db-ac0b96363f93": "2026-10-24",
 "ashby:perplexity:2cfb391c-eaa4-4a97-83da-18ca275d50a5": "2026-11-17",
 "ashby:perplexity:2d510148-8cce-4b67-be25-5784106bbff4": "2026-10-31",
@@ -92989,6 +93034,7 @@
 "ashby:perplexity:94e1b3a4-c773-4ee8-982a-ac9be04fbca8": "2026-10-23",
 "ashby:perplexity:9dfec7e8-33eb-490a-af21-263602426826": "2026-11-26",
 "ashby:perplexity:9e738c21-f2ab-49d7-b545-b519bb2cf8ae": "2026-11-23",
+"ashby:perplexity:9f00b1f1-f32c-40ec-a513-bed3a3c6da8d": "2026-11-30",
 "ashby:perplexity:9f9f7f1a-df07-4b40-8e2b-bcf453af6c85": "2026-11-26",
 "ashby:perplexity:9ffca709-f4e1-40e7-81bf-270ff73c7a50": "2026-11-05",
 "ashby:perplexity:a2c00e70-8d38-441a-8633-ff1dbfbc94ee": "2026-11-24",
@@ -102552,6 +102598,7 @@
 "greenhouse:databricks:8805589002": "2026-10-27",
 "greenhouse:databricks:8807797002": "2026-11-03",
 "greenhouse:databricks:8811059002": "2026-11-07",
+"greenhouse:databricks:8811715002": "2026-11-30",
 "greenhouse:databricks:8821955002": "2026-10-21",
 "greenhouse:databricks:8823788002": "2026-11-05",
 "greenhouse:databricks:8824166002": "2026-10-20",
@@ -105360,6 +105407,7 @@
 "greenhouse:neuralink:8211097003": "2026-11-20",
 "greenhouse:neuralink:8214394003": "2026-11-23",
 "greenhouse:newrelic:5392424008": "2026-11-26",
+"greenhouse:newrelic:5395056008": "2026-11-30",
 "greenhouse:newrelic:5407547008": "2026-11-13",
 "greenhouse:newrelic:5417516008": "2026-11-05",
 "greenhouse:newrelic:5430127008": "2026-10-22",
@@ -107836,6 +107884,7 @@
 "greenhouse:rocketlab:8217151003": "2026-11-25",
 "greenhouse:rocketlab:8217215003": "2026-11-25",
 "greenhouse:rocketlab:8217284003": "2026-11-25",
+"greenhouse:rocketlab:8218947003": "2026-11-30",
 "greenhouse:rocketlawyer:5459224008": "2026-10-30",
 "greenhouse:rocketlawyer:5472011008": "2026-11-09",
 "greenhouse:rocketlawyer:5474991008": "2026-11-13",
@@ -110639,6 +110688,7 @@
 "jibe:careers.amd.com:92906": "2026-10-30",
 "jibe:careers.amd.com:92907": "2026-10-30",
 "jibe:careers.amd.com:92909": "2026-10-23",
+"jibe:careers.amd.com:92912": "2026-11-30",
 "jibe:careers.amd.com:92929": "2026-10-20",
 "jibe:careers.amd.com:92938": "2026-11-25",
 "jibe:careers.amd.com:93019": "2026-10-23",
@@ -129902,6 +129952,7 @@
 "workday:hpe:1217962-1": "2026-11-10",
 "workday:hpe:1217966-2": "2026-11-17",
 "workday:hpe:1217971-2": "2026-11-23",
+"workday:hpe:1217973-3": "2026-11-30",
 "workday:hpe:1217976-2": "2026-10-30",
 "workday:hpe:1217977-2": "2026-11-16",
 "workday:hpe:1217981-1": "2026-11-19",
@@ -133569,6 +133620,7 @@
 "workday:medtronic:R82823-1": "2026-11-25",
 "workday:medtronic:R82837-1": "2026-11-25",
 "workday:medtronic:R82840-1": "2026-11-25",
+"workday:medtronic:R82907-2": "2026-11-30",
 "workday:microchiphr:R1101-26": "2026-11-18",
 "workday:microchiphr:R1559-26": "2026-11-11",
 "workday:microchiphr:R1560-26": "2026-11-11",
@@ -136003,6 +136055,7 @@
 "workday:nttlimited:R-149474": "2026-11-22",
 "workday:nttlimited:R-149489": "2026-11-12",
 "workday:nttlimited:R-149491": "2026-11-12",
+"workday:nttlimited:R-149496": "2026-11-30",
 "workday:nttlimited:R-149574-1": "2026-11-12",
 "workday:nttlimited:R-149650": "2026-11-17",
 "workday:nttlimited:R-149662": "2026-11-19",
@@ -136056,6 +136109,7 @@
 "workday:nttlimited:R-151422": "2026-11-12",
 "workday:nttlimited:R-151454": "2026-11-12",
 "workday:nttlimited:R-151455": "2026-11-16",
+"workday:nttlimited:R-151460": "2026-11-30",
 "workday:nttlimited:R-151461": "2026-11-25",
 "workday:nttlimited:R-151472-1": "2026-11-12",
 "workday:nttlimited:R-151497": "2026-11-25",
@@ -141545,6 +141599,7 @@
 "workday:salesforce:JR369746": "2026-11-27",
 "workday:salesforce:JR369750": "2026-11-27",
 "workday:salesforce:JR369751-1": "2026-11-27",
+"workday:salesforce:JR369762": "2026-11-30",
 "workday:tmobile:REQ330669": "2026-11-27",
 "workday:tmobile:REQ339040-1": "2026-11-17",
 "workday:tmobile:REQ346692": "2026-10-22",
@@ -152337,9 +152392,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 18,
+"calls": 23,
 "date": "2026-11-30",
-"usd": 0.002096
+"usd": 0.002752
 },
 "years": {
 "amazon:10583340": [
