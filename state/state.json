@@ -9090,6 +9090,16 @@
 },
 "2026-11-11"
 ],
+"ashby:periodic-labs:746ee2bc-86e3-4686-9d38-d15be5d69de5|v3|73908d": [
+{
+"chance": 3,
+"level": "mid",
+"min_years": 2,
+"note": "Requires 2+ years of specific controls experience.",
+"us_ok": true
+},
+"2026-11-30"
+],
 "ashby:perplexity:06dcd116-2b07-4f40-869e-06ed540f7614|v3|73908d": [
 {
 "chance": 8,
@@ -48754,6 +48764,13 @@
 },
 "2026-10-29"
 ],
+"rescue:oracle_hcm:enterpriseplatform.dell.com:296337": [
+{
+"note": "Requires significant experience and expertise.",
+"senior": true
+},
+"2026-11-30"
+],
 "rescue:oracle_hcm:enterpriseplatform.dell.com:296470": [
 {
 "note": "Principal roles typically require extensive experience.",
@@ -84186,7 +84203,7 @@
 "Agoda": {
 "alerted": false,
 "streak": 0,
-"typical": 328
+"typical": 327
 },
 "Ai2": {
 "alerted": false,
@@ -84676,7 +84693,7 @@
 "Broadcom": {
 "alerted": false,
 "streak": 0,
-"typical": 3
+"typical": 5
 },
 "Bugcrowd": {
 "alerted": false,
@@ -84871,7 +84888,7 @@
 "Cloudflare": {
 "alerted": false,
 "streak": 0,
-"typical": 531
+"typical": 533
 },
 "Cloudinary": {
 "alerted": false,
@@ -84966,7 +84983,7 @@
 "Coursera": {
 "alerted": false,
 "streak": 0,
-"typical": 34
+"typical": 35
 },
 "Creatify Lab": {
 "alerted": false,
@@ -86172,7 +86189,7 @@
 "Mastercard": {
 "alerted": false,
 "streak": 0,
-"typical": 38
+"typical": 39
 },
 "MatX": {
 "alerted": false,
@@ -86377,7 +86394,7 @@
 "NVIDIA": {
 "alerted": false,
 "streak": 0,
-"typical": 46
+"typical": 60
 },
 "NXP Semiconductors": {
 "alerted": true,
@@ -86553,7 +86570,7 @@
 "Offstream": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 852,
+"streak": 853,
 "typical": 1
 },
 "Oklo": {
@@ -86754,7 +86771,7 @@
 "Periodic Labs": {
 "alerted": false,
 "streak": 0,
-"typical": 28
+"typical": 29
 },
 "PermitFlow": {
 "alerted": false,
@@ -86999,7 +87016,7 @@
 "Quip": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 635,
+"streak": 636,
 "typical": 5
 },
 "Quora": {
@@ -87340,7 +87357,7 @@
 "Shield AI": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~39)",
-"streak": 820,
+"streak": 821,
 "typical": 39
 },
 "Short Story": {
@@ -88016,7 +88033,7 @@
 "Wells Fargo": {
 "alerted": false,
 "streak": 0,
-"typical": 66
+"typical": 67
 },
 "Wingspan": {
 "alerted": false,
@@ -88096,7 +88113,7 @@
 "Zip": {
 "alerted": false,
 "streak": 0,
-"typical": 112
+"typical": 111
 },
 "Zipline": {
 "alerted": false,
@@ -92830,6 +92847,7 @@
 "ashby:pearlhealth:4766bfe2-a1bd-496b-b19e-3aa6fc5fd57c": "2026-10-28",
 "ashby:pearlhealth:e2642062-f582-47f0-a356-f5f29e8b02dc": "2026-11-06",
 "ashby:pearlhealth:f5477a3a-faec-4af1-8c60-a38102363724": "2026-11-20",
+"ashby:periodic-labs:746ee2bc-86e3-4686-9d38-d15be5d69de5": "2026-11-30",
 "ashby:permitflow:08d45471-0427-4024-a3e9-b65142e77bcd": "2026-11-29",
 "ashby:permitflow:0b719be6-bd78-4690-96ce-8bf84afde0dd": "2026-11-17",
 "ashby:permitflow:8c725931-d173-4456-b4ed-ef6e37e73046": "2026-11-23",
@@ -101902,6 +101920,8 @@
 "greenhouse:cloudflare:8386684": "2026-11-18",
 "greenhouse:cloudflare:8391880": "2026-11-20",
 "greenhouse:cloudflare:8392302": "2026-11-23",
+"greenhouse:cloudflare:8392326": "2026-11-30",
+"greenhouse:cloudflare:8392327": "2026-11-30",
 "greenhouse:cloudflare:8392838": "2026-11-18",
 "greenhouse:cloudflare:8392878": "2026-11-19",
 "greenhouse:cloudflare:8392916": "2026-11-18",
@@ -116547,8 +116567,10 @@
 "oracle_hcm:enterpriseplatform.dell.com:291082": "2026-11-06",
 "oracle_hcm:enterpriseplatform.dell.com:291349": "2026-10-29",
 "oracle_hcm:enterpriseplatform.dell.com:291459": "2026-11-03",
+"oracle_hcm:enterpriseplatform.dell.com:291584": "2026-11-30",
 "oracle_hcm:enterpriseplatform.dell.com:291888": "2026-11-04",
 "oracle_hcm:enterpriseplatform.dell.com:291930": "2026-11-04",
+"oracle_hcm:enterpriseplatform.dell.com:291936": "2026-11-30",
 "oracle_hcm:enterpriseplatform.dell.com:292040": "2026-10-30",
 "oracle_hcm:enterpriseplatform.dell.com:292045": "2026-11-17",
 "oracle_hcm:enterpriseplatform.dell.com:292332": "2026-11-18",
@@ -116606,6 +116628,7 @@
 "oracle_hcm:enterpriseplatform.dell.com:296235": "2026-11-04",
 "oracle_hcm:enterpriseplatform.dell.com:296324": "2026-10-29",
 "oracle_hcm:enterpriseplatform.dell.com:296327": "2026-11-17",
+"oracle_hcm:enterpriseplatform.dell.com:296337": "2026-11-30",
 "oracle_hcm:enterpriseplatform.dell.com:296422": "2026-11-02",
 "oracle_hcm:enterpriseplatform.dell.com:296430": "2026-11-03",
 "oracle_hcm:enterpriseplatform.dell.com:296454": "2026-11-19",
@@ -117200,6 +117223,7 @@
 "oracle_hcm:enterpriseplatform.dell.com:R283586": "2026-11-09",
 "oracle_hcm:enterpriseplatform.dell.com:R283698": "2026-11-13",
 "oracle_hcm:enterpriseplatform.dell.com:R284872": "2026-10-30",
+"oracle_hcm:enterpriseplatform.dell.com:R285732": "2026-11-30",
 "oracle_hcm:enterpriseplatform.dell.com:R286084": "2026-10-29",
 "oracle_hcm:enterpriseplatform.dell.com:R286502": "2026-11-16",
 "oracle_hcm:enterpriseplatform.dell.com:R286583": "2026-10-30",
@@ -125404,6 +125428,8 @@
 "workday:broadcom:R027991": "2026-11-24",
 "workday:broadcom:R027996": "2026-11-24",
 "workday:broadcom:R028004-1": "2026-11-24",
+"workday:broadcom:R028045": "2026-11-30",
+"workday:broadcom:R028057": "2026-11-30",
 "workday:broadcom:R028068": "2026-11-25",
 "workday:cadence:R47056": "2026-11-24",
 "workday:cadence:R49863": "2026-11-20",
@@ -132480,6 +132506,7 @@
 "workday:mastercard:R-295688-1": "2026-11-23",
 "workday:mastercard:R-295689": "2026-11-23",
 "workday:mastercard:R-295699": "2026-11-18",
+"workday:mastercard:R-295808-1": "2026-11-30",
 "workday:mastercard:R-295969": "2026-11-25",
 "workday:mastercard:R-296057": "2026-11-25",
 "workday:mastercard:R-296089": "2026-11-27",
@@ -136919,6 +136946,7 @@
 "workday:nvidia:JR2021915": "2026-10-31",
 "workday:nvidia:JR2021918": "2026-10-31",
 "workday:nvidia:JR2021919": "2026-10-31",
+"workday:nvidia:JR2021922-1": "2026-11-30",
 "workday:nvidia:JR2021923": "2026-11-25",
 "workday:nvidia:JR2021932-1": "2026-10-31",
 "workday:nvidia:JR2021938": "2026-10-31",
@@ -137294,6 +137322,7 @@
 "workday:nvidia:JR2025064": "2026-10-30",
 "workday:nvidia:JR2025076": "2026-10-30",
 "workday:nvidia:JR2025080": "2026-11-25",
+"workday:nvidia:JR2025085": "2026-11-30",
 "workday:nvidia:JR2025096": "2026-10-31",
 "workday:nvidia:JR2025098": "2026-10-31",
 "workday:nvidia:JR2025099": "2026-10-30",
@@ -137442,6 +137471,7 @@
 "workday:nvidia:JR2026042": "2026-10-21",
 "workday:nvidia:JR2026052": "2026-10-23",
 "workday:nvidia:JR2026055": "2026-10-22",
+"workday:nvidia:JR2026069": "2026-11-30",
 "workday:nvidia:JR2026084-9": "2026-11-16",
 "workday:nvidia:JR2026094": "2026-10-19",
 "workday:nvidia:JR2026097": "2026-11-25",
@@ -137522,6 +137552,7 @@
 "workday:nvidia:JR2026573": "2026-11-09",
 "workday:nvidia:JR2026576": "2026-11-19",
 "workday:nvidia:JR2026577": "2026-10-28",
+"workday:nvidia:JR2026579": "2026-11-30",
 "workday:nvidia:JR2026584-1": "2026-10-27",
 "workday:nvidia:JR2026587": "2026-10-31",
 "workday:nvidia:JR2026588": "2026-11-25",
@@ -137534,6 +137565,7 @@
 "workday:nvidia:JR2026657-1": "2026-11-19",
 "workday:nvidia:JR2026658": "2026-10-20",
 "workday:nvidia:JR2026662": "2026-11-03",
+"workday:nvidia:JR2026670": "2026-11-30",
 "workday:nvidia:JR2026676": "2026-11-19",
 "workday:nvidia:JR2026678": "2026-11-19",
 "workday:nvidia:JR2026680": "2026-11-19",
@@ -137728,6 +137760,7 @@
 "workday:nvidia:JR2027748": "2026-10-31",
 "workday:nvidia:JR2027751": "2026-10-31",
 "workday:nvidia:JR2027756": "2026-10-31",
+"workday:nvidia:JR2027766": "2026-11-30",
 "workday:nvidia:JR2027771": "2026-10-31",
 "workday:nvidia:JR2027772": "2026-10-31",
 "workday:nvidia:JR2027778": "2026-10-31",
@@ -138309,6 +138342,7 @@
 "workday:nvidia:JR2029543": "2026-11-06",
 "workday:nvidia:JR2029548": "2026-11-16",
 "workday:nvidia:JR2029570": "2026-11-06",
+"workday:nvidia:JR2029573": "2026-11-30",
 "workday:nvidia:JR2029574": "2026-11-21",
 "workday:nvidia:JR2029575": "2026-11-11",
 "workday:nvidia:JR2029576-1": "2026-11-17",
@@ -138457,6 +138491,7 @@
 "workday:nvidia:JR2030025": "2026-11-19",
 "workday:nvidia:JR2030026": "2026-11-21",
 "workday:nvidia:JR2030027": "2026-11-20",
+"workday:nvidia:JR2030028": "2026-11-30",
 "workday:nvidia:JR2030030": "2026-11-20",
 "workday:nvidia:JR2030034": "2026-11-17",
 "workday:nvidia:JR2030038": "2026-11-17",
@@ -138483,6 +138518,7 @@
 "workday:nvidia:JR2030133": "2026-11-18",
 "workday:nvidia:JR2030134": "2026-11-17",
 "workday:nvidia:JR2030140": "2026-11-19",
+"workday:nvidia:JR2030144": "2026-11-30",
 "workday:nvidia:JR2030145": "2026-11-27",
 "workday:nvidia:JR2030146-1": "2026-11-20",
 "workday:nvidia:JR2030157": "2026-11-20",
@@ -138490,6 +138526,7 @@
 "workday:nvidia:JR2030178": "2026-11-24",
 "workday:nvidia:JR2030180": "2026-11-25",
 "workday:nvidia:JR2030181": "2026-11-25",
+"workday:nvidia:JR2030183": "2026-11-30",
 "workday:nvidia:JR2030194-1": "2026-11-18",
 "workday:nvidia:JR2030197": "2026-11-19",
 "workday:nvidia:JR2030200": "2026-11-20",
@@ -138540,6 +138577,7 @@
 "workday:nvidia:JR2030429": "2026-11-25",
 "workday:nvidia:JR2030441": "2026-11-21",
 "workday:nvidia:JR2030444": "2026-11-24",
+"workday:nvidia:JR2030452": "2026-11-30",
 "workday:nvidia:JR2030456": "2026-11-23",
 "workday:nvidia:JR2030461-1": "2026-11-25",
 "workday:nvidia:JR2030464": "2026-11-25",
@@ -138555,6 +138593,7 @@
 "workday:nvidia:JR2030492-1": "2026-11-24",
 "workday:nvidia:JR2030495": "2026-11-24",
 "workday:nvidia:JR2030500": "2026-11-25",
+"workday:nvidia:JR2030501": "2026-11-30",
 "workday:nvidia:JR2030505": "2026-11-25",
 "workday:nvidia:JR2030510": "2026-11-25",
 "workday:nvidia:JR2030512": "2026-11-25",
@@ -138573,7 +138612,9 @@
 "workday:nvidia:JR2030567": "2026-11-26",
 "workday:nvidia:JR2030569": "2026-11-25",
 "workday:nvidia:JR2030580": "2026-11-24",
+"workday:nvidia:JR2030599": "2026-11-30",
 "workday:nvidia:JR2030610": "2026-11-24",
+"workday:nvidia:JR2030615": "2026-11-30",
 "workday:nvidia:JR2030628": "2026-11-24",
 "workday:nvidia:JR2030632": "2026-11-25",
 "workday:nvidia:JR2030637": "2026-11-25",
@@ -151123,6 +151164,7 @@
 "peraton|software engineer ignite innovator pgm": "2026-11-24",
 "peraton|software engineering ignite innovator pgm": "2026-11-24",
 "performance software|software engineer": "2026-10-22",
+"periodic labs|controls engineer": "2026-11-30",
 "perplexity ai|member of technical staff ai policy and strategic initiatives": "2026-10-23",
 "perplexity ai|member of technical staff software engineer ai policy and strategic initiatives": "2026-11-08",
 "perplexity|member of technical staff ai policy and strategic initiatives": "2026-10-23",
@@ -152136,9 +152178,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 4,
+"calls": 6,
 "date": "2026-11-30",
-"usd": 0.000689
+"usd": 0.000937
 },
 "years": {
 "amazon:10583340": [
