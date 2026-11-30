@@ -4700,6 +4700,16 @@
 },
 "2026-11-25"
 ],
+"amazon:10610531|v3|73908d": [
+{
+"chance": 2,
+"level": "mid",
+"min_years": 3,
+"note": "Requires 3+ years of experience, not suitable for new grads.",
+"us_ok": true
+},
+"2026-11-30"
+],
 "amazon:10610551|v3|73908d": [
 {
 "chance": 2,
@@ -57095,6 +57105,13 @@
 },
 "2026-11-03"
 ],
+"rescue:workday:cadence:R55043-1": [
+{
+"note": "Requires 10+ years of experience.",
+"senior": true
+},
+"2026-11-30"
+],
 "rescue:workday:cadence:R55323": [
 {
 "note": "Lead implies significant experience required.",
@@ -59748,6 +59765,13 @@
 },
 "2026-11-12"
 ],
+"rescue:workday:hp:3170095-1": [
+{
+"note": "Role suitable for early career candidates.",
+"senior": false
+},
+"2026-11-30"
+],
 "rescue:workday:hp:3170138-1": [
 {
 "note": "Requires extensive experience and leadership skills.",
@@ -60174,6 +60198,13 @@
 "senior": true
 },
 "2026-11-20"
+],
+"rescue:workday:hpe:1214649": [
+{
+"note": "Requires extensive experience and leadership skills.",
+"senior": true
+},
+"2026-11-30"
 ],
 "rescue:workday:hpe:1214684-2": [
 {
@@ -84358,7 +84389,7 @@
 "Agoda": {
 "alerted": false,
 "streak": 0,
-"typical": 324
+"typical": 322
 },
 "Ai2": {
 "alerted": false,
@@ -84848,7 +84879,7 @@
 "Broadcom": {
 "alerted": false,
 "streak": 0,
-"typical": 5
+"typical": 2
 },
 "Bugcrowd": {
 "alerted": false,
@@ -84873,7 +84904,7 @@
 "Cadence Design Systems": {
 "alerted": false,
 "streak": 0,
-"typical": 15
+"typical": 11
 },
 "Calm": {
 "alerted": false,
@@ -84918,7 +84949,7 @@
 "Capital One": {
 "alerted": false,
 "streak": 0,
-"typical": 18
+"typical": 12
 },
 "CaptivateIQ": {
 "alerted": false,
@@ -85138,7 +85169,7 @@
 "Coursera": {
 "alerted": false,
 "streak": 0,
-"typical": 36
+"typical": 35
 },
 "Creatify Lab": {
 "alerted": false,
@@ -85453,7 +85484,7 @@
 "Expedia Group": {
 "alerted": false,
 "streak": 0,
-"typical": 8
+"typical": 4
 },
 "Extreme Networks": {
 "alerted": false,
@@ -85634,7 +85665,7 @@
 "Genentech": {
 "alerted": false,
 "streak": 0,
-"typical": 6
+"typical": 4
 },
 "General Proximity": {
 "alerted": false,
@@ -85754,12 +85785,12 @@
 "HP": {
 "alerted": false,
 "streak": 0,
-"typical": 37
+"typical": 19
 },
 "HPE / Juniper Networks": {
 "alerted": false,
 "streak": 0,
-"typical": 74
+"typical": 38
 },
 "HUD": {
 "alerted": false,
@@ -86069,7 +86100,7 @@
 "KLA": {
 "alerted": false,
 "streak": 0,
-"typical": 15
+"typical": 5
 },
 "Kaizen Labs": {
 "alerted": false,
@@ -86289,7 +86320,7 @@
 "Lucid Motors": {
 "alerted": false,
 "streak": 0,
-"typical": 518
+"typical": 517
 },
 "Luma AI": {
 "alerted": false,
@@ -86329,7 +86360,7 @@
 "Marvell": {
 "alerted": false,
 "streak": 0,
-"typical": 12
+"typical": 6
 },
 "Mashgin": {
 "alerted": false,
@@ -86344,7 +86375,7 @@
 "Mastercard": {
 "alerted": false,
 "streak": 0,
-"typical": 44
+"typical": 27
 },
 "MatX": {
 "alerted": false,
@@ -86374,7 +86405,7 @@
 "Medtronic": {
 "alerted": false,
 "streak": 0,
-"typical": 2
+"typical": 1
 },
 "Mercor": {
 "alerted": false,
@@ -86414,7 +86445,7 @@
 "Micron": {
 "alerted": false,
 "streak": 0,
-"typical": 141
+"typical": 85
 },
 "Microsoft": {
 "alerted": false,
@@ -86544,12 +86575,12 @@
 "NTT DATA": {
 "alerted": false,
 "streak": 0,
-"typical": 57
+"typical": 38
 },
 "NVIDIA": {
 "alerted": false,
 "streak": 0,
-"typical": 69
+"typical": 58
 },
 "NXP Semiconductors": {
 "alerted": true,
@@ -86725,7 +86756,7 @@
 "Offstream": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 865,
+"streak": 866,
 "typical": 1
 },
 "Oklo": {
@@ -87121,7 +87152,7 @@
 "Pure Storage": {
 "alerted": false,
 "streak": 0,
-"typical": 405
+"typical": 409
 },
 "Pylon": {
 "alerted": false,
@@ -87171,7 +87202,7 @@
 "Quip": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 648,
+"streak": 649,
 "typical": 5
 },
 "Quora": {
@@ -87237,7 +87268,7 @@
 "Red Hat": {
 "alerted": false,
 "streak": 0,
-"typical": 8
+"typical": 6
 },
 "Reddit": {
 "alerted": false,
@@ -87412,7 +87443,7 @@
 "Salesforce": {
 "alerted": false,
 "streak": 0,
-"typical": 72
+"typical": 43
 },
 "Salient": {
 "alerted": false,
@@ -87512,7 +87543,7 @@
 "Shield AI": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~39)",
-"streak": 833,
+"streak": 834,
 "typical": 39
 },
 "Short Story": {
@@ -87548,7 +87579,7 @@
 "SimplifyJobs (new grad list)": {
 "alerted": false,
 "streak": 0,
-"typical": 3150
+"typical": 3146
 },
 "SimplyInsured": {
 "alerted": false,
@@ -87608,7 +87639,7 @@
 "Snappr": {
 "alerted": false,
 "streak": 0,
-"typical": 20
+"typical": 18
 },
 "Snowflake": {
 "alerted": false,
@@ -87798,7 +87829,7 @@
 "Synopsys": {
 "alerted": false,
 "streak": 0,
-"typical": 777
+"typical": 759
 },
 "T-Mobile": {
 "alerted": false,
@@ -88188,7 +88219,7 @@
 "Wells Fargo": {
 "alerted": false,
 "streak": 0,
-"typical": 68
+"typical": 56
 },
 "Wingspan": {
 "alerted": false,
@@ -88218,7 +88249,7 @@
 "Workday": {
 "alerted": false,
 "streak": 0,
-"typical": 10
+"typical": 6
 },
 "World Labs": {
 "alerted": false,
@@ -88258,7 +88289,7 @@
 "Zillow": {
 "alerted": false,
 "streak": 0,
-"typical": 10
+"typical": 5
 },
 "Zimperium": {
 "alerted": false,
@@ -88278,7 +88309,7 @@
 "ZoomInfo": {
 "alerted": false,
 "streak": 0,
-"typical": 90
+"typical": 89
 },
 "Zoox": {
 "alerted": false,
@@ -88288,7 +88319,7 @@
 "Zscaler": {
 "alerted": false,
 "streak": 0,
-"typical": 385
+"typical": 386
 },
 "Zuora": {
 "alerted": false,
@@ -88318,7 +88349,7 @@
 "eBay": {
 "alerted": false,
 "streak": 0,
-"typical": 11
+"typical": 5
 },
 "fal": {
 "alerted": false,
@@ -89069,6 +89100,7 @@
 "amazon:10610402": "2026-11-20",
 "amazon:10610404": "2026-11-20",
 "amazon:10610421": "2026-11-25",
+"amazon:10610531": "2026-11-30",
 "amazon:10610535": "2026-11-20",
 "amazon:10610549": "2026-11-20",
 "amazon:10610551": "2026-11-20",
@@ -106973,6 +107005,7 @@
 "greenhouse:purestorage:8351437": "2026-11-10",
 "greenhouse:purestorage:8351547": "2026-11-05",
 "greenhouse:purestorage:8351551": "2026-11-06",
+"greenhouse:purestorage:8351615": "2026-11-30",
 "greenhouse:purestorage:8352551": "2026-11-04",
 "greenhouse:purestorage:8353197": "2026-11-20",
 "greenhouse:purestorage:8353214": "2026-11-17",
@@ -107083,6 +107116,8 @@
 "greenhouse:purestorage:8396750": "2026-11-19",
 "greenhouse:purestorage:8396869": "2026-11-19",
 "greenhouse:purestorage:8397807": "2026-11-19",
+"greenhouse:purestorage:8398543": "2026-11-30",
+"greenhouse:purestorage:8398553": "2026-11-30",
 "greenhouse:purestorage:8398724": "2026-11-18",
 "greenhouse:purestorage:8398729": "2026-11-20",
 "greenhouse:purestorage:8398810": "2026-11-25",
@@ -110463,6 +110498,7 @@
 "greenhouse:zscaler:5307233007": "2026-11-30",
 "greenhouse:zscaler:5307240007": "2026-11-30",
 "greenhouse:zscaler:5307242007": "2026-11-25",
+"greenhouse:zscaler:5307244007": "2026-11-30",
 "greenhouse:zscaler:5307787007": "2026-11-24",
 "greenhouse:zscaler:5308660007": "2026-11-26",
 "greenhouse:zscaler:5309055007": "2026-11-25",
@@ -125677,6 +125713,7 @@
 "workday:cadence:R54909": "2026-11-02",
 "workday:cadence:R54938": "2026-11-05",
 "workday:cadence:R55022": "2026-11-17",
+"workday:cadence:R55043-1": "2026-11-30",
 "workday:cadence:R55165-1": "2026-11-02",
 "workday:cadence:R55242-1": "2026-11-04",
 "workday:cadence:R55320": "2026-11-18",
@@ -128323,6 +128360,7 @@
 "workday:hp:3168747-1": "2026-11-25",
 "workday:hp:3168781-1": "2026-11-16",
 "workday:hp:3168791-1": "2026-10-28",
+"workday:hp:3168805-2": "2026-11-30",
 "workday:hp:3168815-1": "2026-11-16",
 "workday:hp:3168818-2": "2026-10-27",
 "workday:hp:3168838-1": "2026-11-26",
@@ -128566,6 +128604,7 @@
 "workday:hp:3170086": "2026-10-27",
 "workday:hp:3170090-1": "2026-10-20",
 "workday:hp:3170093-1": "2026-11-10",
+"workday:hp:3170095-1": "2026-11-30",
 "workday:hp:3170098-2": "2026-11-06",
 "workday:hp:3170101-1": "2026-11-03",
 "workday:hp:3170107-1": "2026-11-23",
@@ -128718,6 +128757,7 @@
 "workday:hp:3170550-1": "2026-10-30",
 "workday:hp:3170560-1": "2026-11-04",
 "workday:hp:3170576-1": "2026-11-18",
+"workday:hp:3170577-1": "2026-11-30",
 "workday:hp:3170580-1": "2026-11-16",
 "workday:hp:3170585-1": "2026-11-24",
 "workday:hp:3170590-1": "2026-11-11",
@@ -129356,6 +129396,7 @@
 "workday:hpe:1214645-2": "2026-11-10",
 "workday:hpe:1214646-2": "2026-11-16",
 "workday:hpe:1214648-2": "2026-11-27",
+"workday:hpe:1214649": "2026-11-30",
 "workday:hpe:1214669-3": "2026-10-29",
 "workday:hpe:1214684-2": "2026-10-29",
 "workday:hpe:1214705-2": "2026-11-17",
@@ -129900,6 +129941,7 @@
 "workday:hpe:1217642-2": "2026-11-16",
 "workday:hpe:1217646-3": "2026-11-13",
 "workday:hpe:1217649-2": "2026-11-25",
+"workday:hpe:1217653-2": "2026-11-30",
 "workday:hpe:1217661": "2026-11-02",
 "workday:hpe:1217673-3": "2026-11-18",
 "workday:hpe:1217683-1": "2026-11-04",
@@ -131448,6 +131490,7 @@
 "workday:kla:2642705": "2026-10-29",
 "workday:kla:2642710": "2026-11-02",
 "workday:kla:2642711": "2026-10-29",
+"workday:kla:2642746-1": "2026-11-30",
 "workday:kla:2642817": "2026-11-02",
 "workday:kla:2642820": "2026-11-02",
 "workday:kla:2642821": "2026-11-02",
@@ -131999,6 +132042,7 @@
 "workday:marvell:2605436": "2026-11-23",
 "workday:marvell:2605442": "2026-11-22",
 "workday:marvell:2605454": "2026-11-30",
+"workday:marvell:2605455": "2026-11-30",
 "workday:marvell:2605475": "2026-11-24",
 "workday:marvell:2605485": "2026-11-24",
 "workday:marvell:2605492": "2026-11-24",
@@ -132332,6 +132376,8 @@
 "workday:mastercard:R-292000": "2026-11-11",
 "workday:mastercard:R-292020": "2026-10-29",
 "workday:mastercard:R-292023": "2026-10-29",
+"workday:mastercard:R-292032": "2026-11-30",
+"workday:mastercard:R-292033": "2026-11-30",
 "workday:mastercard:R-292034": "2026-10-30",
 "workday:mastercard:R-292040": "2026-11-25",
 "workday:mastercard:R-292041-1": "2026-11-04",
@@ -135626,6 +135672,7 @@
 "workday:micron:JR117912": "2026-11-24",
 "workday:micron:JR117917": "2026-11-18",
 "workday:micron:JR117925": "2026-11-19",
+"workday:micron:JR117934": "2026-11-30",
 "workday:micron:JR117935-1": "2026-11-23",
 "workday:micron:JR117936": "2026-11-20",
 "workday:micron:JR117938": "2026-11-23",
@@ -136399,6 +136446,7 @@
 "workday:nttlimited:R-153181-1": "2026-11-25",
 "workday:nttlimited:R-153182-1": "2026-11-25",
 "workday:nttlimited:R-153192-1": "2026-11-25",
+"workday:nttlimited:R-153227": "2026-11-30",
 "workday:nttlimited:R-153228-1": "2026-11-27",
 "workday:nttlimited:R-153235": "2026-11-28",
 "workday:nttlimited:R-153238": "2026-11-30",
@@ -138013,6 +138061,7 @@
 "workday:nvidia:JR2027751": "2026-10-31",
 "workday:nvidia:JR2027756": "2026-10-31",
 "workday:nvidia:JR2027766": "2026-11-30",
+"workday:nvidia:JR2027767": "2026-11-30",
 "workday:nvidia:JR2027771": "2026-10-31",
 "workday:nvidia:JR2027772": "2026-10-31",
 "workday:nvidia:JR2027778": "2026-10-31",
@@ -138706,6 +138755,7 @@
 "workday:nvidia:JR2029905": "2026-11-11",
 "workday:nvidia:JR2029907": "2026-11-19",
 "workday:nvidia:JR2029909": "2026-11-20",
+"workday:nvidia:JR2029910": "2026-11-30",
 "workday:nvidia:JR2029912": "2026-11-13",
 "workday:nvidia:JR2029915": "2026-11-16",
 "workday:nvidia:JR2029917-1": "2026-11-21",
@@ -138826,6 +138876,7 @@
 "workday:nvidia:JR2030397": "2026-11-20",
 "workday:nvidia:JR2030406": "2026-11-25",
 "workday:nvidia:JR2030413": "2026-11-29",
+"workday:nvidia:JR2030416": "2026-11-30",
 "workday:nvidia:JR2030423": "2026-11-25",
 "workday:nvidia:JR2030429": "2026-11-25",
 "workday:nvidia:JR2030441": "2026-11-21",
@@ -140331,6 +140382,7 @@
 "workday:salesforce:JR362321": "2026-10-19",
 "workday:salesforce:JR362324-1": "2026-10-22",
 "workday:salesforce:JR362330-1": "2026-10-20",
+"workday:salesforce:JR362333": "2026-11-30",
 "workday:salesforce:JR362334-1": "2026-10-27",
 "workday:salesforce:JR362341": "2026-10-28",
 "workday:salesforce:JR362355-1": "2026-10-30",
@@ -152443,9 +152495,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 26,
+"calls": 30,
 "date": "2026-11-30",
-"usd": 0.002966
+"usd": 0.003324
 },
 "years": {
 "amazon:10583340": [
