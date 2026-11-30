@@ -65469,6 +65469,13 @@
 },
 "2026-11-16"
 ],
+"rescue:workday:nttlimited:R-152640": [
+{
+"note": "Requires extensive AWS architecture experience.",
+"senior": true
+},
+"2026-11-30"
+],
 "rescue:workday:nttlimited:R-152660": [
 {
 "note": "Requires significant experience and leadership skills.",
@@ -84645,7 +84652,7 @@
 "Block": {
 "alerted": false,
 "streak": 0,
-"typical": 184
+"typical": 183
 },
 "Boku": {
 "alerted": false,
@@ -85215,7 +85222,7 @@
 "Elastic": {
 "alerted": false,
 "streak": 0,
-"typical": 374
+"typical": 375
 },
 "Electric Air": {
 "alerted": false,
@@ -85566,7 +85573,7 @@
 "Google Fiber": {
 "alerted": false,
 "streak": 0,
-"typical": 75
+"typical": 74
 },
 "GovDash": {
 "alerted": false,
@@ -85751,7 +85758,7 @@
 "Human Interest": {
 "alerted": false,
 "streak": 0,
-"typical": 58
+"typical": 57
 },
 "Hume AI": {
 "alerted": false,
@@ -85795,7 +85802,8 @@
 },
 "Infineon": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: TOO MANY REQUESTS",
+"streak": 1,
 "typical": 10
 },
 "Infinite Machine": {
@@ -85841,7 +85849,7 @@
 "InstaLILY": {
 "alerted": false,
 "streak": 0,
-"typical": 24
+"typical": 25
 },
 "Instacart": {
 "alerted": false,
@@ -86276,7 +86284,7 @@
 "Micron": {
 "alerted": false,
 "streak": 0,
-"typical": 135
+"typical": 136
 },
 "Microsoft": {
 "alerted": false,
@@ -86406,7 +86414,7 @@
 "NTT DATA": {
 "alerted": false,
 "streak": 0,
-"typical": 49
+"typical": 50
 },
 "NVIDIA": {
 "alerted": false,
@@ -86517,7 +86525,7 @@
 "Notion": {
 "alerted": false,
 "streak": 0,
-"typical": 174
+"typical": 173
 },
 "Nourish": {
 "alerted": false,
@@ -86587,7 +86595,7 @@
 "Offstream": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 856,
+"streak": 857,
 "typical": 1
 },
 "Oklo": {
@@ -87033,7 +87041,7 @@
 "Quip": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 639,
+"streak": 640,
 "typical": 5
 },
 "Quora": {
@@ -87214,7 +87222,7 @@
 "Rocket Lab": {
 "alerted": false,
 "streak": 0,
-"typical": 555
+"typical": 554
 },
 "Rocket Lawyer": {
 "alerted": false,
@@ -87374,7 +87382,7 @@
 "Shield AI": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~39)",
-"streak": 824,
+"streak": 825,
 "typical": 39
 },
 "Short Story": {
@@ -87965,7 +87973,7 @@
 "Verkada": {
 "alerted": false,
 "streak": 0,
-"typical": 350
+"typical": 349
 },
 "Verse Medical": {
 "alerted": false,
@@ -88180,7 +88188,7 @@
 "eBay": {
 "alerted": false,
 "streak": 0,
-"typical": 12
+"typical": 11
 },
 "fal": {
 "alerted": false,
@@ -103320,6 +103328,7 @@
 "greenhouse:elastic:8411238": "2026-11-23",
 "greenhouse:elastic:8411239": "2026-11-23",
 "greenhouse:elastic:8411240": "2026-11-23",
+"greenhouse:elastic:8412060": "2026-11-30",
 "greenhouse:elastic:8412811": "2026-11-24",
 "greenhouse:elastic:8413464": "2026-11-25",
 "greenhouse:elastic:8414169": "2026-11-24",
@@ -104303,6 +104312,7 @@
 "greenhouse:instalilyai:4509396009": "2026-11-18",
 "greenhouse:instalilyai:4511892009": "2026-11-18",
 "greenhouse:instalilyai:4516780009": "2026-11-20",
+"greenhouse:instalilyai:4517917009": "2026-11-30",
 "greenhouse:instawork:4725972006": "2026-10-30",
 "greenhouse:instawork:4730758006": "2026-11-19",
 "greenhouse:isomorphiclabs:6107782004": "2026-11-06",
@@ -110398,6 +110408,7 @@
 "jibe:careers.amd.com:103689": "2026-11-25",
 "jibe:careers.amd.com:103691": "2026-11-25",
 "jibe:careers.amd.com:103853": "2026-11-27",
+"jibe:careers.amd.com:103980": "2026-11-30",
 "jibe:careers.amd.com:104212": "2026-11-26",
 "jibe:careers.amd.com:104244": "2026-11-27",
 "jibe:careers.amd.com:105102": "2026-11-30",
@@ -116270,6 +116281,7 @@
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:350872": "2026-11-19",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:350875": "2026-11-20",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:350876": "2026-11-18",
+"oracle_hcm:eeho.fa.us2.oraclecloud.com:350877": "2026-11-30",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:350882": "2026-11-20",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:350883": "2026-11-20",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:350885": "2026-11-18",
@@ -135570,6 +135582,7 @@
 "workday:micron:JR118991": "2026-11-26",
 "workday:micron:JR119002": "2026-11-26",
 "workday:micron:JR119108": "2026-11-26",
+"workday:micron:JR119177": "2026-11-30",
 "workday:micron:JR119179": "2026-11-27",
 "workday:micron:JR57804": "2026-11-05",
 "workday:micron:JR72632": "2026-10-23",
@@ -136092,6 +136105,7 @@
 "workday:nttlimited:R-152630": "2026-11-18",
 "workday:nttlimited:R-152631": "2026-11-18",
 "workday:nttlimited:R-152632": "2026-11-18",
+"workday:nttlimited:R-152640": "2026-11-30",
 "workday:nttlimited:R-152641": "2026-11-13",
 "workday:nttlimited:R-152652": "2026-11-16",
 "workday:nttlimited:R-152654": "2026-11-16",
@@ -152222,9 +152236,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 8,
+"calls": 9,
 "date": "2026-11-30",
-"usd": 0.001274
+"usd": 0.001339
 },
 "years": {
 "amazon:10583340": [
