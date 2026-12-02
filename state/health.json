@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-02T07:03:15+00:00",
+ "run_at": "2026-12-02T07:33:29+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -53,7 +53,7 @@
   },
   "Acceldata": {
    "type": "lever",
-   "jobs": 41,
+   "jobs": 42,
    "error": null
   },
   "Accenture": {
@@ -88,8 +88,8 @@
   },
   "Adobe": {
    "type": "workday",
-   "jobs": 7,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Affirm": {
    "type": "greenhouse",
@@ -388,7 +388,7 @@
   },
   "Astranis": {
    "type": "greenhouse",
-   "jobs": 162,
+   "jobs": 160,
    "error": null
   },
   "Astro Mechanica": {
@@ -778,8 +778,8 @@
   },
   "Cisco": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 16,
+   "error": null
   },
   "ClassDojo": {
    "type": "ashby",
@@ -803,7 +803,7 @@
   },
   "Cloudflare": {
    "type": "greenhouse",
-   "jobs": 543,
+   "jobs": 544,
    "error": null
   },
   "Cloudinary": {
@@ -828,7 +828,7 @@
   },
   "Cohere": {
    "type": "ashby",
-   "jobs": 119,
+   "jobs": 118,
    "error": null
   },
   "CoinTracker": {
@@ -1213,8 +1213,8 @@
   },
   "Expedia Group": {
    "type": "workday",
-   "jobs": 34,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Extreme Networks": {
    "type": "lever",
@@ -1253,7 +1253,7 @@
   },
   "Fastly": {
    "type": "greenhouse",
-   "jobs": 52,
+   "jobs": 51,
    "error": null
   },
   "Field AI": {
@@ -1388,8 +1388,8 @@
   },
   "Genentech": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 18,
+   "error": null
   },
   "General Proximity": {
    "type": "greenhouse",
@@ -1899,12 +1899,12 @@
   "Kyndryl": {
    "type": "workday",
    "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": null
   },
   "Kyndryl Early Careers": {
    "type": "workday",
    "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": null
   },
   "LTSE": {
    "type": "greenhouse",
@@ -2808,8 +2808,8 @@
   },
   "Priceline": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 2,
+   "error": null
   },
   "Prime Intellect": {
    "type": "ashby",
@@ -3264,7 +3264,7 @@
   "SiFive": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Sieve": {
    "type": "ashby",
@@ -3288,7 +3288,7 @@
   },
   "SimplifyJobs (new grad list)": {
    "type": "simplify",
-   "jobs": 3112,
+   "jobs": 3111,
    "error": null
   },
   "SimplyInsured": {
@@ -3953,7 +3953,7 @@
   },
   "Workato": {
    "type": "greenhouse",
-   "jobs": 51,
+   "jobs": 52,
    "error": null
   },
   "Workday": {
@@ -4078,7 +4078,7 @@
   },
   "project44": {
    "type": "greenhouse",
-   "jobs": 14,
+   "jobs": 13,
    "error": null
   },
   "webAI": {
