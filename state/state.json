@@ -12640,6 +12640,16 @@
 },
 "2026-12-01"
 ],
+"eightfold:appliedmaterials.com:790319839500|v3|73908d": [
+{
+"chance": 4,
+"level": "mid",
+"min_years": 2,
+"note": "Requires 2-4 years of experience, not entry-level.",
+"us_ok": true
+},
+"2026-12-02"
+],
 "eightfold:autodesk.com:1443152975270|v3|73908d": [
 {
 "chance": 8,
@@ -89253,7 +89263,8 @@
 },
 "Accenture": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 76
 },
 "Accord": {
@@ -89267,9 +89278,8 @@
 "typical": 3
 },
 "Activision Blizzard": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 7,
+"alerted": false,
+"streak": 0,
 "typical": 1
 },
 "Adaptive": {
@@ -89285,7 +89295,7 @@
 "Adobe": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 6,
+"streak": 7,
 "typical": 7
 },
 "Affirm": {
@@ -89416,7 +89426,7 @@
 "Analog Devices": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 15
 },
 "Anchorage Digital": {
@@ -89542,7 +89552,7 @@
 "Arrowstreet Capital": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 14
 },
 "Artie": {
@@ -89808,7 +89818,7 @@
 "Broadcom": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 41
 },
 "Bugcrowd": {
@@ -89834,7 +89844,7 @@
 "Cadence Design Systems": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 9,
+"streak": 10,
 "typical": 37
 },
 "Calm": {
@@ -89879,8 +89889,7 @@
 },
 "Capital One": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 0,
 "typical": 128
 },
 "CaptivateIQ": {
@@ -89981,7 +89990,7 @@
 "Cisco": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 8,
+"streak": 9,
 "typical": 15
 },
 "ClassDojo": {
@@ -90142,7 +90151,7 @@
 "Cursor": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 58,
+"streak": 59,
 "typical": 85
 },
 "DELFI Diagnostics": {
@@ -90163,7 +90172,7 @@
 "Databricks": {
 "alerted": false,
 "streak": 0,
-"typical": 886
+"typical": 885
 },
 "Datafold": {
 "alerted": false,
@@ -90373,7 +90382,7 @@
 "Etsy": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 2
 },
 "Eudia": {
@@ -90419,7 +90428,7 @@
 "Expedia Group": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 31
 },
 "Extreme Networks": {
@@ -90599,9 +90608,9 @@
 "typical": 22
 },
 "Genentech": {
-"alerted": false,
+"alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 3,
+"streak": 4,
 "typical": 18
 },
 "General Proximity": {
@@ -90687,7 +90696,7 @@
 "Graphite": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 58,
+"streak": 59,
 "typical": 1
 },
 "Great Question": {
@@ -90723,13 +90732,13 @@
 "HP": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 8,
+"streak": 9,
 "typical": 64
 },
 "HPE / Juniper Networks": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 73
 },
 "HUD": {
@@ -90880,7 +90889,7 @@
 "Illumina": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 8,
+"streak": 9,
 "typical": 3
 },
 "Illumio": {
@@ -90971,7 +90980,7 @@
 "Intel": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 2,
+"streak": 3,
 "typical": 112
 },
 "Intro": {
@@ -91042,7 +91051,7 @@
 "KLA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 9,
+"streak": 10,
 "typical": 19
 },
 "Kaizen Labs": {
@@ -91117,12 +91126,14 @@
 },
 "Kyndryl": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 15
 },
 "Kyndryl Early Careers": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 30
 },
 "LTSE": {
@@ -91273,7 +91284,7 @@
 "Lumentum": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 18
 },
 "Luminai": {
@@ -91299,12 +91310,12 @@
 "Mariana Minerals": {
 "alerted": false,
 "streak": 0,
-"typical": 97
+"typical": 96
 },
 "Marvell": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 20
 },
 "Mashgin": {
@@ -91320,7 +91331,7 @@
 "Mastercard": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 69
 },
 "MatX": {
@@ -91351,7 +91362,7 @@
 "Medtronic": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 120
 },
 "Mercor": {
@@ -91387,13 +91398,13 @@
 "Microchip Technology": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 6,
+"streak": 7,
 "typical": 27
 },
 "Micron": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 112
 },
 "Microsoft": {
@@ -91479,7 +91490,7 @@
 "Monolithic Power Systems": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 3
 },
 "Morpho Labs": {
@@ -91525,13 +91536,13 @@
 "NTT DATA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 5,
+"streak": 6,
 "typical": 52
 },
 "NVIDIA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 120
 },
 "NXP Semiconductors": {
@@ -91588,7 +91599,7 @@
 "Netskope": {
 "alerted": false,
 "streak": 0,
-"typical": 129
+"typical": 128
 },
 "Neuralink": {
 "alerted": false,
@@ -91708,7 +91719,7 @@
 "Offstream": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 955,
+"streak": 956,
 "typical": 1
 },
 "Oklo": {
@@ -92049,7 +92060,7 @@
 "Priceline": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 2
 },
 "Prime Intellect": {
@@ -92155,7 +92166,7 @@
 "Quip": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 738,
+"streak": 739,
 "typical": 5
 },
 "Quora": {
@@ -92221,7 +92232,7 @@
 "Red Hat": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 16
 },
 "Reddit": {
@@ -92307,7 +92318,7 @@
 "Riot Games": {
 "alerted": false,
 "streak": 0,
-"typical": 194
+"typical": 193
 },
 "Ripple Labs": {
 "alerted": false,
@@ -92396,9 +92407,8 @@
 },
 "Salesforce": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
-"typical": 127
+"streak": 0,
+"typical": 128
 },
 "Salient": {
 "alerted": false,
@@ -92498,7 +92508,7 @@
 "Shield AI": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~39)",
-"streak": 923,
+"streak": 924,
 "typical": 39
 },
 "Short Story": {
@@ -92507,9 +92517,8 @@
 "typical": 19
 },
 "SiFive": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 9,
+"alerted": false,
+"streak": 0,
 "typical": 0
 },
 "Sieve": {
@@ -92790,7 +92799,7 @@
 "T-Mobile": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 184
 },
 "TENEX.AI": {
@@ -92996,7 +93005,7 @@
 "Udemy": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 19,
+"streak": 20,
 "typical": 2
 },
 "Ultima Genomics": {
@@ -93117,7 +93126,7 @@
 "Visa": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 6,
+"streak": 7,
 "typical": 51
 },
 "Vitalize": {
@@ -93178,7 +93187,7 @@
 "Wells Fargo": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 300
 },
 "Wingspan": {
@@ -93209,7 +93218,7 @@
 "Workday": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 56
 },
 "World Labs": {
@@ -93250,7 +93259,7 @@
 "Zillow": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 8,
+"streak": 9,
 "typical": 14
 },
 "Zimperium": {
@@ -93311,7 +93320,7 @@
 "eBay": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 26
 },
 "fal": {
@@ -93342,7 +93351,7 @@
 "xAI": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 55,
+"streak": 56,
 "typical": 298
 }
 },
@@ -101520,6 +101529,7 @@
 "eightfold:appliedmaterials.com:790319837932": "2026-12-01",
 "eightfold:appliedmaterials.com:790319838983": "2026-12-02",
 "eightfold:appliedmaterials.com:790319839004": "2026-12-02",
+"eightfold:appliedmaterials.com:790319839500": "2026-12-02",
 "eightfold:autodesk.com:1443152973589": "2026-10-26",
 "eightfold:autodesk.com:1443152973758": "2026-11-03",
 "eightfold:autodesk.com:1443152973824": "2026-10-29",
@@ -149744,6 +149754,7 @@
 "workday:salesforce:JR369463-1": "2026-11-25",
 "workday:salesforce:JR369466": "2026-11-24",
 "workday:salesforce:JR369467": "2026-11-25",
+"workday:salesforce:JR369468-1": "2026-12-02",
 "workday:salesforce:JR369471": "2026-11-26",
 "workday:salesforce:JR369472": "2026-11-24",
 "workday:salesforce:JR369501-1": "2026-11-25",
@@ -158053,6 +158064,7 @@
 "applied materials|manufacturing engineer ii e2 2nd shift weekend rotation": "2026-12-01",
 "applied materials|manufacturing engineer ii e2 weekend rotation": "2026-12-01",
 "applied materials|manufacturing engineer ii night shift": "2026-10-21",
+"applied materials|mechanical engineer": "2026-12-02",
 "applied materials|mechanical engineer i new college grad bachelor s austin tx": "2026-11-05",
 "applied materials|new college grad algorithm developer ii masters santa clara ca": "2026-11-23",
 "applied materials|new college grad manufacturing engineer bachelors masters austin tx": "2026-10-26",
@@ -161281,9 +161293,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 50,
+"calls": 51,
 "date": "2026-12-02",
-"usd": 0.005668
+"usd": 0.005875
 },
 "years": {
 "amazon:10583340": [
