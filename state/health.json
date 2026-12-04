@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-04T19:02:28+00:00",
+ "run_at": "2026-12-04T19:32:34+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -93,7 +93,7 @@
   },
   "Affirm": {
    "type": "greenhouse",
-   "jobs": 223,
+   "jobs": 225,
    "error": null
   },
   "AfterQuery": {
@@ -138,7 +138,7 @@
   },
   "Airbnb": {
    "type": "greenhouse",
-   "jobs": 188,
+   "jobs": 190,
    "error": null
   },
   "Airgoods": {
@@ -213,7 +213,7 @@
   },
   "Amplitude": {
    "type": "ashby",
-   "jobs": 50,
+   "jobs": 51,
    "error": null
   },
   "Analog Devices": {
@@ -403,7 +403,7 @@
   },
   "Athelas (now Commure)": {
    "type": "ashby",
-   "jobs": 76,
+   "jobs": 77,
    "error": null
   },
   "AthenaHQ": {
@@ -473,7 +473,7 @@
   },
   "Base Power": {
    "type": "ashby",
-   "jobs": 207,
+   "jobs": 206,
    "error": null
   },
   "Baseten": {
@@ -493,7 +493,7 @@
   },
   "Benchling": {
    "type": "ashby",
-   "jobs": 59,
+   "jobs": 61,
    "error": null
   },
   "Benepass": {
@@ -543,7 +543,7 @@
   },
   "Block": {
    "type": "greenhouse",
-   "jobs": 180,
+   "jobs": 181,
    "error": null
   },
   "Boku": {
@@ -798,12 +798,12 @@
   },
   "ClickUp": {
    "type": "ashby",
-   "jobs": 50,
+   "jobs": 51,
    "error": null
   },
   "Cloudflare": {
    "type": "greenhouse",
-   "jobs": 537,
+   "jobs": 539,
    "error": null
   },
   "Cloudinary": {
@@ -838,7 +838,7 @@
   },
   "Coinbase": {
    "type": "greenhouse",
-   "jobs": 262,
+   "jobs": 261,
    "error": null
   },
   "Color Health": {
@@ -883,7 +883,7 @@
   },
   "CoreWeave": {
    "type": "greenhouse",
-   "jobs": 327,
+   "jobs": 326,
    "error": null
   },
   "Couchbase": {
@@ -893,7 +893,7 @@
   },
   "Coupa": {
    "type": "lever",
-   "jobs": 38,
+   "jobs": 39,
    "error": null
   },
   "Coursera": {
@@ -918,7 +918,7 @@
   },
   "Cresta": {
    "type": "greenhouse",
-   "jobs": 71,
+   "jobs": 69,
    "error": null
   },
   "Crunchyroll": {
@@ -928,7 +928,7 @@
   },
   "Crusoe": {
    "type": "ashby",
-   "jobs": 293,
+   "jobs": 292,
    "error": null
   },
   "Curri": {
@@ -958,7 +958,7 @@
   },
   "Databricks": {
    "type": "greenhouse",
-   "jobs": 845,
+   "jobs": 846,
    "error": null
   },
   "Datafold": {
@@ -973,7 +973,7 @@
   },
   "David AI": {
    "type": "ashby",
-   "jobs": 26,
+   "jobs": 28,
    "error": null
   },
   "Decagon": {
@@ -1273,7 +1273,7 @@
   },
   "Figure AI": {
    "type": "greenhouse",
-   "jobs": 101,
+   "jobs": 102,
    "error": null
   },
   "Fin (payments)": {
@@ -1458,7 +1458,7 @@
   },
   "Google Fiber": {
    "type": "greenhouse",
-   "jobs": 77,
+   "jobs": 76,
    "error": null
   },
   "GovDash": {
@@ -1628,7 +1628,7 @@
   },
   "Honor": {
    "type": "greenhouse",
-   "jobs": 17,
+   "jobs": 16,
    "error": null
   },
   "Houzz": {
@@ -1668,7 +1668,7 @@
   },
   "Illumio": {
    "type": "ashby",
-   "jobs": 87,
+   "jobs": 88,
    "error": null
   },
   "Impossible Foods": {
@@ -1738,7 +1738,7 @@
   },
   "Instacart": {
    "type": "greenhouse",
-   "jobs": 100,
+   "jobs": 99,
    "error": null
   },
   "Instawork": {
@@ -1848,7 +1848,7 @@
   },
   "Kikoff": {
    "type": "greenhouse",
-   "jobs": 32,
+   "jobs": 33,
    "error": null
   },
   "KiloForge": {
@@ -1899,12 +1899,12 @@
   "Kyndryl": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Kyndryl Early Careers": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "LTSE": {
    "type": "greenhouse",
@@ -2008,7 +2008,7 @@
   },
   "LinkedIn": {
    "type": "smartrecruiters",
-   "jobs": 123,
+   "jobs": 124,
    "error": null
   },
   "Liquid AI": {
@@ -2253,8 +2253,8 @@
   },
   "Monolithic Power Systems": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 1,
+   "error": null
   },
   "Morpho Labs": {
    "type": "ashby",
@@ -2333,7 +2333,7 @@
   },
   "Netgear": {
    "type": "ashby",
-   "jobs": 51,
+   "jobs": 50,
    "error": null
   },
   "Netlify": {
@@ -2483,7 +2483,7 @@
   },
   "Okta": {
    "type": "greenhouse",
-   "jobs": 363,
+   "jobs": 362,
    "error": null
   },
   "Olly": {
@@ -2518,7 +2518,7 @@
   },
   "OpenAI": {
    "type": "ashby",
-   "jobs": 881,
+   "jobs": 879,
    "error": null
   },
   "OpenEvidence": {
@@ -2603,7 +2603,7 @@
   },
   "Palmstreet": {
    "type": "ashby",
-   "jobs": 6,
+   "jobs": 7,
    "error": null
   },
   "Palo Alto Networks": {
@@ -2738,7 +2738,7 @@
   },
   "Plaid": {
    "type": "ashby",
-   "jobs": 142,
+   "jobs": 141,
    "error": null
   },
   "Planet Labs": {
@@ -3003,7 +3003,7 @@
   },
   "Renesas": {
    "type": "smartrecruiters",
-   "jobs": 142,
+   "jobs": 141,
    "error": null
   },
   "Replit": {
@@ -3068,7 +3068,7 @@
   },
   "Ripple Labs": {
    "type": "greenhouse",
-   "jobs": 106,
+   "jobs": 105,
    "error": null
   },
   "Rivian": {
@@ -3083,7 +3083,7 @@
   },
   "Roblox": {
    "type": "greenhouse",
-   "jobs": 256,
+   "jobs": 257,
    "error": null
   },
   "Roboflow": {
@@ -3168,7 +3168,7 @@
   },
   "Samsara": {
    "type": "greenhouse",
-   "jobs": 299,
+   "jobs": 298,
    "error": null
   },
   "Samsung Research America": {
@@ -3264,7 +3264,7 @@
   "SiFive": {
    "type": "workday",
    "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": null
   },
   "Sieve": {
    "type": "ashby",
@@ -3288,7 +3288,7 @@
   },
   "SimplifyJobs (new grad list)": {
    "type": "simplify",
-   "jobs": 2899,
+   "jobs": 2895,
    "error": null
   },
   "SimplyInsured": {
@@ -3358,7 +3358,7 @@
   },
   "SoFi": {
    "type": "greenhouse",
-   "jobs": 59,
+   "jobs": 58,
    "error": null
   },
   "Socket": {
@@ -3603,7 +3603,7 @@
   },
   "Tenstorrent": {
    "type": "greenhouse",
-   "jobs": 137,
+   "jobs": 138,
    "error": null
   },
   "Terranova": {
@@ -3723,7 +3723,7 @@
   },
   "Twilio": {
    "type": "greenhouse",
-   "jobs": 104,
+   "jobs": 100,
    "error": null
   },
   "Twist Bioscience": {
@@ -3843,7 +3843,7 @@
   },
   "Verkada": {
    "type": "greenhouse",
-   "jobs": 342,
+   "jobs": 341,
    "error": null
   },
   "Verse Medical": {
@@ -4018,7 +4018,7 @@
   },
   "ZoomInfo": {
    "type": "greenhouse",
-   "jobs": 92,
+   "jobs": 93,
    "error": null
   },
   "Zoox": {
@@ -4033,7 +4033,7 @@
   },
   "Zuora": {
    "type": "greenhouse",
-   "jobs": 42,
+   "jobs": 41,
    "error": null
   },
   "Zus Health": {
