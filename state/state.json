@@ -11740,6 +11740,16 @@
 },
 "2026-11-16"
 ],
+"ashby:skydio:50f20574-661f-44d6-8b5f-8b442dd23b38|v3|73908d": [
+{
+"chance": 4,
+"level": "mid",
+"min_years": 1,
+"note": "Requires experience with hardware control and specific algorithms.",
+"us_ok": true
+},
+"2026-12-05"
+],
 "ashby:skydio:a48fe41b-030b-4f11-bf25-df7446151854|v3|73908d": [
 {
 "chance": 6,
@@ -78135,6 +78145,13 @@
 },
 "2026-10-30"
 ],
+"rescue:workday:salesforce:JR264438-1": [
+{
+"note": "Requires deep business and product knowledge.",
+"senior": true
+},
+"2026-12-05"
+],
 "rescue:workday:salesforce:JR325976": [
 {
 "note": "Manager roles typically require more experience.",
@@ -79436,6 +79453,20 @@
 "senior": true
 },
 "2026-11-27"
+],
+"rescue:workday:salesforce:JR369871": [
+{
+"note": "Requires significant design experience.",
+"senior": true
+},
+"2026-12-05"
+],
+"rescue:workday:salesforce:JR370016": [
+{
+"note": "Requires significant experience in architecture.",
+"senior": true
+},
+"2026-12-05"
 ],
 "rescue:workday:salesforce:JR370059-1": [
 {
@@ -94566,6 +94597,16 @@
 },
 "2026-11-25"
 ],
+"workday:salesforce:JR369959|v3|73908d": [
+{
+"chance": 4,
+"level": "mid",
+"min_years": 2,
+"note": "Requires 2-5 years of experience, not entry-level.",
+"us_ok": true
+},
+"2026-12-05"
+],
 "workday:tmobile:REQ349848-1|v3|73908d": [
 {
 "chance": 4,
@@ -95896,7 +95937,7 @@
 "Accenture": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 91,
+"streak": 92,
 "typical": 108
 },
 "Accord": {
@@ -95912,7 +95953,7 @@
 "Activision Blizzard": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 13
 },
 "Adaptive": {
@@ -95928,7 +95969,7 @@
 "Adobe": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 19
 },
 "Affirm": {
@@ -96038,8 +96079,7 @@
 },
 "Ambarella": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 0,
 "typical": 1
 },
 "Ambience Healthcare": {
@@ -96060,7 +96100,7 @@
 "Analog Devices": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 13,
+"streak": 14,
 "typical": 53
 },
 "Anchorage Digital": {
@@ -96116,7 +96156,7 @@
 "Apollo.io": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 79,
+"streak": 80,
 "typical": 39
 },
 "AppLovin": {
@@ -96187,7 +96227,7 @@
 "Arrowstreet Capital": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 114,
+"streak": 115,
 "typical": 14
 },
 "Artie": {
@@ -96453,7 +96493,7 @@
 "Broadcom": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 75,
+"streak": 76,
 "typical": 97
 },
 "Bugcrowd": {
@@ -96479,7 +96519,7 @@
 "Cadence Design Systems": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 68
 },
 "Calm": {
@@ -96525,7 +96565,7 @@
 "Capital One": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 13,
+"streak": 14,
 "typical": 251
 },
 "CaptivateIQ": {
@@ -96626,7 +96666,7 @@
 "Cisco": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 17
 },
 "ClassDojo": {
@@ -96787,7 +96827,7 @@
 "Cursor": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 206,
+"streak": 207,
 "typical": 85
 },
 "DELFI Diagnostics": {
@@ -96808,7 +96848,7 @@
 "Databricks": {
 "alerted": false,
 "streak": 0,
-"typical": 846
+"typical": 847
 },
 "Datafold": {
 "alerted": false,
@@ -96893,7 +96933,7 @@
 "Donorbox": {
 "alerted": false,
 "streak": 0,
-"typical": 5
+"typical": 6
 },
 "DoorDash": {
 "alerted": false,
@@ -97018,7 +97058,7 @@
 "Etsy": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 24,
+"streak": 25,
 "typical": 5
 },
 "Eudia": {
@@ -97063,8 +97103,7 @@
 },
 "Expedia Group": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 0,
 "typical": 66
 },
 "Extreme Networks": {
@@ -97244,9 +97283,9 @@
 "typical": 9
 },
 "Genentech": {
-"alerted": false,
+"alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 3,
+"streak": 4,
 "typical": 40
 },
 "General Proximity": {
@@ -97332,7 +97371,7 @@
 "Graphite": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 206,
+"streak": 207,
 "typical": 1
 },
 "Great Question": {
@@ -97368,13 +97407,13 @@
 "HP": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 101
 },
 "HPE / Juniper Networks": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 158,
+"streak": 159,
 "typical": 73
 },
 "HUD": {
@@ -97525,7 +97564,7 @@
 "Illumina": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 2,
+"streak": 3,
 "typical": 17
 },
 "Illumio": {
@@ -97616,7 +97655,7 @@
 "Intel": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 144
 },
 "Intro": {
@@ -97686,8 +97725,7 @@
 },
 "KLA": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 2,
+"streak": 0,
 "typical": 25
 },
 "Kaizen Labs": {
@@ -97763,13 +97801,13 @@
 "Kyndryl": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 15
 },
 "Kyndryl Early Careers": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 30
 },
 "LTSE": {
@@ -97920,7 +97958,7 @@
 "Lumentum": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 8,
+"streak": 9,
 "typical": 33
 },
 "Luminai": {
@@ -97951,7 +97989,7 @@
 "Marvell": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 45
 },
 "Mashgin": {
@@ -97967,7 +98005,7 @@
 "Mastercard": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 134,
+"streak": 135,
 "typical": 78
 },
 "MatX": {
@@ -97998,7 +98036,7 @@
 "Medtronic": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 57,
+"streak": 58,
 "typical": 182
 },
 "Mercor": {
@@ -98034,13 +98072,13 @@
 "Microchip Technology": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 25
 },
 "Micron": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 134,
+"streak": 135,
 "typical": 144
 },
 "Microsoft": {
@@ -98125,8 +98163,7 @@
 },
 "Monolithic Power Systems": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 3,
+"streak": 0,
 "typical": 2
 },
 "Morpho Labs": {
@@ -98172,13 +98209,13 @@
 "NTT DATA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 74,
+"streak": 75,
 "typical": 73
 },
 "NVIDIA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 158,
+"streak": 159,
 "typical": 120
 },
 "NXP Semiconductors": {
@@ -98355,7 +98392,7 @@
 "Offstream": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 1103,
+"streak": 1104,
 "typical": 1
 },
 "Oklo": {
@@ -98686,7 +98723,7 @@
 "Preference Model": {
 "alerted": false,
 "streak": 0,
-"typical": 6
+"typical": 7
 },
 "Prelim": {
 "alerted": false,
@@ -98696,7 +98733,7 @@
 "Priceline": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 8,
+"streak": 9,
 "typical": 4
 },
 "Prime Intellect": {
@@ -98802,7 +98839,7 @@
 "Quip": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 886,
+"streak": 887,
 "typical": 5
 },
 "Quora": {
@@ -98868,7 +98905,7 @@
 "Red Hat": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 13,
+"streak": 14,
 "typical": 17
 },
 "Reddit": {
@@ -99042,10 +99079,9 @@
 "typical": 6
 },
 "Salesforce": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 49,
-"typical": 220
+"alerted": false,
+"streak": 0,
+"typical": 206
 },
 "Salient": {
 "alerted": false,
@@ -99145,7 +99181,7 @@
 "Shield AI": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~39)",
-"streak": 1071,
+"streak": 1072,
 "typical": 39
 },
 "Short Story": {
@@ -99156,7 +99192,7 @@
 "SiFive": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 0
 },
 "Sieve": {
@@ -99207,7 +99243,7 @@
 "Skydio": {
 "alerted": false,
 "streak": 0,
-"typical": 185
+"typical": 186
 },
 "Skyways": {
 "alerted": false,
@@ -99437,7 +99473,7 @@
 "T-Mobile": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 158,
+"streak": 159,
 "typical": 184
 },
 "TENEX.AI": {
@@ -99643,7 +99679,7 @@
 "Udemy": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 167,
+"streak": 168,
 "typical": 2
 },
 "Ultima Genomics": {
@@ -99764,7 +99800,7 @@
 "Visa": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 13,
+"streak": 14,
 "typical": 79
 },
 "Vitalize": {
@@ -99825,7 +99861,7 @@
 "Wells Fargo": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 158,
+"streak": 159,
 "typical": 300
 },
 "Wingspan": {
@@ -99856,7 +99892,7 @@
 "Workday": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 152,
+"streak": 153,
 "typical": 56
 },
 "World Labs": {
@@ -99897,7 +99933,7 @@
 "Zillow": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 20,
+"streak": 21,
 "typical": 33
 },
 "Zimperium": {
@@ -99958,7 +99994,7 @@
 "eBay": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 56
 },
 "fal": {
@@ -99989,7 +100025,7 @@
 "xAI": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 203,
+"streak": 204,
 "typical": 298
 }
 },
@@ -100935,6 +100971,7 @@
 "amazon:10621439": "2026-12-04",
 "amazon:10621462": "2026-12-04",
 "amazon:10621603": "2026-12-05",
+"amazon:10621617": "2026-12-05",
 "ashby:1x:0ac33259-1b12-447c-95a3-d2d0c6b1a996": "2026-11-12",
 "ashby:1x:0eb854f8-97f7-43a0-8818-f138178586f8": "2026-11-23",
 "ashby:1x:1147901f-b444-4473-825f-21d12e435bc1": "2026-11-12",
@@ -105653,6 +105690,7 @@
 "ashby:posthog:a1639467-d34d-4817-835a-b4b5be320129": "2026-12-04",
 "ashby:posthog:b0362f5c-ce12-42cd-9e8d-f2d3085b00a0": "2026-11-12",
 "ashby:posthog:f154781c-0777-4374-8108-5140de5f3871": "2026-11-24",
+"ashby:preference-model:07bb70fd-6851-4991-9f09-266a4eb44fa4": "2026-12-05",
 "ashby:preference-model:2563c640-1933-4b18-a2d3-17cb0f5c6ccd": "2026-11-11",
 "ashby:preference-model:6bd9eb84-0824-4afd-b00d-c16fc7feb79d": "2026-11-11",
 "ashby:preference-model:8fa77b44-466b-4be8-8989-54dd0a5b3350": "2026-11-11",
@@ -106568,6 +106606,7 @@
 "ashby:skydio:4b4218a0-0025-4859-98a2-b6f2a23fc47e": "2026-11-16",
 "ashby:skydio:4cb9c624-ed0b-4dac-ae33-a4794dd01cbc": "2026-10-20",
 "ashby:skydio:4e5f44e5-f9e3-45d5-88ec-f25290f07bc9": "2026-10-29",
+"ashby:skydio:50f20574-661f-44d6-8b5f-8b442dd23b38": "2026-12-05",
 "ashby:skydio:5f0f3040-0cde-46b7-9e0e-12f820321df2": "2026-12-05",
 "ashby:skydio:60a46f73-4cde-4a78-b39e-650c31b3ff57": "2026-11-25",
 "ashby:skydio:67dbe249-d622-4b02-83bf-0f71df461384": "2026-11-17",
@@ -128679,6 +128718,8 @@
 "jibe:careers.rivian.com:39816": "2026-12-04",
 "jibe:careers.rivian.com:39880": "2026-12-03",
 "jibe:careers.rivian.com:39946": "2026-12-04",
+"jibe:careers.rivian.com:40346": "2026-12-05",
+"jibe:careers.rivian.com:40347": "2026-12-05",
 "jibe:github.careers:5478": "2026-12-04",
 "jibe:github.careers:5682": "2026-12-03",
 "jibe:github.careers:5719": "2026-10-30",
@@ -158500,6 +158541,7 @@
 "workday:salesforce:JR252142": "2026-10-30",
 "workday:salesforce:JR253369": "2026-10-23",
 "workday:salesforce:JR264377": "2026-11-19",
+"workday:salesforce:JR264438-1": "2026-12-05",
 "workday:salesforce:JR265635-1": "2026-10-26",
 "workday:salesforce:JR267880-2": "2026-11-19",
 "workday:salesforce:JR272282": "2026-10-27",
@@ -158662,6 +158704,7 @@
 "workday:salesforce:JR343084-1": "2026-11-02",
 "workday:salesforce:JR343276": "2026-10-19",
 "workday:salesforce:JR343322": "2026-10-28",
+"workday:salesforce:JR343330-1": "2026-12-05",
 "workday:salesforce:JR343418": "2026-10-26",
 "workday:salesforce:JR343588": "2026-10-30",
 "workday:salesforce:JR343623": "2026-11-17",
@@ -158795,6 +158838,7 @@
 "workday:salesforce:JR350618": "2026-10-21",
 "workday:salesforce:JR350694": "2026-10-21",
 "workday:salesforce:JR350765": "2026-10-30",
+"workday:salesforce:JR350790": "2026-12-05",
 "workday:salesforce:JR350894": "2026-11-03",
 "workday:salesforce:JR350903": "2026-11-06",
 "workday:salesforce:JR350915": "2026-10-20",
@@ -160325,6 +160369,7 @@
 "workday:salesforce:JR367772": "2026-11-09",
 "workday:salesforce:JR367789-1": "2026-11-12",
 "workday:salesforce:JR367796": "2026-11-09",
+"workday:salesforce:JR367797": "2026-12-05",
 "workday:salesforce:JR367800-1": "2026-11-16",
 "workday:salesforce:JR367801": "2026-11-16",
 "workday:salesforce:JR367806": "2026-11-12",
@@ -160363,7 +160408,9 @@
 "workday:salesforce:JR367952": "2026-11-13",
 "workday:salesforce:JR367955": "2026-11-11",
 "workday:salesforce:JR367963-1": "2026-11-30",
+"workday:salesforce:JR367969": "2026-12-05",
 "workday:salesforce:JR367975-1": "2026-11-24",
+"workday:salesforce:JR367986": "2026-12-05",
 "workday:salesforce:JR367992-1": "2026-11-17",
 "workday:salesforce:JR367999": "2026-11-12",
 "workday:salesforce:JR368000": "2026-11-11",
@@ -160534,6 +160581,8 @@
 "workday:salesforce:JR368717": "2026-12-04",
 "workday:salesforce:JR368719-1": "2026-11-30",
 "workday:salesforce:JR368726": "2026-11-25",
+"workday:salesforce:JR368731": "2026-12-05",
+"workday:salesforce:JR368732": "2026-12-05",
 "workday:salesforce:JR368741": "2026-11-21",
 "workday:salesforce:JR368745": "2026-11-24",
 "workday:salesforce:JR368748": "2026-11-18",
@@ -160550,6 +160599,7 @@
 "workday:salesforce:JR368818": "2026-12-01",
 "workday:salesforce:JR368819": "2026-11-24",
 "workday:salesforce:JR368821": "2026-11-30",
+"workday:salesforce:JR368832": "2026-12-05",
 "workday:salesforce:JR368837": "2026-12-04",
 "workday:salesforce:JR368838": "2026-11-24",
 "workday:salesforce:JR368842": "2026-11-20",
@@ -160562,6 +160612,7 @@
 "workday:salesforce:JR368864": "2026-11-23",
 "workday:salesforce:JR368867": "2026-11-25",
 "workday:salesforce:JR368868": "2026-12-02",
+"workday:salesforce:JR368869": "2026-12-05",
 "workday:salesforce:JR368871-1": "2026-11-19",
 "workday:salesforce:JR368882": "2026-11-19",
 "workday:salesforce:JR368888": "2026-11-20",
@@ -160579,6 +160630,7 @@
 "workday:salesforce:JR368922": "2026-11-24",
 "workday:salesforce:JR368923": "2026-11-20",
 "workday:salesforce:JR368927": "2026-11-19",
+"workday:salesforce:JR368928": "2026-12-05",
 "workday:salesforce:JR368938": "2026-11-19",
 "workday:salesforce:JR368945": "2026-11-19",
 "workday:salesforce:JR368947": "2026-11-20",
@@ -160607,6 +160659,7 @@
 "workday:salesforce:JR369123": "2026-11-23",
 "workday:salesforce:JR369127": "2026-11-24",
 "workday:salesforce:JR369129": "2026-11-24",
+"workday:salesforce:JR369130": "2026-12-05",
 "workday:salesforce:JR369134": "2026-11-27",
 "workday:salesforce:JR369136": "2026-12-04",
 "workday:salesforce:JR369137-2": "2026-11-30",
@@ -160621,6 +160674,7 @@
 "workday:salesforce:JR369193": "2026-11-24",
 "workday:salesforce:JR369199-1": "2026-12-02",
 "workday:salesforce:JR369213": "2026-11-21",
+"workday:salesforce:JR369214": "2026-12-05",
 "workday:salesforce:JR369219": "2026-11-22",
 "workday:salesforce:JR369226": "2026-11-30",
 "workday:salesforce:JR369227": "2026-11-30",
@@ -160683,6 +160737,7 @@
 "workday:salesforce:JR369566": "2026-11-27",
 "workday:salesforce:JR369567": "2026-11-25",
 "workday:salesforce:JR369572": "2026-12-02",
+"workday:salesforce:JR369574": "2026-12-05",
 "workday:salesforce:JR369575": "2026-11-25",
 "workday:salesforce:JR369576": "2026-12-02",
 "workday:salesforce:JR369579": "2026-11-25",
@@ -160695,6 +160750,7 @@
 "workday:salesforce:JR369601": "2026-11-26",
 "workday:salesforce:JR369604": "2026-11-27",
 "workday:salesforce:JR369607": "2026-11-26",
+"workday:salesforce:JR369612": "2026-12-05",
 "workday:salesforce:JR369613-1": "2026-11-25",
 "workday:salesforce:JR369615": "2026-11-25",
 "workday:salesforce:JR369619": "2026-11-25",
@@ -160709,8 +160765,10 @@
 "workday:salesforce:JR369704": "2026-11-28",
 "workday:salesforce:JR369706": "2026-12-01",
 "workday:salesforce:JR369713": "2026-11-27",
+"workday:salesforce:JR369714": "2026-12-05",
 "workday:salesforce:JR369715": "2026-11-27",
 "workday:salesforce:JR369721": "2026-12-04",
+"workday:salesforce:JR369724": "2026-12-05",
 "workday:salesforce:JR369729": "2026-12-02",
 "workday:salesforce:JR369730": "2026-11-27",
 "workday:salesforce:JR369732-1": "2026-11-30",
@@ -160740,6 +160798,9 @@
 "workday:salesforce:JR369849": "2026-12-02",
 "workday:salesforce:JR369851": "2026-12-02",
 "workday:salesforce:JR369852-1": "2026-11-30",
+"workday:salesforce:JR369871": "2026-12-05",
+"workday:salesforce:JR369872": "2026-12-05",
+"workday:salesforce:JR369873-1": "2026-12-05",
 "workday:salesforce:JR369875": "2026-12-04",
 "workday:salesforce:JR369891": "2026-12-01",
 "workday:salesforce:JR369892-1": "2026-12-04",
@@ -160751,26 +160812,46 @@
 "workday:salesforce:JR369943-1": "2026-12-01",
 "workday:salesforce:JR369945": "2026-12-01",
 "workday:salesforce:JR369946": "2026-12-01",
+"workday:salesforce:JR369959": "2026-12-05",
 "workday:salesforce:JR369961": "2026-12-04",
 "workday:salesforce:JR369976": "2026-12-04",
 "workday:salesforce:JR369978": "2026-12-02",
 "workday:salesforce:JR369992": "2026-12-02",
 "workday:salesforce:JR369993": "2026-12-01",
+"workday:salesforce:JR370001": "2026-12-05",
+"workday:salesforce:JR370010": "2026-12-05",
+"workday:salesforce:JR370016": "2026-12-05",
+"workday:salesforce:JR370051": "2026-12-05",
 "workday:salesforce:JR370059-1": "2026-12-04",
 "workday:salesforce:JR370061-1": "2026-12-02",
 "workday:salesforce:JR370070": "2026-12-02",
 "workday:salesforce:JR370073": "2026-12-02",
 "workday:salesforce:JR370076": "2026-12-02",
 "workday:salesforce:JR370101": "2026-12-02",
+"workday:salesforce:JR370103": "2026-12-05",
+"workday:salesforce:JR370105": "2026-12-05",
 "workday:salesforce:JR370107": "2026-12-04",
+"workday:salesforce:JR370124": "2026-12-05",
+"workday:salesforce:JR370143": "2026-12-05",
+"workday:salesforce:JR370174": "2026-12-05",
 "workday:salesforce:JR370331": "2026-12-04",
 "workday:salesforce:JR370346": "2026-12-04",
 "workday:salesforce:JR370358": "2026-12-04",
+"workday:salesforce:JR370361": "2026-12-05",
 "workday:salesforce:JR370362": "2026-12-04",
 "workday:salesforce:JR370364": "2026-12-04",
+"workday:salesforce:JR370379": "2026-12-05",
 "workday:salesforce:JR370414": "2026-12-04",
 "workday:salesforce:JR370420": "2026-12-04",
+"workday:salesforce:JR370421": "2026-12-05",
 "workday:salesforce:JR370422": "2026-12-04",
+"workday:salesforce:JR370444": "2026-12-05",
+"workday:salesforce:JR370485": "2026-12-05",
+"workday:salesforce:JR370514": "2026-12-05",
+"workday:salesforce:JR370541": "2026-12-05",
+"workday:salesforce:JR370548": "2026-12-05",
+"workday:salesforce:JR370552": "2026-12-05",
+"workday:salesforce:JR370559": "2026-12-05",
 "workday:tmobile:REQ330669": "2026-11-27",
 "workday:tmobile:REQ339040-1": "2026-11-17",
 "workday:tmobile:REQ346692": "2026-10-22",
@@ -171935,6 +172016,7 @@
 "salesforce|specialist solution engineer": "2026-10-20",
 "salesforce|specialist solution engineer analytics tableau": "2026-10-20",
 "salesforce|sre systems engineer ts sci clearance": "2026-11-02",
+"salesforce|success analyst": "2026-12-05",
 "salesforce|systems engineer": "2026-10-26",
 "salesforce|systems engineering associate early talent": "2026-11-05",
 "salesforce|technical product marketing manager demo engineering": "2026-11-18",
@@ -172041,6 +172123,7 @@
 "silna health|ai deployment analyst": "2026-11-17",
 "simventions|software developer 1": "2026-12-04",
 "skild ai|junior it support engineer": "2026-10-29",
+"skydio|autonomy engineer planning and controls": "2026-12-05",
 "skydio|autonomy software engineer": "2026-11-30",
 "skydio|flight test engineer camera quality": "2026-10-20",
 "skydio|product design engineer early career": "2026-11-24",
@@ -172606,9 +172689,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 55,
+"calls": 60,
 "date": "2026-12-05",
-"usd": 0.008603
+"usd": 0.009275
 },
 "years": {
 "amazon:10583340": [
