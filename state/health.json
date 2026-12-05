@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-05T10:02:31+00:00",
+ "run_at": "2026-12-05T10:32:14+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -778,8 +778,8 @@
   },
   "Cisco": {
    "type": "workday",
-   "jobs": 10,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ClassDojo": {
    "type": "ashby",
@@ -1508,8 +1508,8 @@
   },
   "HP": {
    "type": "workday",
-   "jobs": 76,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "HPE / Juniper Networks": {
    "type": "workday",
@@ -1823,8 +1823,8 @@
   },
   "KLA": {
    "type": "workday",
-   "jobs": 18,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Kaizen Labs": {
    "type": "ashby",
@@ -2808,8 +2808,8 @@
   },
   "Priceline": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 3,
+   "error": null
   },
   "Prime Intellect": {
    "type": "ashby",
@@ -3153,7 +3153,7 @@
   },
   "Salesforce": {
    "type": "workday",
-   "jobs": 167,
+   "jobs": 168,
    "error": null
   },
   "Salient": {
@@ -3264,7 +3264,7 @@
   "SiFive": {
    "type": "workday",
    "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": null
   },
   "Sieve": {
    "type": "ashby",
@@ -3288,7 +3288,7 @@
   },
   "SimplifyJobs (new grad list)": {
    "type": "simplify",
-   "jobs": 3107,
+   "jobs": 3109,
    "error": null
   },
   "SimplyInsured": {
