@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-05T09:01:54+00:00",
+ "run_at": "2026-12-05T09:32:34+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -88,8 +88,8 @@
   },
   "Adobe": {
    "type": "workday",
-   "jobs": 16,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Affirm": {
    "type": "greenhouse",
@@ -219,7 +219,7 @@
   "Analog Devices": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Anchorage Digital": {
    "type": "lever",
@@ -344,7 +344,7 @@
   "Arrowstreet Capital": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Artie": {
    "type": "ashby",
@@ -609,7 +609,7 @@
   "Broadcom": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Bugcrowd": {
    "type": "greenhouse",
@@ -634,7 +634,7 @@
   "Cadence Design Systems": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Calm": {
    "type": "greenhouse",
@@ -1509,7 +1509,7 @@
   "HP": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "HPE / Juniper Networks": {
    "type": "workday",
@@ -1664,7 +1664,7 @@
   "Illumina": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Illumio": {
    "type": "ashby",
@@ -1754,7 +1754,7 @@
   "Intel": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Intro": {
    "type": "ashby",
@@ -1824,7 +1824,7 @@
   "KLA": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Kaizen Labs": {
    "type": "ashby",
@@ -1899,12 +1899,12 @@
   "Kyndryl": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Kyndryl Early Careers": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "LTSE": {
    "type": "greenhouse",
@@ -2084,7 +2084,7 @@
   "Marvell": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Mashgin": {
    "type": "lever",
@@ -2099,7 +2099,7 @@
   "Mastercard": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "MatX": {
    "type": "ashby",
@@ -2129,7 +2129,7 @@
   "Medtronic": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Mercor": {
    "type": "ashby",
@@ -2163,13 +2163,13 @@
   },
   "Microchip Technology": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 8,
+   "error": null
   },
   "Micron": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Microsoft": {
    "type": "eightfold",
@@ -2608,8 +2608,8 @@
   },
   "Palo Alto Networks": {
    "type": "talentbrew",
-   "jobs": 0,
-   "error": "IncompleteRead: IncompleteRead(353208 bytes read)"
+   "jobs": 1193,
+   "error": null
   },
   "Panasonic North America": {
    "type": "jibe",
@@ -3264,7 +3264,7 @@
   "SiFive": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Sieve": {
    "type": "ashby",
@@ -3544,7 +3544,7 @@
   "T-Mobile": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "TENEX.AI": {
    "type": "ashby",
@@ -3869,7 +3869,7 @@
   "Visa": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Vitalize": {
    "type": "ashby",
@@ -3929,7 +3929,7 @@
   "Wells Fargo": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Wingspan": {
    "type": "greenhouse",
