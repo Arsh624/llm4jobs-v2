@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-05T16:02:29+00:00",
+ "run_at": "2026-12-05T16:32:12+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -344,7 +344,7 @@
   "Arrowstreet Capital": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Artie": {
    "type": "ashby",
@@ -778,8 +778,8 @@
   },
   "Cisco": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 10,
+   "error": null
   },
   "ClassDojo": {
    "type": "ashby",
@@ -1168,8 +1168,8 @@
   },
   "Etsy": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 5,
+   "error": null
   },
   "Eudia": {
    "type": "greenhouse",
@@ -1904,7 +1904,7 @@
   "Kyndryl Early Careers": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "LTSE": {
    "type": "greenhouse",
@@ -2043,7 +2043,7 @@
   },
   "Lucid Motors": {
    "type": "greenhouse",
-   "jobs": 522,
+   "jobs": 521,
    "error": null
   },
   "Luma AI": {
@@ -2863,7 +2863,7 @@
   },
   "Pure Storage": {
    "type": "greenhouse",
-   "jobs": 437,
+   "jobs": 436,
    "error": null
   },
   "Pylon": {
@@ -3078,7 +3078,7 @@
   },
   "Robinhood": {
    "type": "greenhouse",
-   "jobs": 182,
+   "jobs": 181,
    "error": null
   },
   "Roblox": {
@@ -3133,8 +3133,8 @@
   },
   "SK hynix America": {
    "type": "greenhouse",
-   "jobs": 48,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "SafeBreach": {
    "type": "greenhouse",
@@ -3303,8 +3303,8 @@
   },
   "Skild AI": {
    "type": "greenhouse",
-   "jobs": 56,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Skip": {
    "type": "ashby",
@@ -3538,7 +3538,7 @@
   },
   "Synopsys": {
    "type": "talentbrew",
-   "jobs": 793,
+   "jobs": 792,
    "error": null
   },
   "T-Mobile": {
