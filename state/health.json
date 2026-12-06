@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-06T06:32:11+00:00",
+ "run_at": "2026-12-06T07:02:15+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -1388,8 +1388,8 @@
   },
   "Genentech": {
    "type": "workday",
-   "jobs": 36,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "General Proximity": {
    "type": "greenhouse",
@@ -1899,12 +1899,12 @@
   "Kyndryl": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Kyndryl Early Careers": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "LTSE": {
    "type": "greenhouse",
@@ -3353,7 +3353,7 @@
   },
   "Snowflake": {
    "type": "ashby",
-   "jobs": 398,
+   "jobs": 399,
    "error": null
   },
   "SoFi": {
