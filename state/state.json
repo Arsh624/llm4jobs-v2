@@ -96191,7 +96191,8 @@
 },
 "Accenture": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 65
 },
 "Accord": {
@@ -96207,7 +96208,7 @@
 "Activision Blizzard": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 15,
+"streak": 16,
 "typical": 13
 },
 "Adaptive": {
@@ -96223,7 +96224,7 @@
 "Adobe": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 7
 },
 "Affirm": {
@@ -96254,7 +96255,7 @@
 "Agoda": {
 "alerted": false,
 "streak": 0,
-"typical": 324
+"typical": 323
 },
 "Ai2": {
 "alerted": false,
@@ -96279,7 +96280,7 @@
 "Airgoods": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 35,
+"streak": 36,
 "typical": 3
 },
 "Airtable": {
@@ -96354,8 +96355,7 @@
 },
 "Analog Devices": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 2,
+"streak": 0,
 "typical": 39
 },
 "Anchorage Digital": {
@@ -96411,7 +96411,7 @@
 "Apollo.io": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 148,
+"streak": 149,
 "typical": 39
 },
 "AppLovin": {
@@ -96482,7 +96482,7 @@
 "Arrowstreet Capital": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 14
 },
 "Artie": {
@@ -96746,9 +96746,9 @@
 "typical": 75
 },
 "Broadcom": {
-"alerted": false,
+"alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 3,
+"streak": 4,
 "typical": 21
 },
 "Bugcrowd": {
@@ -96774,7 +96774,7 @@
 "Cadence Design Systems": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 2,
+"streak": 3,
 "typical": 37
 },
 "Calm": {
@@ -96920,7 +96920,7 @@
 "Cisco": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 5
 },
 "ClassDojo": {
@@ -97081,7 +97081,7 @@
 "Cursor": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 275,
+"streak": 276,
 "typical": 85
 },
 "DELFI Diagnostics": {
@@ -97192,7 +97192,7 @@
 "DoorDash": {
 "alerted": false,
 "streak": 0,
-"typical": 401
+"typical": 402
 },
 "Doppel": {
 "alerted": false,
@@ -97312,7 +97312,7 @@
 "Etsy": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 23,
+"streak": 24,
 "typical": 5
 },
 "Eudia": {
@@ -97539,7 +97539,7 @@
 "Genentech": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 5,
+"streak": 6,
 "typical": 20
 },
 "General Proximity": {
@@ -97625,7 +97625,7 @@
 "Graphite": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 275,
+"streak": 276,
 "typical": 1
 },
 "Great Question": {
@@ -97661,13 +97661,13 @@
 "HP": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 45
 },
 "HPE / Juniper Networks": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 227,
+"streak": 228,
 "typical": 73
 },
 "HUD": {
@@ -97818,7 +97818,7 @@
 "Illumina": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 7,
+"streak": 8,
 "typical": 10
 },
 "Illumio": {
@@ -97909,7 +97909,7 @@
 "Intel": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 73,
+"streak": 74,
 "typical": 144
 },
 "Intro": {
@@ -97980,7 +97980,7 @@
 "KLA": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 2,
+"streak": 3,
 "typical": 14
 },
 "Kaizen Labs": {
@@ -98055,14 +98055,12 @@
 },
 "Kyndryl": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 2,
+"streak": 0,
 "typical": 15
 },
 "Kyndryl Early Careers": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"alerted": false,
+"streak": 0,
 "typical": 30
 },
 "LTSE": {
@@ -98203,7 +98201,7 @@
 "Lucid Motors": {
 "alerted": false,
 "streak": 0,
-"typical": 521
+"typical": 524
 },
 "Luma AI": {
 "alerted": false,
@@ -98213,7 +98211,7 @@
 "Lumentum": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 14,
+"streak": 15,
 "typical": 28
 },
 "Luminai": {
@@ -98242,10 +98240,9 @@
 "typical": 95
 },
 "Marvell": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 9,
-"typical": 28
+"alerted": false,
+"streak": 0,
+"typical": 27
 },
 "Mashgin": {
 "alerted": false,
@@ -98260,7 +98257,7 @@
 "Mastercard": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 2,
+"streak": 3,
 "typical": 43
 },
 "MatX": {
@@ -98291,7 +98288,7 @@
 "Medtronic": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 29,
+"streak": 30,
 "typical": 120
 },
 "Mercor": {
@@ -98326,14 +98323,13 @@
 },
 "Microchip Technology": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 3,
+"streak": 0,
 "typical": 4
 },
 "Micron": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 203,
+"streak": 204,
 "typical": 144
 },
 "Microsoft": {
@@ -98464,13 +98460,13 @@
 "NTT DATA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 143,
+"streak": 144,
 "typical": 73
 },
 "NVIDIA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 227,
+"streak": 228,
 "typical": 120
 },
 "NXP Semiconductors": {
@@ -98647,7 +98643,7 @@
 "Offstream": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 1172,
+"streak": 1173,
 "typical": 1
 },
 "Oklo": {
@@ -98986,10 +98982,9 @@
 "typical": 7
 },
 "Priceline": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 20,
-"typical": 3
+"alerted": false,
+"streak": 0,
+"typical": 2
 },
 "Prime Intellect": {
 "alerted": false,
@@ -99094,7 +99089,7 @@
 "Quip": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 955,
+"streak": 956,
 "typical": 5
 },
 "Quora": {
@@ -99160,7 +99155,7 @@
 "Red Hat": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 6,
+"streak": 7,
 "typical": 8
 },
 "Reddit": {
@@ -99336,7 +99331,7 @@
 "Salesforce": {
 "alerted": false,
 "streak": 0,
-"typical": 123
+"typical": 124
 },
 "Salient": {
 "alerted": false,
@@ -99436,7 +99431,7 @@
 "Shield AI": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~39)",
-"streak": 1140,
+"streak": 1141,
 "typical": 39
 },
 "Short Story": {
@@ -99446,8 +99441,7 @@
 },
 "SiFive": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 0,
 "typical": 0
 },
 "Sieve": {
@@ -99723,12 +99717,12 @@
 "Synopsys": {
 "alerted": false,
 "streak": 0,
-"typical": 793
+"typical": 792
 },
 "T-Mobile": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 227,
+"streak": 228,
 "typical": 184
 },
 "TENEX.AI": {
@@ -99934,7 +99928,7 @@
 "Udemy": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 236,
+"streak": 237,
 "typical": 2
 },
 "Ultima Genomics": {
@@ -100053,9 +100047,9 @@
 "typical": 28
 },
 "Visa": {
-"alerted": false,
+"alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 3,
+"streak": 4,
 "typical": 44
 },
 "Vitalize": {
@@ -100116,7 +100110,7 @@
 "Wells Fargo": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 35,
+"streak": 36,
 "typical": 300
 },
 "Wingspan": {
@@ -100147,7 +100141,7 @@
 "Workday": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 221,
+"streak": 222,
 "typical": 56
 },
 "World Labs": {
@@ -100188,7 +100182,7 @@
 "Zillow": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 2,
+"streak": 3,
 "typical": 18
 },
 "Zimperium": {
@@ -100249,7 +100243,7 @@
 "eBay": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 35,
+"streak": 36,
 "typical": 38
 },
 "fal": {
@@ -100280,7 +100274,7 @@
 "xAI": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 272,
+"streak": 273,
 "typical": 298
 }
 },
@@ -119672,6 +119666,9 @@
 "greenhouse:lucidmotors:5299248007": "2026-11-18",
 "greenhouse:lucidmotors:5299250007": "2026-11-18",
 "greenhouse:lucidmotors:5299617007": "2026-12-03",
+"greenhouse:lucidmotors:5299651007": "2026-12-06",
+"greenhouse:lucidmotors:5299759007": "2026-12-06",
+"greenhouse:lucidmotors:5299781007": "2026-12-06",
 "greenhouse:lucidmotors:5300585007": "2026-11-18",
 "greenhouse:lucidmotors:5300685007": "2026-12-03",
 "greenhouse:lucidmotors:5300776007": "2026-11-18",
