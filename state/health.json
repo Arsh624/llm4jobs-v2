@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-06T20:02:14+00:00",
+ "run_at": "2026-12-06T20:32:18+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -344,7 +344,7 @@
   "Arrowstreet Capital": {
    "type": "workday",
    "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": null
   },
   "Artie": {
    "type": "ashby",
@@ -608,8 +608,8 @@
   },
   "Broadcom": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 21,
+   "error": null
   },
   "Bugcrowd": {
    "type": "greenhouse",
@@ -1388,8 +1388,8 @@
   },
   "Genentech": {
    "type": "workday",
-   "jobs": 20,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "General Proximity": {
    "type": "greenhouse",
@@ -1823,8 +1823,8 @@
   },
   "KLA": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 14,
+   "error": null
   },
   "Kaizen Labs": {
    "type": "ashby",
@@ -1899,12 +1899,12 @@
   "Kyndryl": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Kyndryl Early Careers": {
    "type": "workday",
    "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": null
   },
   "LTSE": {
    "type": "greenhouse",
