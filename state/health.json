@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-06T12:02:36+00:00",
+ "run_at": "2026-12-06T12:32:10+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -58,8 +58,8 @@
   },
   "Accenture": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 65,
+   "error": null
   },
   "Accord": {
    "type": "ashby",
@@ -293,7 +293,7 @@
   },
   "AppsFlyer": {
    "type": "greenhouse",
-   "jobs": 50,
+   "jobs": 49,
    "error": null
   },
   "Aptos Labs": {
@@ -3264,7 +3264,7 @@
   "SiFive": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Sieve": {
    "type": "ashby",
