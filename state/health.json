@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-07T08:02:20+00:00",
+ "run_at": "2026-12-07T08:32:22+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -59,7 +59,7 @@
   "Accenture": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Accord": {
    "type": "ashby",
@@ -88,8 +88,8 @@
   },
   "Adobe": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 3,
+   "error": null
   },
   "Affirm": {
    "type": "greenhouse",
@@ -218,8 +218,8 @@
   },
   "Analog Devices": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 14,
+   "error": null
   },
   "Anchorage Digital": {
    "type": "lever",
@@ -344,7 +344,7 @@
   "Arrowstreet Capital": {
    "type": "workday",
    "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": null
   },
   "Artie": {
    "type": "ashby",
@@ -948,7 +948,7 @@
   },
   "DRW": {
    "type": "greenhouse",
-   "jobs": 148,
+   "jobs": 149,
    "error": null
   },
   "Darwin": {
@@ -1123,7 +1123,7 @@
   },
   "ElevenLabs": {
    "type": "ashby",
-   "jobs": 94,
+   "jobs": 93,
    "error": null
   },
   "EliseAI": {
@@ -1253,7 +1253,7 @@
   },
   "Fastly": {
    "type": "greenhouse",
-   "jobs": 50,
+   "jobs": 49,
    "error": null
   },
   "Field AI": {
@@ -1298,7 +1298,7 @@
   },
   "Flagright": {
    "type": "ashby",
-   "jobs": 13,
+   "jobs": 12,
    "error": null
   },
   "FleetWorks": {
@@ -1508,8 +1508,8 @@
   },
   "HP": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 27,
+   "error": null
   },
   "HPE / Juniper Networks": {
    "type": "workday",
@@ -1518,7 +1518,7 @@
   },
   "HUD": {
    "type": "ashby",
-   "jobs": 43,
+   "jobs": 41,
    "error": null
   },
   "HackerOne": {
@@ -1663,8 +1663,8 @@
   },
   "Illumina": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 5,
+   "error": null
   },
   "Illumio": {
    "type": "ashby",
@@ -1823,8 +1823,8 @@
   },
   "KLA": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 11,
+   "error": null
   },
   "Kaizen Labs": {
    "type": "ashby",
@@ -1899,12 +1899,12 @@
   "Kyndryl": {
    "type": "workday",
    "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": null
   },
   "Kyndryl Early Careers": {
    "type": "workday",
    "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": null
   },
   "LTSE": {
    "type": "greenhouse",
@@ -2043,7 +2043,7 @@
   },
   "Lucid Motors": {
    "type": "greenhouse",
-   "jobs": 525,
+   "jobs": 526,
    "error": null
   },
   "Luma AI": {
@@ -2053,8 +2053,8 @@
   },
   "Lumentum": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 16,
+   "error": null
   },
   "Luminai": {
    "type": "ashby",
@@ -2163,8 +2163,8 @@
   },
   "Microchip Technology": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 1,
+   "error": null
   },
   "Micron": {
    "type": "workday",
@@ -2173,7 +2173,7 @@
   },
   "Microsoft": {
    "type": "eightfold",
-   "jobs": 80,
+   "jobs": 90,
    "error": null
   },
   "Middesk": {
@@ -2978,8 +2978,8 @@
   },
   "Red Hat": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 11,
+   "error": null
   },
   "Reddit": {
    "type": "greenhouse",
@@ -3153,7 +3153,7 @@
   },
   "Salesforce": {
    "type": "workday",
-   "jobs": 76,
+   "jobs": 81,
    "error": null
   },
   "Salient": {
@@ -3288,7 +3288,7 @@
   },
   "SimplifyJobs (new grad list)": {
    "type": "simplify",
-   "jobs": 3102,
+   "jobs": 3101,
    "error": null
   },
   "SimplyInsured": {
@@ -3418,7 +3418,7 @@
   },
   "SpotOn": {
    "type": "ashby",
-   "jobs": 66,
+   "jobs": 67,
    "error": null
   },
   "Spotify": {
@@ -3538,7 +3538,7 @@
   },
   "Synopsys": {
    "type": "talentbrew",
-   "jobs": 792,
+   "jobs": 791,
    "error": null
   },
   "T-Mobile": {
@@ -3868,8 +3868,8 @@
   },
   "Visa": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 18,
+   "error": null
   },
   "Vitalize": {
    "type": "ashby",
@@ -3998,8 +3998,8 @@
   },
   "Zillow": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 15,
+   "error": null
   },
   "Zimperium": {
    "type": "lever",
@@ -4028,7 +4028,7 @@
   },
   "Zscaler": {
    "type": "greenhouse",
-   "jobs": 366,
+   "jobs": 365,
    "error": null
   },
   "Zuora": {
@@ -4058,8 +4058,8 @@
   },
   "eBay": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 18,
+   "error": null
   },
   "fal": {
    "type": "ashby",
