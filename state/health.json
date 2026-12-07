@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-07T09:55:26+00:00",
+ "run_at": "2026-12-07T10:02:14+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -59,7 +59,7 @@
   "Accenture": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Accord": {
    "type": "ashby",
@@ -253,7 +253,7 @@
   },
   "Anthropic": {
    "type": "greenhouse",
-   "jobs": 665,
+   "jobs": 666,
    "error": null
   },
   "Anyscale": {
@@ -1213,7 +1213,7 @@
   },
   "Expedia Group": {
    "type": "workday",
-   "jobs": 20,
+   "jobs": 21,
    "error": null
   },
   "Extreme Networks": {
@@ -2098,8 +2098,8 @@
   },
   "Mastercard": {
    "type": "workday",
-   "jobs": 30,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "MatX": {
    "type": "ashby",
@@ -2543,7 +2543,7 @@
   },
   "Optiver": {
    "type": "greenhouse",
-   "jobs": 141,
+   "jobs": 142,
    "error": null
   },
   "OpusClip": {
