@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-08T05:02:06+00:00",
+ "run_at": "2026-12-08T05:32:19+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -59,7 +59,7 @@
   "Accenture": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Accord": {
    "type": "ashby",
@@ -73,8 +73,8 @@
   },
   "Activision Blizzard": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 1,
+   "error": null
   },
   "Adaptive": {
    "type": "ashby",
@@ -118,7 +118,7 @@
   },
   "Agoda": {
    "type": "greenhouse",
-   "jobs": 314,
+   "jobs": 315,
    "error": null
   },
   "Ai2": {
@@ -608,8 +608,8 @@
   },
   "Broadcom": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 28,
+   "error": null
   },
   "Bugcrowd": {
    "type": "greenhouse",
@@ -678,7 +678,7 @@
   },
   "Capital One": {
    "type": "workday",
-   "jobs": 146,
+   "jobs": 147,
    "error": null
   },
   "CaptivateIQ": {
@@ -713,7 +713,7 @@
   },
   "Cerebras": {
    "type": "ashby",
-   "jobs": 111,
+   "jobs": 110,
    "error": null
   },
   "Character.AI": {
@@ -948,7 +948,7 @@
   },
   "DRW": {
    "type": "greenhouse",
-   "jobs": 150,
+   "jobs": 151,
    "error": null
   },
   "Darwin": {
@@ -1113,7 +1113,7 @@
   },
   "Elastic": {
    "type": "greenhouse",
-   "jobs": 370,
+   "jobs": 372,
    "error": null
   },
   "Electric Air": {
@@ -1298,7 +1298,7 @@
   },
   "Flagright": {
    "type": "ashby",
-   "jobs": 12,
+   "jobs": 9,
    "error": null
   },
   "FleetWorks": {
@@ -1763,8 +1763,8 @@
   },
   "Intuit": {
    "type": "talentbrew",
-   "jobs": 608,
-   "error": null
+   "jobs": 0,
+   "error": "IncompleteRead: IncompleteRead(832902 bytes read)"
   },
   "Invert": {
    "type": "ashby",
@@ -1899,12 +1899,12 @@
   "Kyndryl": {
    "type": "workday",
    "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": null
   },
   "Kyndryl Early Careers": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "LTSE": {
    "type": "greenhouse",
@@ -2063,7 +2063,7 @@
   },
   "Lyft": {
    "type": "greenhouse",
-   "jobs": 147,
+   "jobs": 146,
    "error": null
   },
   "Mach9": {
@@ -2098,8 +2098,8 @@
   },
   "Mastercard": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 53,
+   "error": null
   },
   "MatX": {
    "type": "ashby",
@@ -2163,8 +2163,8 @@
   },
   "Microchip Technology": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 9,
+   "error": null
   },
   "Micron": {
    "type": "workday",
@@ -2483,7 +2483,7 @@
   },
   "Okta": {
    "type": "greenhouse",
-   "jobs": 350,
+   "jobs": 349,
    "error": null
   },
   "Olly": {
@@ -2758,7 +2758,7 @@
   },
   "Podium": {
    "type": "greenhouse",
-   "jobs": 71,
+   "jobs": 72,
    "error": null
   },
   "Podium Automation": {
@@ -2978,8 +2978,8 @@
   },
   "Red Hat": {
    "type": "workday",
-   "jobs": 21,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Reddit": {
    "type": "greenhouse",
@@ -3153,7 +3153,7 @@
   },
   "Salesforce": {
    "type": "workday",
-   "jobs": 139,
+   "jobs": 140,
    "error": null
   },
   "Salient": {
@@ -3503,7 +3503,7 @@
   },
   "Suno": {
    "type": "ashby",
-   "jobs": 50,
+   "jobs": 51,
    "error": null
   },
   "Supabase": {
@@ -3868,8 +3868,8 @@
   },
   "Visa": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 27,
+   "error": null
   },
   "Vitalize": {
    "type": "ashby",
@@ -4028,7 +4028,7 @@
   },
   "Zscaler": {
    "type": "greenhouse",
-   "jobs": 364,
+   "jobs": 363,
    "error": null
   },
   "Zuora": {
