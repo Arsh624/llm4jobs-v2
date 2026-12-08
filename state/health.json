@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-08T06:02:11+00:00",
+ "run_at": "2026-12-08T06:32:26+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -59,7 +59,7 @@
   "Accenture": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Accord": {
    "type": "ashby",
@@ -138,7 +138,7 @@
   },
   "Airbnb": {
    "type": "greenhouse",
-   "jobs": 191,
+   "jobs": 192,
    "error": null
   },
   "Airgoods": {
@@ -218,8 +218,8 @@
   },
   "Analog Devices": {
    "type": "workday",
-   "jobs": 20,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Anchorage Digital": {
    "type": "lever",
@@ -528,7 +528,7 @@
   },
   "Bitmovin": {
    "type": "greenhouse",
-   "jobs": 10,
+   "jobs": 9,
    "error": null
   },
   "Bland AI": {
@@ -678,7 +678,7 @@
   },
   "Capital One": {
    "type": "workday",
-   "jobs": 147,
+   "jobs": 148,
    "error": null
   },
   "CaptivateIQ": {
@@ -1123,7 +1123,7 @@
   },
   "ElevenLabs": {
    "type": "ashby",
-   "jobs": 91,
+   "jobs": 92,
    "error": null
   },
   "EliseAI": {
@@ -1163,13 +1163,13 @@
   },
   "Etched": {
    "type": "ashby",
-   "jobs": 119,
+   "jobs": 118,
    "error": null
   },
   "Etsy": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 2,
+   "error": null
   },
   "Eudia": {
    "type": "greenhouse",
@@ -1213,7 +1213,7 @@
   },
   "Expedia Group": {
    "type": "workday",
-   "jobs": 28,
+   "jobs": 29,
    "error": null
   },
   "Extreme Networks": {
@@ -1663,8 +1663,8 @@
   },
   "Illumina": {
    "type": "workday",
-   "jobs": 9,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Illumio": {
    "type": "ashby",
@@ -2163,8 +2163,8 @@
   },
   "Microchip Technology": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 9,
+   "error": null
   },
   "Micron": {
    "type": "workday",
@@ -2348,12 +2348,12 @@
   },
   "Netradyne": {
    "type": "greenhouse",
-   "jobs": 36,
+   "jobs": 35,
    "error": null
   },
   "Netskope": {
    "type": "greenhouse",
-   "jobs": 132,
+   "jobs": 131,
    "error": null
   },
   "Neuralink": {
@@ -2363,7 +2363,7 @@
   },
   "New Relic": {
    "type": "greenhouse",
-   "jobs": 41,
+   "jobs": 40,
    "error": null
   },
   "NewsBreak": {
@@ -2483,7 +2483,7 @@
   },
   "Okta": {
    "type": "greenhouse",
-   "jobs": 349,
+   "jobs": 348,
    "error": null
   },
   "Olly": {
@@ -2588,7 +2588,7 @@
   },
   "PagerDuty": {
    "type": "greenhouse",
-   "jobs": 51,
+   "jobs": 52,
    "error": null
   },
   "Pair Team": {
@@ -3153,7 +3153,7 @@
   },
   "Salesforce": {
    "type": "workday",
-   "jobs": 138,
+   "jobs": 140,
    "error": null
   },
   "Salient": {
@@ -3288,7 +3288,7 @@
   },
   "SimplifyJobs (new grad list)": {
    "type": "simplify",
-   "jobs": 3107,
+   "jobs": 3106,
    "error": null
   },
   "SimplyInsured": {
@@ -3483,7 +3483,7 @@
   },
   "Stripe": {
    "type": "greenhouse",
-   "jobs": 742,
+   "jobs": 741,
    "error": null
   },
   "Stuut": {
@@ -3868,8 +3868,8 @@
   },
   "Visa": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 27,
+   "error": null
   },
   "Vitalize": {
    "type": "ashby",
