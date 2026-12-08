@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-08T00:02:11+00:00",
+ "run_at": "2026-12-08T00:32:13+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -28,8 +28,8 @@
   },
   "AMCA": {
    "type": "greenhouse",
-   "jobs": 5,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "AMD": {
    "type": "jibe",
@@ -233,7 +233,7 @@
   },
   "Anduril": {
    "type": "greenhouse",
-   "jobs": 2602,
+   "jobs": 2604,
    "error": null
   },
   "AngelList": {
@@ -253,7 +253,7 @@
   },
   "Anthropic": {
    "type": "greenhouse",
-   "jobs": 679,
+   "jobs": 680,
    "error": null
   },
   "Anyscale": {
@@ -288,7 +288,7 @@
   },
   "Applied Materials": {
    "type": "eightfold",
-   "jobs": 20,
+   "jobs": 30,
    "error": null
   },
   "AppsFlyer": {
@@ -598,7 +598,7 @@
   },
   "Brex": {
    "type": "greenhouse",
-   "jobs": 261,
+   "jobs": 263,
    "error": null
   },
   "Brilliant Earth": {
@@ -668,7 +668,7 @@
   },
   "Cantina": {
    "type": "ashby",
-   "jobs": 20,
+   "jobs": 21,
    "error": null
   },
   "Cape": {
@@ -928,7 +928,7 @@
   },
   "Crusoe": {
    "type": "ashby",
-   "jobs": 282,
+   "jobs": 283,
    "error": null
   },
   "Curri": {
@@ -1193,7 +1193,7 @@
   },
   "Everlane": {
    "type": "greenhouse",
-   "jobs": 30,
+   "jobs": 31,
    "error": null
   },
   "Everlaw": {
@@ -1388,8 +1388,8 @@
   },
   "Genentech": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 16,
+   "error": null
   },
   "General Proximity": {
    "type": "greenhouse",
@@ -1763,8 +1763,8 @@
   },
   "Intuit": {
    "type": "talentbrew",
-   "jobs": 0,
-   "error": "IncompleteRead: IncompleteRead(827089 bytes read)"
+   "jobs": 607,
+   "error": null
   },
   "Invert": {
    "type": "ashby",
@@ -2103,7 +2103,7 @@
   },
   "MatX": {
    "type": "ashby",
-   "jobs": 39,
+   "jobs": 43,
    "error": null
   },
   "Material Security": {
@@ -2173,7 +2173,7 @@
   },
   "Microsoft": {
    "type": "eightfold",
-   "jobs": 80,
+   "jobs": 90,
    "error": null
   },
   "Middesk": {
@@ -2253,7 +2253,7 @@
   },
   "Monolithic Power Systems": {
    "type": "workday",
-   "jobs": 1,
+   "jobs": 2,
    "error": null
   },
   "Morpho Labs": {
@@ -2268,7 +2268,7 @@
   },
   "MotherDuck": {
    "type": "ashby",
-   "jobs": 6,
+   "jobs": 7,
    "error": null
   },
   "Motional": {
@@ -2503,7 +2503,7 @@
   },
   "One Medical": {
    "type": "greenhouse",
-   "jobs": 322,
+   "jobs": 320,
    "error": null
   },
   "OneSchema": {
@@ -2728,7 +2728,7 @@
   },
   "Pinterest": {
    "type": "greenhouse",
-   "jobs": 144,
+   "jobs": 143,
    "error": null
   },
   "Pirros": {
@@ -2743,7 +2743,7 @@
   },
   "Planet Labs": {
    "type": "greenhouse",
-   "jobs": 110,
+   "jobs": 109,
    "error": null
   },
   "PlanetScale": {
@@ -3083,7 +3083,7 @@
   },
   "Roblox": {
    "type": "greenhouse",
-   "jobs": 259,
+   "jobs": 258,
    "error": null
   },
   "Roboflow": {
@@ -3153,7 +3153,7 @@
   },
   "Salesforce": {
    "type": "workday",
-   "jobs": 124,
+   "jobs": 125,
    "error": null
   },
   "Salient": {
@@ -3288,7 +3288,7 @@
   },
   "SimplifyJobs (new grad list)": {
    "type": "simplify",
-   "jobs": 3079,
+   "jobs": 3100,
    "error": null
   },
   "SimplyInsured": {
@@ -3308,7 +3308,7 @@
   },
   "Skip": {
    "type": "ashby",
-   "jobs": 11,
+   "jobs": 12,
    "error": null
   },
   "Skydio": {
@@ -3483,7 +3483,7 @@
   },
   "Stripe": {
    "type": "greenhouse",
-   "jobs": 743,
+   "jobs": 742,
    "error": null
   },
   "Stuut": {
@@ -3628,7 +3628,7 @@
   },
   "The Trade Desk": {
    "type": "greenhouse",
-   "jobs": 142,
+   "jobs": 141,
    "error": null
   },
   "Thera": {
@@ -3723,12 +3723,12 @@
   },
   "Twilio": {
    "type": "greenhouse",
-   "jobs": 104,
+   "jobs": 105,
    "error": null
   },
   "Twist Bioscience": {
    "type": "greenhouse",
-   "jobs": 72,
+   "jobs": 71,
    "error": null
   },
   "TypeSafe": {
@@ -3908,7 +3908,7 @@
   },
   "Waymo": {
    "type": "greenhouse",
-   "jobs": 331,
+   "jobs": 330,
    "error": null
   },
   "Wealthfront": {
@@ -4013,7 +4013,7 @@
   },
   "Zipline": {
    "type": "greenhouse",
-   "jobs": 294,
+   "jobs": 293,
    "error": null
   },
   "ZoomInfo": {
