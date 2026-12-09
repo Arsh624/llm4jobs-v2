@@ -2,7 +2,7 @@ name: job-radar
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # every 15 min (public repo = unlimited free minutes; GitHub may start runs a few minutes late)
+    - cron: "*/30 * * * *"   # backup only; cron-job.org triggers the real runs every 30 min
   workflow_dispatch: {}       # "Run workflow" button for manual runs
 
 concurrency:
