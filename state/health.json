@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-09T00:32:29+00:00",
+ "run_at": "2026-12-09T01:02:32+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -58,8 +58,8 @@
   },
   "Accenture": {
    "type": "workday",
-   "jobs": 63,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Accord": {
    "type": "ashby",
@@ -233,7 +233,7 @@
   },
   "Anduril": {
    "type": "greenhouse",
-   "jobs": 2627,
+   "jobs": 2626,
    "error": null
   },
   "AngelList": {
@@ -253,7 +253,7 @@
   },
   "Anthropic": {
    "type": "greenhouse",
-   "jobs": 677,
+   "jobs": 679,
    "error": null
   },
   "Anyscale": {
@@ -493,7 +493,7 @@
   },
   "Benchling": {
    "type": "ashby",
-   "jobs": 58,
+   "jobs": 59,
    "error": null
   },
   "Benepass": {
@@ -678,7 +678,7 @@
   },
   "Capital One": {
    "type": "workday",
-   "jobs": 225,
+   "jobs": 227,
    "error": null
   },
   "CaptivateIQ": {
@@ -883,7 +883,7 @@
   },
   "CoreWeave": {
    "type": "greenhouse",
-   "jobs": 323,
+   "jobs": 324,
    "error": null
   },
   "Couchbase": {
@@ -1203,7 +1203,7 @@
   },
   "Exa": {
    "type": "ashby",
-   "jobs": 79,
+   "jobs": 77,
    "error": null
   },
   "Exowatt": {
@@ -1508,8 +1508,8 @@
   },
   "HP": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 56,
+   "error": null
   },
   "HPE / Juniper Networks": {
    "type": "workday",
@@ -1668,7 +1668,7 @@
   },
   "Illumio": {
    "type": "ashby",
-   "jobs": 85,
+   "jobs": 84,
    "error": null
   },
   "Impossible Foods": {
@@ -1763,8 +1763,8 @@
   },
   "Intuit": {
    "type": "talentbrew",
-   "jobs": 615,
-   "error": null
+   "jobs": 0,
+   "error": "IncompleteRead: IncompleteRead(837318 bytes read)"
   },
   "Invert": {
    "type": "ashby",
@@ -1823,8 +1823,8 @@
   },
   "KLA": {
    "type": "workday",
-   "jobs": 11,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Kaizen Labs": {
    "type": "ashby",
@@ -2083,8 +2083,8 @@
   },
   "Marvell": {
    "type": "workday",
-   "jobs": 23,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Mashgin": {
    "type": "lever",
@@ -2163,8 +2163,8 @@
   },
   "Microchip Technology": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 21,
+   "error": null
   },
   "Micron": {
    "type": "workday",
@@ -2173,12 +2173,12 @@
   },
   "Microsoft": {
    "type": "eightfold",
-   "jobs": 170,
+   "jobs": 180,
    "error": null
   },
   "Middesk": {
    "type": "ashby",
-   "jobs": 18,
+   "jobs": 17,
    "error": null
   },
   "Mind Robotics": {
@@ -2358,7 +2358,7 @@
   },
   "Neuralink": {
    "type": "greenhouse",
-   "jobs": 76,
+   "jobs": 77,
    "error": null
   },
   "New Relic": {
@@ -2608,7 +2608,7 @@
   },
   "Palo Alto Networks": {
    "type": "talentbrew",
-   "jobs": 1187,
+   "jobs": 1186,
    "error": null
   },
   "Panasonic North America": {
@@ -2633,7 +2633,7 @@
   },
   "Patreon": {
    "type": "ashby",
-   "jobs": 18,
+   "jobs": 16,
    "error": null
   },
   "Pave": {
@@ -2728,7 +2728,7 @@
   },
   "Pinterest": {
    "type": "greenhouse",
-   "jobs": 139,
+   "jobs": 138,
    "error": null
   },
   "Pirros": {
@@ -2808,8 +2808,8 @@
   },
   "Priceline": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 2,
+   "error": null
   },
   "Prime Intellect": {
    "type": "ashby",
@@ -3063,7 +3063,7 @@
   },
   "Riot Games": {
    "type": "greenhouse",
-   "jobs": 193,
+   "jobs": 192,
    "error": null
   },
   "Ripple Labs": {
@@ -3264,7 +3264,7 @@
   "SiFive": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Sieve": {
    "type": "ashby",
@@ -3288,7 +3288,7 @@
   },
   "SimplifyJobs (new grad list)": {
    "type": "simplify",
-   "jobs": 3133,
+   "jobs": 3141,
    "error": null
   },
   "SimplyInsured": {
@@ -3353,7 +3353,7 @@
   },
   "Snowflake": {
    "type": "ashby",
-   "jobs": 404,
+   "jobs": 412,
    "error": null
   },
   "SoFi": {
@@ -3868,8 +3868,8 @@
   },
   "Visa": {
    "type": "workday",
-   "jobs": 20,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Vitalize": {
    "type": "ashby",
@@ -3978,7 +3978,7 @@
   },
   "Yelp": {
    "type": "phenom",
-   "jobs": 57,
+   "jobs": 52,
    "error": null
   },
   "Yotta Labs": {
@@ -4028,7 +4028,7 @@
   },
   "Zscaler": {
    "type": "greenhouse",
-   "jobs": 360,
+   "jobs": 359,
    "error": null
   },
   "Zuora": {
