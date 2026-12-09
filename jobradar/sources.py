@@ -116,8 +116,8 @@ import time as _time
 
 # All Workday tenants share Workday's servers, which rate-limit (HTTP 429) a single IP that sends
 # too many requests. Every Workday call (lists + job details, all companies) goes through this gate:
-# at most 2 at a time, at least 0.5s apart.
-_WD_SLOTS = _threading.BoundedSemaphore(2)
+# one at a time, at least 1s apart.
+_WD_SLOTS = _threading.BoundedSemaphore(1)
 _WD_LOCK = _threading.Lock()
 _WD_LAST = [0.0]
 
@@ -125,14 +125,16 @@ _WD_LAST = [0.0]
 def _wd_request(url: str, body: dict | None = None) -> dict:
     with _WD_SLOTS:
         with _WD_LOCK:
-            wait = _WD_LAST[0] + 0.5 - _time.monotonic()
+            wait = _WD_LAST[0] + 1.0 - _time.monotonic()
             if wait > 0:
                 _time.sleep(wait)
             _WD_LAST[0] = _time.monotonic()
         return request_json(url, body, retries=5)
 
 
-def workday(cfg, max_age_days: int = 3, max_pages: int = 15) -> list[Job]:
+def workday(cfg, max_age_days: int = 3, max_pages: int = 3) -> list[Job]:
+    # Lists are newest-first and we run every 30 min, so the first 60 postings cover anything new;
+    # fewer pages = far fewer requests, which is what keeps Workday from rate-limiting us.
     host, tenant, site = cfg["host"], cfg["tenant"], cfg["site"]
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
     facets = {"locationCountry": [WD_US]}
@@ -145,6 +147,8 @@ def workday(cfg, max_age_days: int = 3, max_pages: int = 15) -> list[Job]:
             if facets and ("400" in str(e) or "422" in str(e)):      # tenant doesn't support the US facet
                 facets = {}
                 continue
+            if out:                    # later page failed: keep what we already have rather than lose it all
+                break
             raise
         posts = d.get("jobPostings") or []
         if not posts:
