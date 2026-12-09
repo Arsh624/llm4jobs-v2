@@ -12380,6 +12380,16 @@
 },
 "2026-10-29"
 ],
+"ashby:skydio:f1ecf164-714c-4f1a-b672-d763f5724c03|v3|73908d": [
+{
+"chance": 3,
+"level": "mid",
+"min_years": 3,
+"note": "Requires significant experience with wireless protocols and testing.",
+"us_ok": true
+},
+"2026-12-09"
+],
 "ashby:slash-financial:4867bcc7-e437-40f5-ab33-3b75869cca52|v3|73908d": [
 {
 "chance": 8,
@@ -67070,6 +67080,13 @@
 },
 "2026-12-09"
 ],
+"rescue:talentbrew:jobs.intuit.com:104371108432": [
+{
+"note": "Requires progressive technical experience.",
+"senior": true
+},
+"2026-12-09"
+],
 "rescue:talentbrew:jobs.intuit.com:87369441616": [
 {
 "note": "Requires 6+ years of experience.",
@@ -69827,6 +69844,13 @@
 "senior": true
 },
 "2026-10-29"
+],
+"rescue:workday:broadcom:R026296": [
+{
+"note": "Requires significant experience and leadership skills.",
+"senior": true
+},
+"2026-12-09"
 ],
 "rescue:workday:broadcom:R026510": [
 {
@@ -84429,6 +84453,13 @@
 "senior": true
 },
 "2026-11-07"
+],
+"rescue:workday:tmobile:REQ374974-1": [
+{
+"note": "Role likely requires significant experience.",
+"senior": true
+},
+"2026-12-09"
 ],
 "rescue:workday:tmobile:REQ375060-2": [
 {
@@ -100763,6 +100794,16 @@
 },
 "2026-11-25"
 ],
+"workday:tmobile:REQ381774-1|v3|73908d": [
+{
+"chance": 3,
+"level": "mid",
+"min_years": 2,
+"note": "Requires 2 years of related work experience.",
+"us_ok": true
+},
+"2026-12-09"
+],
 "workday:tmobile:REQ382145-1|v3|73908d": [
 {
 "chance": 3,
@@ -100792,6 +100833,16 @@
 "us_ok": true
 },
 "2026-11-16"
+],
+"workday:tmobile:REQ383972-1|v3|73908d": [
+{
+"chance": 4,
+"level": "mid",
+"min_years": 2,
+"note": "Requires 2-4 years of experience, not entry-level.",
+"us_ok": true
+},
+"2026-12-09"
 ],
 "workday:visa:REF082600W|v3|73908d": [
 {
@@ -101723,7 +101774,7 @@
 "AMCA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 61,
+"streak": 62,
 "typical": 5
 },
 "AMD": {
@@ -101752,9 +101803,9 @@
 "typical": 42
 },
 "Accenture": {
-"alerted": false,
+"alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 3,
+"streak": 4,
 "typical": 64
 },
 "Accord": {
@@ -101770,7 +101821,7 @@
 "Activision Blizzard": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 2,
+"streak": 3,
 "typical": 2
 },
 "Adaptive": {
@@ -101786,7 +101837,7 @@
 "Adobe": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 14,
+"streak": 15,
 "typical": 9
 },
 "Affirm": {
@@ -101817,7 +101868,7 @@
 "Agoda": {
 "alerted": false,
 "streak": 0,
-"typical": 299
+"typical": 300
 },
 "Ai2": {
 "alerted": false,
@@ -101842,7 +101893,7 @@
 "Airgoods": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 171,
+"streak": 172,
 "typical": 3
 },
 "Airtable": {
@@ -101916,9 +101967,8 @@
 "typical": 51
 },
 "Analog Devices": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"alerted": false,
+"streak": 0,
 "typical": 15
 },
 "Anchorage Digital": {
@@ -101974,7 +102024,7 @@
 "Apollo.io": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 284,
+"streak": 285,
 "typical": 39
 },
 "AppLovin": {
@@ -101985,7 +102035,7 @@
 "Applied Intuition": {
 "alerted": false,
 "streak": 0,
-"typical": 306
+"typical": 304
 },
 "Applied Materials": {
 "alerted": false,
@@ -102045,7 +102095,7 @@
 "Arrowstreet Capital": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 68,
+"streak": 69,
 "typical": 14
 },
 "Artie": {
@@ -102309,10 +102359,9 @@
 "typical": 74
 },
 "Broadcom": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 12,
-"typical": 27
+"alerted": false,
+"streak": 0,
+"typical": 39
 },
 "Bugcrowd": {
 "alerted": false,
@@ -102337,7 +102386,7 @@
 "Cadence Design Systems": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 27,
+"streak": 28,
 "typical": 43
 },
 "Calm": {
@@ -102481,9 +102530,8 @@
 "typical": 123
 },
 "Cisco": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 14,
+"alerted": false,
+"streak": 0,
 "typical": 19
 },
 "ClassDojo": {
@@ -102534,7 +102582,7 @@
 "Cohere": {
 "alerted": false,
 "streak": 0,
-"typical": 108
+"typical": 109
 },
 "CoinTracker": {
 "alerted": false,
@@ -102599,7 +102647,7 @@
 "Coupa": {
 "alerted": false,
 "streak": 0,
-"typical": 34
+"typical": 35
 },
 "Coursera": {
 "alerted": false,
@@ -102644,7 +102692,7 @@
 "Cursor": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 411,
+"streak": 412,
 "typical": 85
 },
 "DELFI Diagnostics": {
@@ -102873,10 +102921,9 @@
 "typical": 116
 },
 "Etsy": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 30,
-"typical": 2
+"alerted": false,
+"streak": 0,
+"typical": 3
 },
 "Eudia": {
 "alerted": false,
@@ -102921,7 +102968,7 @@
 "Expedia Group": {
 "alerted": false,
 "streak": 0,
-"typical": 24
+"typical": 25
 },
 "Extreme Networks": {
 "alerted": false,
@@ -102976,7 +103023,7 @@
 "Figma": {
 "alerted": false,
 "streak": 0,
-"typical": 142
+"typical": 143
 },
 "Figure AI": {
 "alerted": false,
@@ -103102,7 +103149,7 @@
 "Genentech": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 21
 },
 "General Proximity": {
@@ -103188,7 +103235,7 @@
 "Graphite": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 411,
+"streak": 412,
 "typical": 1
 },
 "Great Question": {
@@ -103222,15 +103269,14 @@
 "typical": 81
 },
 "HP": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 9,
-"typical": 56
+"alerted": false,
+"streak": 0,
+"typical": 61
 },
 "HPE / Juniper Networks": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 77,
+"streak": 78,
 "typical": 94
 },
 "HUD": {
@@ -103379,10 +103425,9 @@
 "typical": 9
 },
 "Illumina": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 12,
-"typical": 6
+"alerted": false,
+"streak": 0,
+"typical": 8
 },
 "Illumio": {
 "alerted": false,
@@ -103422,7 +103467,7 @@
 "Infisical": {
 "alerted": false,
 "streak": 0,
-"typical": 12
+"typical": 11
 },
 "Inflection AI": {
 "alerted": false,
@@ -103472,7 +103517,7 @@
 "Intel": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 19,
+"streak": 20,
 "typical": 106
 },
 "Intro": {
@@ -103483,7 +103528,7 @@
 "Intuit": {
 "alerted": false,
 "streak": 0,
-"typical": 617
+"typical": 618
 },
 "Invert": {
 "alerted": false,
@@ -103541,10 +103586,9 @@
 "typical": 39
 },
 "KLA": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
-"typical": 11
+"alerted": false,
+"streak": 0,
+"typical": 14
 },
 "Kaizen Labs": {
 "alerted": false,
@@ -103617,15 +103661,13 @@
 "typical": 15
 },
 "Kyndryl": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 5,
+"alerted": false,
+"streak": 0,
 "typical": 15
 },
 "Kyndryl Early Careers": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 6,
+"alerted": false,
+"streak": 0,
 "typical": 30
 },
 "LTSE": {
@@ -103776,7 +103818,7 @@
 "Lumentum": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 2,
+"streak": 3,
 "typical": 17
 },
 "Luminai": {
@@ -103807,7 +103849,7 @@
 "Marvell": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 23
 },
 "Mashgin": {
@@ -103823,7 +103865,7 @@
 "Mastercard": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 33,
+"streak": 34,
 "typical": 52
 },
 "MatX": {
@@ -103854,7 +103896,7 @@
 "Medtronic": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 33,
+"streak": 34,
 "typical": 49
 },
 "Mercor": {
@@ -103890,13 +103932,13 @@
 "Microchip Technology": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 21
 },
 "Micron": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 33,
+"streak": 34,
 "typical": 133
 },
 "Microsoft": {
@@ -104007,7 +104049,7 @@
 "Motive": {
 "alerted": false,
 "streak": 0,
-"typical": 178
+"typical": 177
 },
 "Mutiny": {
 "alerted": false,
@@ -104027,13 +104069,13 @@
 "NTT DATA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 15,
+"streak": 16,
 "typical": 54
 },
 "NVIDIA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 65,
+"streak": 66,
 "typical": 95
 },
 "NXP Semiconductors": {
@@ -104100,7 +104142,7 @@
 "New Relic": {
 "alerted": false,
 "streak": 0,
-"typical": 41
+"typical": 42
 },
 "NewsBreak": {
 "alerted": false,
@@ -104210,7 +104252,7 @@
 "Offstream": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 1308,
+"streak": 1309,
 "typical": 1
 },
 "Oklo": {
@@ -104550,8 +104592,7 @@
 },
 "Priceline": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 2,
+"streak": 0,
 "typical": 2
 },
 "Prime Intellect": {
@@ -104602,7 +104643,7 @@
 "Pump.co": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 82,
+"streak": 83,
 "typical": 19
 },
 "Pure Storage": {
@@ -104658,7 +104699,7 @@
 "Quip": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 1091,
+"streak": 1092,
 "typical": 5
 },
 "Quora": {
@@ -104722,9 +104763,8 @@
 "typical": 10
 },
 "Red Hat": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 6,
+"alerted": false,
+"streak": 0,
 "typical": 18
 },
 "Reddit": {
@@ -104850,7 +104890,7 @@
 "Roku": {
 "alerted": false,
 "streak": 0,
-"typical": 84
+"typical": 83
 },
 "Rollstack": {
 "alerted": false,
@@ -104865,7 +104905,7 @@
 "Rubrik": {
 "alerted": false,
 "streak": 0,
-"typical": 231
+"typical": 232
 },
 "Runpod": {
 "alerted": false,
@@ -104900,7 +104940,7 @@
 "Salesforce": {
 "alerted": false,
 "streak": 0,
-"typical": 126
+"typical": 127
 },
 "Salient": {
 "alerted": false,
@@ -105000,7 +105040,7 @@
 "Shield AI": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~39)",
-"streak": 1276,
+"streak": 1277,
 "typical": 39
 },
 "Short Story": {
@@ -105011,7 +105051,7 @@
 "SiFive": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 0
 },
 "Sieve": {
@@ -105062,7 +105102,7 @@
 "Skydio": {
 "alerted": false,
 "streak": 0,
-"typical": 186
+"typical": 187
 },
 "Skyways": {
 "alerted": false,
@@ -105171,7 +105211,8 @@
 },
 "Spotify": {
 "alerted": false,
-"streak": 0,
+"reason": "returned 0 jobs (usually ~94)",
+"streak": 1,
 "typical": 94
 },
 "Sprig": {
@@ -105290,10 +105331,9 @@
 "typical": 792
 },
 "T-Mobile": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 77,
-"typical": 88
+"alerted": false,
+"streak": 0,
+"typical": 185
 },
 "TENEX.AI": {
 "alerted": false,
@@ -105353,7 +105393,7 @@
 "Tenstorrent": {
 "alerted": false,
 "streak": 0,
-"typical": 144
+"typical": 145
 },
 "Terranova": {
 "alerted": false,
@@ -105473,7 +105513,7 @@
 "Twilio": {
 "alerted": false,
 "streak": 0,
-"typical": 99
+"typical": 100
 },
 "Twist Bioscience": {
 "alerted": false,
@@ -105498,7 +105538,7 @@
 "Udemy": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 372,
+"streak": 373,
 "typical": 2
 },
 "Ultima Genomics": {
@@ -105679,7 +105719,7 @@
 "Wells Fargo": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 99,
+"streak": 100,
 "typical": 300
 },
 "Wingspan": {
@@ -105710,7 +105750,7 @@
 "Workday": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 22,
+"streak": 23,
 "typical": 54
 },
 "World Labs": {
@@ -105749,10 +105789,9 @@
 "typical": 6
 },
 "Zillow": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 12,
-"typical": 18
+"alerted": false,
+"streak": 0,
+"typical": 33
 },
 "Zimperium": {
 "alerted": false,
@@ -105812,7 +105851,7 @@
 "eBay": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 12,
+"streak": 13,
 "typical": 21
 },
 "fal": {
@@ -105843,7 +105882,7 @@
 "xAI": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 408,
+"streak": 409,
 "typical": 298
 }
 },
@@ -108169,6 +108208,7 @@
 "ashby:cohere:5e266221-fe38-47c8-a239-ba173774143a": "2026-12-01",
 "ashby:cohere:5e344658-f721-4f4a-b4df-b4052b6a0393": "2026-10-29",
 "ashby:cohere:653e8ebb-bed4-4dae-b4bf-e936d6422a72": "2026-11-05",
+"ashby:cohere:675d8ff0-f43d-46b1-8494-4387f7fbe193": "2026-12-09",
 "ashby:cohere:6d2d5e2e-46bd-4da5-9e03-573578424976": "2026-11-10",
 "ashby:cohere:6feace09-9785-4f66-92e7-a310dd513cb0": "2026-11-30",
 "ashby:cohere:7069b63c-f0cf-4e53-9ad2-3dfa7dc79c80": "2026-11-05",
@@ -112840,6 +112880,7 @@
 "ashby:skydio:ec82eb16-a5b4-46e7-827a-326b33d7d2cb": "2026-10-26",
 "ashby:skydio:f18c09dc-16b4-4d4c-a2f5-4791de426ab4": "2026-10-29",
 "ashby:skydio:f1a72f5b-6157-47c1-8de9-379a32c7419f": "2026-10-25",
+"ashby:skydio:f1ecf164-714c-4f1a-b672-d763f5724c03": "2026-12-09",
 "ashby:skydio:f2df8f22-5d73-4439-b136-ad8b2b88b2da": "2026-11-25",
 "ashby:skydio:f368458d-d6d9-4681-8624-a0f66a0aa8ed": "2026-10-29",
 "ashby:skydio:f5235201-2208-433d-984d-197a18269728": "2026-12-08",
@@ -119678,6 +119719,7 @@
 "greenhouse:agoda:8444945": "2026-12-04",
 "greenhouse:agoda:8445979": "2026-12-08",
 "greenhouse:agoda:8461679": "2026-12-09",
+"greenhouse:agoda:8462070": "2026-12-09",
 "greenhouse:airbnb:7763610": "2026-10-20",
 "greenhouse:airbnb:7978040": "2026-10-23",
 "greenhouse:airbnb:8052792": "2026-10-23",
@@ -124813,6 +124855,7 @@
 "greenhouse:figma:6280374004": "2026-12-08",
 "greenhouse:figma:6280479004": "2026-12-08",
 "greenhouse:figma:6280481004": "2026-12-08",
+"greenhouse:figma:6280488004": "2026-12-09",
 "greenhouse:figma:6281209004": "2026-12-08",
 "greenhouse:figma:6282461004": "2026-12-09",
 "greenhouse:figureai:4724194006": "2026-10-22",
@@ -127125,6 +127168,7 @@
 "greenhouse:newrelic:5480569008": "2026-11-13",
 "greenhouse:newrelic:5480591008": "2026-11-14",
 "greenhouse:newrelic:5481206008": "2026-11-13",
+"greenhouse:newrelic:5484599008": "2026-12-09",
 "greenhouse:newrelic:5485210008": "2026-11-17",
 "greenhouse:newrelic:5489472008": "2026-12-01",
 "greenhouse:newrelic:5492039008": "2026-11-24",
@@ -127217,6 +127261,7 @@
 "greenhouse:oklo:6275542004": "2026-12-01",
 "greenhouse:oklo:6280173004": "2026-12-03",
 "greenhouse:oklo:6282373004": "2026-12-07",
+"greenhouse:oklo:6284911004": "2026-12-09",
 "greenhouse:okta:7529446": "2026-10-30",
 "greenhouse:okta:7626222": "2026-11-05",
 "greenhouse:okta:7780376": "2026-10-22",
@@ -130403,6 +130448,7 @@
 "greenhouse:rubrik:8420795": "2026-12-03",
 "greenhouse:rubrik:8429427": "2026-12-02",
 "greenhouse:rubrik:8429777": "2026-11-30",
+"greenhouse:rubrik:8445876": "2026-12-09",
 "greenhouse:rubrik:8463864": "2026-12-08",
 "greenhouse:safebreach:4454408009": "2026-10-20",
 "greenhouse:safebreach:4510540009": "2026-11-20",
@@ -131817,6 +131863,7 @@
 "greenhouse:tenstorrent:5301370007": "2026-11-20",
 "greenhouse:tenstorrent:5301371007": "2026-11-20",
 "greenhouse:tenstorrent:5301373007": "2026-11-20",
+"greenhouse:tenstorrent:5301863007": "2026-12-09",
 "greenhouse:tenstorrent:5302197007": "2026-11-19",
 "greenhouse:tenstorrent:5302318007": "2026-11-19",
 "greenhouse:tenstorrent:5302697007": "2026-11-20",
@@ -136522,6 +136569,7 @@
 "jibe:jobs.booking.com:32226": "2026-12-02",
 "jibe:jobs.booking.com:32227": "2026-12-07",
 "jibe:jobs.booking.com:32249": "2026-12-08",
+"jibe:jobs.booking.com:32250": "2026-12-09",
 "lever:acceldata:5c7ab303-e504-4d13-9bb0-f90181dbc5cb": "2026-10-29",
 "lever:acceldata:5ccb4d08-ba03-416c-82d4-38f253df4e6c": "2026-11-06",
 "lever:acceldata:721c299b-538c-4647-9ec9-54bdf1746655": "2026-11-30",
@@ -141186,6 +141234,7 @@
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353217": "2026-12-08",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353220": "2026-12-09",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353296": "2026-12-08",
+"oracle_hcm:eeho.fa.us2.oraclecloud.com:353303": "2026-12-09",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353306": "2026-12-08",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353307": "2026-12-08",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353310": "2026-12-08",
@@ -143083,6 +143132,7 @@
 "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:305423": "2026-11-24",
 "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:305433": "2026-11-26",
 "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:305436": "2026-11-26",
+"oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:305442": "2026-12-09",
 "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:305444": "2026-12-04",
 "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:305451": "2026-12-01",
 "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:305453": "2026-11-24",
@@ -149289,6 +149339,7 @@
 "talentbrew:jobs.intuit.com:104363050400": "2026-12-09",
 "talentbrew:jobs.intuit.com:104363050432": "2026-12-09",
 "talentbrew:jobs.intuit.com:104363050448": "2026-12-09",
+"talentbrew:jobs.intuit.com:104371108432": "2026-12-09",
 "talentbrew:jobs.intuit.com:87369441616": "2026-10-20",
 "talentbrew:jobs.intuit.com:87369441696": "2026-10-20",
 "talentbrew:jobs.intuit.com:87369441712": "2026-10-20",
@@ -151406,6 +151457,7 @@
 "workday:broadcom:R026233": "2026-11-09",
 "workday:broadcom:R026271": "2026-10-29",
 "workday:broadcom:R026277": "2026-11-23",
+"workday:broadcom:R026296": "2026-12-09",
 "workday:broadcom:R026363": "2026-12-01",
 "workday:broadcom:R026399": "2026-11-09",
 "workday:broadcom:R026403-1": "2026-11-17",
@@ -151881,9 +151933,19 @@
 "workday:broadcom:R028180": "2026-12-07",
 "workday:broadcom:R028191": "2026-12-07",
 "workday:broadcom:R028192-1": "2026-12-08",
+"workday:broadcom:R028194-7": "2026-12-09",
+"workday:broadcom:R028195-2": "2026-12-09",
+"workday:broadcom:R028196-2": "2026-12-09",
 "workday:broadcom:R028198": "2026-12-07",
 "workday:broadcom:R028215-8": "2026-12-08",
 "workday:broadcom:R028220-5": "2026-12-08",
+"workday:broadcom:R028221": "2026-12-09",
+"workday:broadcom:R028222-1": "2026-12-09",
+"workday:broadcom:R028223": "2026-12-09",
+"workday:broadcom:R028224": "2026-12-09",
+"workday:broadcom:R028225": "2026-12-09",
+"workday:broadcom:R028226": "2026-12-09",
+"workday:broadcom:R028227": "2026-12-09",
 "workday:cadence:R47056": "2026-11-24",
 "workday:cadence:R49863": "2026-11-20",
 "workday:cadence:R50836": "2026-11-20",
@@ -154575,6 +154637,7 @@
 "workday:etsy:JR6077-1": "2026-10-29",
 "workday:etsy:JR6094-1": "2026-11-06",
 "workday:etsy:JR6097-1": "2026-10-29",
+"workday:etsy:JR6098": "2026-12-09",
 "workday:etsy:JR6100-1": "2026-11-20",
 "workday:etsy:JR6106-1": "2026-11-04",
 "workday:etsy:JR6107": "2026-11-02",
@@ -154905,6 +154968,7 @@
 "workday:expedia:R-111702": "2026-12-08",
 "workday:expedia:R-111713": "2026-12-08",
 "workday:expedia:R-111729": "2026-12-02",
+"workday:expedia:R-111736": "2026-12-09",
 "workday:expedia:R-111739": "2026-12-04",
 "workday:expedia:R-111751": "2026-12-02",
 "workday:expedia:R-111765": "2026-12-08",
@@ -155219,6 +155283,7 @@
 "workday:hp:3168287-1": "2026-11-03",
 "workday:hp:3168293": "2026-11-09",
 "workday:hp:3168297-2": "2026-11-26",
+"workday:hp:3168298-1": "2026-12-09",
 "workday:hp:3168321-1": "2026-11-02",
 "workday:hp:3168323-1": "2026-12-04",
 "workday:hp:3168347-1": "2026-11-17",
@@ -155727,6 +155792,7 @@
 "workday:hp:3170624-2": "2026-11-16",
 "workday:hp:3170632": "2026-11-12",
 "workday:hp:3170633-1": "2026-11-26",
+"workday:hp:3170634-4": "2026-12-09",
 "workday:hp:3170635-1": "2026-11-17",
 "workday:hp:3170638-2": "2026-11-24",
 "workday:hp:3170645-1": "2026-11-12",
@@ -155794,6 +155860,7 @@
 "workday:hp:3170869-1": "2026-11-16",
 "workday:hp:3170873-1": "2026-11-26",
 "workday:hp:3170874-1": "2026-11-16",
+"workday:hp:3170884": "2026-12-09",
 "workday:hp:3170892-1": "2026-12-01",
 "workday:hp:3170894-1": "2026-11-13",
 "workday:hp:3170896-2": "2026-11-18",
@@ -155813,6 +155880,7 @@
 "workday:hp:3170964-1": "2026-12-01",
 "workday:hp:3170968-1": "2026-11-30",
 "workday:hp:3170971-2": "2026-12-09",
+"workday:hp:3170973-1": "2026-12-09",
 "workday:hp:3170974-1": "2026-11-26",
 "workday:hp:3170985-1": "2026-11-17",
 "workday:hp:3170986-1": "2026-11-19",
@@ -157424,6 +157492,7 @@
 "workday:illumina:43525-JOB": "2026-10-29",
 "workday:illumina:43530-JOB": "2026-12-08",
 "workday:illumina:43572-JOB": "2026-11-13",
+"workday:illumina:43573-JOB-1": "2026-12-09",
 "workday:illumina:43575-JOB-1": "2026-10-29",
 "workday:illumina:43577-JOB-1": "2026-11-06",
 "workday:illumina:43578-JOB-1": "2026-11-06",
@@ -157490,6 +157559,7 @@
 "workday:illumina:44001-JOB-1": "2026-12-03",
 "workday:illumina:44003-JOB-1": "2026-12-03",
 "workday:illumina:44011-JOB": "2026-11-27",
+"workday:illumina:44054-JOB": "2026-12-09",
 "workday:illumina:44068-JOB": "2026-12-04",
 "workday:illumina:44070-JOB": "2026-12-04",
 "workday:intel:JR0278171": "2026-11-02",
@@ -158825,6 +158895,7 @@
 "workday:kla:2643479": "2026-11-19",
 "workday:kla:2643489-1": "2026-11-12",
 "workday:kla:2643499": "2026-11-26",
+"workday:kla:2643507": "2026-12-09",
 "workday:kla:2643523-1": "2026-11-19",
 "workday:kla:2643525-1": "2026-11-25",
 "workday:kla:2643560-1": "2026-11-23",
@@ -158853,6 +158924,8 @@
 "workday:kla:2644051": "2026-11-26",
 "workday:kla:2644067": "2026-12-04",
 "workday:kla:2644087": "2026-11-26",
+"workday:kla:2644140": "2026-12-09",
+"workday:kla:2644234": "2026-12-09",
 "workday:kla:2644250": "2026-12-04",
 "workday:kyndryl:R-61845": "2026-11-12",
 "workday:kyndryl:R-61850-1": "2026-11-24",
@@ -170266,6 +170339,7 @@
 "workday:salesforce:JR371352": "2026-12-09",
 "workday:tmobile:REQ330669": "2026-11-27",
 "workday:tmobile:REQ339040-1": "2026-11-17",
+"workday:tmobile:REQ344318-1": "2026-12-09",
 "workday:tmobile:REQ346692": "2026-10-22",
 "workday:tmobile:REQ347177-1": "2026-10-27",
 "workday:tmobile:REQ349332": "2026-10-27",
@@ -170276,6 +170350,7 @@
 "workday:tmobile:REQ353222": "2026-11-13",
 "workday:tmobile:REQ353911-1": "2026-10-22",
 "workday:tmobile:REQ353921-1": "2026-11-04",
+"workday:tmobile:REQ354324-1": "2026-12-09",
 "workday:tmobile:REQ356881-1": "2026-10-30",
 "workday:tmobile:REQ356933-1": "2026-10-23",
 "workday:tmobile:REQ356975-1": "2026-10-23",
@@ -170378,6 +170453,7 @@
 "workday:tmobile:REQ371356-2": "2026-10-20",
 "workday:tmobile:REQ371389-1": "2026-10-30",
 "workday:tmobile:REQ371415-1": "2026-12-01",
+"workday:tmobile:REQ371448-1": "2026-12-09",
 "workday:tmobile:REQ371456-1": "2026-11-03",
 "workday:tmobile:REQ371474-1": "2026-11-02",
 "workday:tmobile:REQ371554-1": "2026-10-21",
@@ -170499,12 +170575,14 @@
 "workday:tmobile:REQ374934-1": "2026-10-22",
 "workday:tmobile:REQ374945": "2026-11-05",
 "workday:tmobile:REQ374958-2": "2026-10-22",
+"workday:tmobile:REQ374974-1": "2026-12-09",
 "workday:tmobile:REQ374976-1": "2026-12-01",
 "workday:tmobile:REQ374998-1": "2026-11-03",
 "workday:tmobile:REQ375017-1": "2026-11-19",
 "workday:tmobile:REQ375037-2": "2026-11-10",
 "workday:tmobile:REQ375060-2": "2026-11-20",
 "workday:tmobile:REQ375080-2": "2026-10-27",
+"workday:tmobile:REQ375153-1": "2026-12-09",
 "workday:tmobile:REQ375163-2": "2026-11-06",
 "workday:tmobile:REQ375164-2": "2026-11-06",
 "workday:tmobile:REQ375175": "2026-10-20",
@@ -170579,6 +170657,7 @@
 "workday:tmobile:REQ376276-2": "2026-10-30",
 "workday:tmobile:REQ376290-1": "2026-11-18",
 "workday:tmobile:REQ376307-1": "2026-11-11",
+"workday:tmobile:REQ376353": "2026-12-09",
 "workday:tmobile:REQ376381": "2026-11-25",
 "workday:tmobile:REQ376394": "2026-10-26",
 "workday:tmobile:REQ376406": "2026-10-20",
@@ -170685,6 +170764,7 @@
 "workday:tmobile:REQ377798-1": "2026-10-21",
 "workday:tmobile:REQ377805": "2026-10-20",
 "workday:tmobile:REQ377810": "2026-10-28",
+"workday:tmobile:REQ377811-1": "2026-12-09",
 "workday:tmobile:REQ377835-1": "2026-11-07",
 "workday:tmobile:REQ377851-1": "2026-11-05",
 "workday:tmobile:REQ377880-1": "2026-11-30",
@@ -170803,6 +170883,7 @@
 "workday:tmobile:REQ378825": "2026-10-21",
 "workday:tmobile:REQ378830-1": "2026-10-20",
 "workday:tmobile:REQ378835": "2026-11-03",
+"workday:tmobile:REQ378843-1": "2026-12-09",
 "workday:tmobile:REQ378857-2": "2026-11-06",
 "workday:tmobile:REQ378859": "2026-11-03",
 "workday:tmobile:REQ378861-1": "2026-11-04",
@@ -170943,6 +171024,7 @@
 "workday:tmobile:REQ379418-1": "2026-10-20",
 "workday:tmobile:REQ379420-1": "2026-10-20",
 "workday:tmobile:REQ379421-2": "2026-10-20",
+"workday:tmobile:REQ379422-1": "2026-12-09",
 "workday:tmobile:REQ379426": "2026-10-21",
 "workday:tmobile:REQ379428": "2026-10-28",
 "workday:tmobile:REQ379430-1": "2026-10-28",
@@ -171094,6 +171176,7 @@
 "workday:tmobile:REQ379784": "2026-10-27",
 "workday:tmobile:REQ379787-1": "2026-10-26",
 "workday:tmobile:REQ379789": "2026-10-21",
+"workday:tmobile:REQ379790": "2026-12-09",
 "workday:tmobile:REQ379796-1": "2026-10-21",
 "workday:tmobile:REQ379797-1": "2026-10-22",
 "workday:tmobile:REQ379798": "2026-12-07",
@@ -171163,6 +171246,7 @@
 "workday:tmobile:REQ379935-1": "2026-10-22",
 "workday:tmobile:REQ379936-1": "2026-10-27",
 "workday:tmobile:REQ379939-1": "2026-10-26",
+"workday:tmobile:REQ379949-1": "2026-12-09",
 "workday:tmobile:REQ379951-1": "2026-10-26",
 "workday:tmobile:REQ379954-1": "2026-10-26",
 "workday:tmobile:REQ379956-1": "2026-11-02",
@@ -171329,6 +171413,7 @@
 "workday:tmobile:REQ380344": "2026-11-09",
 "workday:tmobile:REQ380345": "2026-11-09",
 "workday:tmobile:REQ380349-1": "2026-11-03",
+"workday:tmobile:REQ380350-2": "2026-12-09",
 "workday:tmobile:REQ380351-1": "2026-11-02",
 "workday:tmobile:REQ380353-2": "2026-10-30",
 "workday:tmobile:REQ380354-1": "2026-10-28",
@@ -171780,6 +171865,7 @@
 "workday:tmobile:REQ381377-1": "2026-11-18",
 "workday:tmobile:REQ381382": "2026-11-06",
 "workday:tmobile:REQ381384-1": "2026-11-04",
+"workday:tmobile:REQ381387-1": "2026-12-09",
 "workday:tmobile:REQ381388-1": "2026-11-04",
 "workday:tmobile:REQ381389-2": "2026-11-04",
 "workday:tmobile:REQ381390-1": "2026-11-13",
@@ -171793,6 +171879,7 @@
 "workday:tmobile:REQ381410": "2026-11-19",
 "workday:tmobile:REQ381411": "2026-11-10",
 "workday:tmobile:REQ381415": "2026-11-04",
+"workday:tmobile:REQ381416": "2026-12-09",
 "workday:tmobile:REQ381417-1": "2026-11-06",
 "workday:tmobile:REQ381419-2": "2026-11-04",
 "workday:tmobile:REQ381422-1": "2026-11-09",
@@ -171961,6 +172048,7 @@
 "workday:tmobile:REQ381769": "2026-11-05",
 "workday:tmobile:REQ381770": "2026-11-05",
 "workday:tmobile:REQ381771": "2026-11-19",
+"workday:tmobile:REQ381774-1": "2026-12-09",
 "workday:tmobile:REQ381778-1": "2026-11-20",
 "workday:tmobile:REQ381779": "2026-11-09",
 "workday:tmobile:REQ381787-2": "2026-11-13",
@@ -172152,6 +172240,8 @@
 "workday:tmobile:REQ382192-1": "2026-11-10",
 "workday:tmobile:REQ382198-1": "2026-11-12",
 "workday:tmobile:REQ382199": "2026-11-13",
+"workday:tmobile:REQ382200-2": "2026-12-09",
+"workday:tmobile:REQ382201-2": "2026-12-09",
 "workday:tmobile:REQ382202-1": "2026-11-19",
 "workday:tmobile:REQ382203-1": "2026-11-13",
 "workday:tmobile:REQ382207-2": "2026-11-10",
@@ -172173,6 +172263,7 @@
 "workday:tmobile:REQ382243-1": "2026-11-17",
 "workday:tmobile:REQ382244": "2026-11-12",
 "workday:tmobile:REQ382247-1": "2026-11-10",
+"workday:tmobile:REQ382249-1": "2026-12-09",
 "workday:tmobile:REQ382253-1": "2026-11-20",
 "workday:tmobile:REQ382255-1": "2026-11-16",
 "workday:tmobile:REQ382257-1": "2026-12-07",
@@ -172207,6 +172298,7 @@
 "workday:tmobile:REQ382313-2": "2026-11-18",
 "workday:tmobile:REQ382316": "2026-11-13",
 "workday:tmobile:REQ382318-1": "2026-11-19",
+"workday:tmobile:REQ382319": "2026-12-09",
 "workday:tmobile:REQ382320-1": "2026-11-13",
 "workday:tmobile:REQ382322": "2026-11-10",
 "workday:tmobile:REQ382323-1": "2026-11-10",
@@ -172240,6 +172332,7 @@
 "workday:tmobile:REQ382374": "2026-11-12",
 "workday:tmobile:REQ382375-1": "2026-11-19",
 "workday:tmobile:REQ382376": "2026-11-17",
+"workday:tmobile:REQ382378-2": "2026-12-09",
 "workday:tmobile:REQ382381": "2026-11-12",
 "workday:tmobile:REQ382385": "2026-11-10",
 "workday:tmobile:REQ382388-1": "2026-11-12",
@@ -172587,6 +172680,7 @@
 "workday:tmobile:REQ383250-1": "2026-11-18",
 "workday:tmobile:REQ383256": "2026-11-18",
 "workday:tmobile:REQ383258-1": "2026-11-30",
+"workday:tmobile:REQ383259-1": "2026-12-09",
 "workday:tmobile:REQ383260": "2026-11-30",
 "workday:tmobile:REQ383261-1": "2026-11-30",
 "workday:tmobile:REQ383262-2": "2026-11-19",
@@ -172689,6 +172783,7 @@
 "workday:tmobile:REQ383547": "2026-11-19",
 "workday:tmobile:REQ383552": "2026-11-19",
 "workday:tmobile:REQ383553-1": "2026-11-19",
+"workday:tmobile:REQ383555-1": "2026-12-09",
 "workday:tmobile:REQ383556-1": "2026-11-20",
 "workday:tmobile:REQ383559-1": "2026-11-23",
 "workday:tmobile:REQ383561": "2026-11-18",
@@ -172706,7 +172801,9 @@
 "workday:tmobile:REQ383590-1": "2026-11-18",
 "workday:tmobile:REQ383591": "2026-11-30",
 "workday:tmobile:REQ383597-1": "2026-11-30",
+"workday:tmobile:REQ383602": "2026-12-09",
 "workday:tmobile:REQ383604": "2026-12-01",
+"workday:tmobile:REQ383605": "2026-12-09",
 "workday:tmobile:REQ383610": "2026-11-19",
 "workday:tmobile:REQ383611": "2026-11-20",
 "workday:tmobile:REQ383618-1": "2026-11-23",
@@ -172741,8 +172838,10 @@
 "workday:tmobile:REQ383714-1": "2026-11-25",
 "workday:tmobile:REQ383716": "2026-11-20",
 "workday:tmobile:REQ383717": "2026-11-30",
+"workday:tmobile:REQ383721-1": "2026-12-09",
 "workday:tmobile:REQ383724": "2026-11-24",
 "workday:tmobile:REQ383725-1": "2026-11-24",
+"workday:tmobile:REQ383726": "2026-12-09",
 "workday:tmobile:REQ383730-1": "2026-11-24",
 "workday:tmobile:REQ383731-1": "2026-11-24",
 "workday:tmobile:REQ383738": "2026-11-23",
@@ -172757,6 +172856,7 @@
 "workday:tmobile:REQ383754-1": "2026-11-25",
 "workday:tmobile:REQ383758-1": "2026-12-01",
 "workday:tmobile:REQ383761-1": "2026-11-23",
+"workday:tmobile:REQ383764-1": "2026-12-09",
 "workday:tmobile:REQ383767": "2026-11-20",
 "workday:tmobile:REQ383773": "2026-11-20",
 "workday:tmobile:REQ383779-1": "2026-11-25",
@@ -172828,9 +172928,12 @@
 "workday:tmobile:REQ383968": "2026-11-25",
 "workday:tmobile:REQ383969-1": "2026-12-01",
 "workday:tmobile:REQ383970-1": "2026-11-24",
+"workday:tmobile:REQ383972-1": "2026-12-09",
 "workday:tmobile:REQ383975-1": "2026-11-24",
 "workday:tmobile:REQ383976-1": "2026-12-01",
+"workday:tmobile:REQ383978": "2026-12-09",
 "workday:tmobile:REQ383980": "2026-11-24",
+"workday:tmobile:REQ383983": "2026-12-09",
 "workday:tmobile:REQ383990": "2026-11-25",
 "workday:tmobile:REQ383993-2": "2026-11-23",
 "workday:tmobile:REQ383998-1": "2026-12-01",
@@ -172869,6 +172972,7 @@
 "workday:tmobile:REQ384100-1": "2026-11-30",
 "workday:tmobile:REQ384102": "2026-11-30",
 "workday:tmobile:REQ384105-1": "2026-11-24",
+"workday:tmobile:REQ384109-1": "2026-12-09",
 "workday:tmobile:REQ384111-2": "2026-11-25",
 "workday:tmobile:REQ384116-1": "2026-12-01",
 "workday:tmobile:REQ384125-1": "2026-11-24",
@@ -172906,20 +173010,25 @@
 "workday:tmobile:REQ384207-1": "2026-11-30",
 "workday:tmobile:REQ384209-1": "2026-12-01",
 "workday:tmobile:REQ384212-1": "2026-11-25",
+"workday:tmobile:REQ384214-1": "2026-12-09",
 "workday:tmobile:REQ384216": "2026-11-25",
+"workday:tmobile:REQ384220-2": "2026-12-09",
 "workday:tmobile:REQ384222-1": "2026-12-01",
 "workday:tmobile:REQ384223": "2026-11-30",
 "workday:tmobile:REQ384225-1": "2026-12-01",
+"workday:tmobile:REQ384226-1": "2026-12-09",
 "workday:tmobile:REQ384230-1": "2026-12-01",
 "workday:tmobile:REQ384231-1": "2026-11-30",
 "workday:tmobile:REQ384235-1": "2026-11-30",
 "workday:tmobile:REQ384237-1": "2026-11-25",
 "workday:tmobile:REQ384246": "2026-11-30",
+"workday:tmobile:REQ384248-1": "2026-12-09",
 "workday:tmobile:REQ384249": "2026-11-26",
 "workday:tmobile:REQ384252-1": "2026-11-25",
 "workday:tmobile:REQ384254": "2026-11-25",
 "workday:tmobile:REQ384255": "2026-11-24",
 "workday:tmobile:REQ384256-1": "2026-11-25",
+"workday:tmobile:REQ384260": "2026-12-09",
 "workday:tmobile:REQ384267": "2026-12-01",
 "workday:tmobile:REQ384269-2": "2026-11-30",
 "workday:tmobile:REQ384272-2": "2026-12-01",
@@ -172944,6 +173053,7 @@
 "workday:tmobile:REQ384324": "2026-11-30",
 "workday:tmobile:REQ384325-1": "2026-11-25",
 "workday:tmobile:REQ384327": "2026-11-24",
+"workday:tmobile:REQ384333": "2026-12-09",
 "workday:tmobile:REQ384335-1": "2026-11-24",
 "workday:tmobile:REQ384337": "2026-12-01",
 "workday:tmobile:REQ384349-1": "2026-12-01",
@@ -172963,8 +173073,10 @@
 "workday:tmobile:REQ384401-1": "2026-11-30",
 "workday:tmobile:REQ384403-1": "2026-12-01",
 "workday:tmobile:REQ384404": "2026-12-01",
+"workday:tmobile:REQ384406": "2026-12-09",
 "workday:tmobile:REQ384407": "2026-11-25",
 "workday:tmobile:REQ384410-1": "2026-11-30",
+"workday:tmobile:REQ384417-1": "2026-12-09",
 "workday:tmobile:REQ384429": "2026-12-07",
 "workday:tmobile:REQ384430": "2026-12-01",
 "workday:tmobile:REQ384431": "2026-12-01",
@@ -172975,6 +173087,7 @@
 "workday:tmobile:REQ384451": "2026-12-01",
 "workday:tmobile:REQ384452": "2026-12-01",
 "workday:tmobile:REQ384456-2": "2026-12-07",
+"workday:tmobile:REQ384460-1": "2026-12-09",
 "workday:tmobile:REQ384461-1": "2026-11-30",
 "workday:tmobile:REQ384492-1": "2026-12-01",
 "workday:tmobile:REQ384502-1": "2026-12-01",
@@ -172991,9 +173104,13 @@
 "workday:tmobile:REQ384540-1": "2026-12-07",
 "workday:tmobile:REQ384542-1": "2026-11-30",
 "workday:tmobile:REQ384545": "2026-12-01",
+"workday:tmobile:REQ384550-2": "2026-12-09",
+"workday:tmobile:REQ384551-2": "2026-12-09",
 "workday:tmobile:REQ384559-1": "2026-12-01",
+"workday:tmobile:REQ384566": "2026-12-09",
 "workday:tmobile:REQ384574-1": "2026-12-07",
 "workday:tmobile:REQ384577-1": "2026-12-01",
+"workday:tmobile:REQ384581-2": "2026-12-09",
 "workday:tmobile:REQ384598-1": "2026-12-01",
 "workday:tmobile:REQ384600-1": "2026-12-07",
 "workday:tmobile:REQ384601-2": "2026-12-07",
@@ -173003,22 +173120,38 @@
 "workday:tmobile:REQ384618-1": "2026-12-01",
 "workday:tmobile:REQ384625-1": "2026-12-01",
 "workday:tmobile:REQ384661-1": "2026-12-07",
+"workday:tmobile:REQ384662-1": "2026-12-09",
 "workday:tmobile:REQ384674-1": "2026-12-01",
 "workday:tmobile:REQ384694": "2026-12-07",
 "workday:tmobile:REQ384702": "2026-12-01",
 "workday:tmobile:REQ384705-1": "2026-12-07",
 "workday:tmobile:REQ384711": "2026-12-01",
 "workday:tmobile:REQ384712": "2026-12-01",
+"workday:tmobile:REQ384716": "2026-12-09",
 "workday:tmobile:REQ384730-1": "2026-12-07",
 "workday:tmobile:REQ384741-2": "2026-12-07",
 "workday:tmobile:REQ384749-1": "2026-12-01",
+"workday:tmobile:REQ384760-2": "2026-12-09",
+"workday:tmobile:REQ384761-2": "2026-12-09",
 "workday:tmobile:REQ384799": "2026-12-01",
+"workday:tmobile:REQ384809": "2026-12-09",
 "workday:tmobile:REQ384810-1": "2026-12-07",
+"workday:tmobile:REQ384812": "2026-12-09",
+"workday:tmobile:REQ384831-1": "2026-12-09",
 "workday:tmobile:REQ384834-1": "2026-12-07",
+"workday:tmobile:REQ384844": "2026-12-09",
 "workday:tmobile:REQ384847-2": "2026-12-07",
+"workday:tmobile:REQ384849-1": "2026-12-09",
+"workday:tmobile:REQ384851-1": "2026-12-09",
+"workday:tmobile:REQ384858-1": "2026-12-09",
+"workday:tmobile:REQ384865-1": "2026-12-09",
+"workday:tmobile:REQ384873-1": "2026-12-09",
+"workday:tmobile:REQ384874-1": "2026-12-09",
 "workday:tmobile:REQ384880-1": "2026-12-07",
 "workday:tmobile:REQ384882-2": "2026-12-07",
 "workday:tmobile:REQ384883": "2026-12-07",
+"workday:tmobile:REQ384897": "2026-12-09",
+"workday:tmobile:REQ384898": "2026-12-09",
 "workday:tmobile:REQ384900": "2026-12-07",
 "workday:tmobile:REQ384907-1": "2026-12-07",
 "workday:tmobile:REQ384914-1": "2026-12-07",
@@ -173027,25 +173160,115 @@
 "workday:tmobile:REQ384931-1": "2026-12-07",
 "workday:tmobile:REQ384937-1": "2026-12-07",
 "workday:tmobile:REQ384941-1": "2026-12-07",
+"workday:tmobile:REQ384945-1": "2026-12-09",
 "workday:tmobile:REQ384946-1": "2026-12-07",
+"workday:tmobile:REQ384948-1": "2026-12-09",
 "workday:tmobile:REQ384950-1": "2026-12-07",
 "workday:tmobile:REQ384964": "2026-12-07",
 "workday:tmobile:REQ384969-1": "2026-12-07",
+"workday:tmobile:REQ384973-1": "2026-12-09",
+"workday:tmobile:REQ384976-1": "2026-12-09",
+"workday:tmobile:REQ384985-2": "2026-12-09",
+"workday:tmobile:REQ384990-2": "2026-12-09",
+"workday:tmobile:REQ384991-1": "2026-12-09",
+"workday:tmobile:REQ385005-1": "2026-12-09",
 "workday:tmobile:REQ385011": "2026-12-07",
+"workday:tmobile:REQ385016-1": "2026-12-09",
 "workday:tmobile:REQ385021-1": "2026-12-07",
 "workday:tmobile:REQ385059-1": "2026-12-07",
 "workday:tmobile:REQ385060-1": "2026-12-07",
+"workday:tmobile:REQ385064-1": "2026-12-09",
+"workday:tmobile:REQ385066-1": "2026-12-09",
+"workday:tmobile:REQ385068-1": "2026-12-09",
+"workday:tmobile:REQ385069": "2026-12-09",
+"workday:tmobile:REQ385074-1": "2026-12-09",
+"workday:tmobile:REQ385078-1": "2026-12-09",
+"workday:tmobile:REQ385088-1": "2026-12-09",
+"workday:tmobile:REQ385092-1": "2026-12-09",
+"workday:tmobile:REQ385094-1": "2026-12-09",
+"workday:tmobile:REQ385095-2": "2026-12-09",
+"workday:tmobile:REQ385098-1": "2026-12-09",
+"workday:tmobile:REQ385100-2": "2026-12-09",
+"workday:tmobile:REQ385112-1": "2026-12-09",
+"workday:tmobile:REQ385114-1": "2026-12-09",
+"workday:tmobile:REQ385125": "2026-12-09",
 "workday:tmobile:REQ385127-1": "2026-12-07",
+"workday:tmobile:REQ385134": "2026-12-09",
+"workday:tmobile:REQ385139": "2026-12-09",
+"workday:tmobile:REQ385143-1": "2026-12-09",
+"workday:tmobile:REQ385152": "2026-12-09",
+"workday:tmobile:REQ385155": "2026-12-09",
 "workday:tmobile:REQ385158-1": "2026-12-07",
 "workday:tmobile:REQ385160": "2026-12-07",
 "workday:tmobile:REQ385162-1": "2026-12-07",
 "workday:tmobile:REQ385163": "2026-12-07",
+"workday:tmobile:REQ385168-1": "2026-12-09",
+"workday:tmobile:REQ385181": "2026-12-09",
+"workday:tmobile:REQ385186-1": "2026-12-09",
+"workday:tmobile:REQ385189-1": "2026-12-09",
+"workday:tmobile:REQ385190-1": "2026-12-09",
 "workday:tmobile:REQ385193-1": "2026-12-07",
 "workday:tmobile:REQ385195-1": "2026-12-07",
 "workday:tmobile:REQ385196-1": "2026-12-07",
 "workday:tmobile:REQ385197-1": "2026-12-07",
+"workday:tmobile:REQ385199": "2026-12-09",
+"workday:tmobile:REQ385200": "2026-12-09",
+"workday:tmobile:REQ385201": "2026-12-09",
+"workday:tmobile:REQ385208": "2026-12-09",
+"workday:tmobile:REQ385211": "2026-12-09",
+"workday:tmobile:REQ385215-1": "2026-12-09",
+"workday:tmobile:REQ385217-1": "2026-12-09",
+"workday:tmobile:REQ385218": "2026-12-09",
+"workday:tmobile:REQ385221-1": "2026-12-09",
+"workday:tmobile:REQ385223-1": "2026-12-09",
 "workday:tmobile:REQ385225-1": "2026-12-07",
+"workday:tmobile:REQ385228-1": "2026-12-09",
+"workday:tmobile:REQ385229-2": "2026-12-09",
+"workday:tmobile:REQ385233-1": "2026-12-09",
+"workday:tmobile:REQ385234-1": "2026-12-09",
+"workday:tmobile:REQ385240-1": "2026-12-09",
+"workday:tmobile:REQ385247": "2026-12-09",
+"workday:tmobile:REQ385248-1": "2026-12-09",
+"workday:tmobile:REQ385252": "2026-12-09",
+"workday:tmobile:REQ385253-1": "2026-12-09",
+"workday:tmobile:REQ385257-1": "2026-12-09",
+"workday:tmobile:REQ385262-1": "2026-12-09",
+"workday:tmobile:REQ385263-1": "2026-12-09",
+"workday:tmobile:REQ385264-1": "2026-12-09",
+"workday:tmobile:REQ385265-1": "2026-12-09",
+"workday:tmobile:REQ385267": "2026-12-09",
+"workday:tmobile:REQ385269-1": "2026-12-09",
+"workday:tmobile:REQ385271": "2026-12-09",
+"workday:tmobile:REQ385272-1": "2026-12-09",
+"workday:tmobile:REQ385273-1": "2026-12-09",
 "workday:tmobile:REQ385277-1": "2026-12-07",
+"workday:tmobile:REQ385281-1": "2026-12-09",
+"workday:tmobile:REQ385289-1": "2026-12-09",
+"workday:tmobile:REQ385299-1": "2026-12-09",
+"workday:tmobile:REQ385300-1": "2026-12-09",
+"workday:tmobile:REQ385301": "2026-12-09",
+"workday:tmobile:REQ385306": "2026-12-09",
+"workday:tmobile:REQ385308": "2026-12-09",
+"workday:tmobile:REQ385309": "2026-12-09",
+"workday:tmobile:REQ385310": "2026-12-09",
+"workday:tmobile:REQ385317-2": "2026-12-09",
+"workday:tmobile:REQ385318-1": "2026-12-09",
+"workday:tmobile:REQ385319-1": "2026-12-09",
+"workday:tmobile:REQ385325-1": "2026-12-09",
+"workday:tmobile:REQ385326-2": "2026-12-09",
+"workday:tmobile:REQ385327-1": "2026-12-09",
+"workday:tmobile:REQ385330": "2026-12-09",
+"workday:tmobile:REQ385331": "2026-12-09",
+"workday:tmobile:REQ385341-1": "2026-12-09",
+"workday:tmobile:REQ385343-1": "2026-12-09",
+"workday:tmobile:REQ385356-1": "2026-12-09",
+"workday:tmobile:REQ385357-1": "2026-12-09",
+"workday:tmobile:REQ385362-1": "2026-12-09",
+"workday:tmobile:REQ385364-1": "2026-12-09",
+"workday:tmobile:REQ385365": "2026-12-09",
+"workday:tmobile:REQ385379-1": "2026-12-09",
+"workday:tmobile:REQ385417-1": "2026-12-09",
+"workday:tmobile:REQ385527": "2026-12-09",
 "workday:visa:REF074767W": "2026-11-17",
 "workday:visa:REF074939W": "2026-12-03",
 "workday:visa:REF079334W": "2026-10-20",
@@ -182245,8 +182468,10 @@
 "t mobile|ai engineer": "2026-11-16",
 "t mobile|analyst bus tech integration": "2026-11-25",
 "t mobile|analyst business intelligence compliance and ethicsanalyst business intelligence compliance ethics": "2026-11-13",
+"t mobile|analyst business tech risk integration": "2026-12-09",
 "t mobile|analyst credit risk management strategy": "2026-10-26",
 "t mobile|analyst finance": "2026-11-03",
+"t mobile|analyst privacy programs": "2026-12-09",
 "t mobile|associate engineer software mobile app development": "2026-10-20",
 "t mobile|associate marketing manager u s t mobile advertising solutions": "2026-11-06",
 "t mobile|associate product manager app": "2026-10-28",
@@ -182256,7 +182481,9 @@
 "t mobile|business intelligence analyst": "2026-11-18",
 "t mobile|data engineer": "2026-11-03",
 "t mobile|embedded software engineer broadband cpe": "2026-10-26",
+"t mobile|engineer radio frequency": "2026-12-09",
 "t mobile|engineer software core ip services automation": "2026-10-29",
+"t mobile|engineer software oracle sbc voice platforms": "2026-12-09",
 "t mobile|forward deployment engineer": "2026-10-20",
 "t mobile|front end developer dynamic ad creative": "2026-10-28",
 "t mobile|software engineer": "2026-10-20",
@@ -182725,9 +182952,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 81,
+"calls": 87,
 "date": "2026-12-09",
-"usd": 0.011293
+"usd": 0.012214
 },
 "years": {
 "amazon:10583340": [
