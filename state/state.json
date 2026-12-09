@@ -9200,6 +9200,16 @@
 },
 "2026-12-01"
 ],
+"ashby:inferact:74bb71b7-71a0-4fc8-a203-b752d2d03ca3|v3|73908d": [
+{
+"chance": 6,
+"level": "entry",
+"min_years": null,
+"note": "Role is open to exceptional candidates, likely targets new grads.",
+"us_ok": true
+},
+"2026-12-09"
+],
 "ashby:inferact:d7955d30-afd0-47b9-b931-d534cc4057fd|v3|73908d": [
 {
 "chance": 3,
@@ -73015,6 +73025,13 @@
 },
 "2026-10-26"
 ],
+"rescue:workday:cisco:2027554": [
+{
+"note": "Requires 8+ years of experience.",
+"senior": true
+},
+"2026-12-09"
+],
 "rescue:workday:cisco:2028145": [
 {
 "note": "Requires 8+ years of experience.",
@@ -73448,6 +73465,27 @@
 "senior": true
 },
 "2026-12-08"
+],
+"rescue:workday:ebay:R0077824": [
+{
+"note": "Staff roles typically require significant experience.",
+"senior": true
+},
+"2026-12-09"
+],
+"rescue:workday:ebay:R0077827-1": [
+{
+"note": "Staff roles typically require significant experience.",
+"senior": true
+},
+"2026-12-09"
+],
+"rescue:workday:ebay:R0077828": [
+{
+"note": "Staff implies higher experience level required.",
+"senior": true
+},
+"2026-12-09"
 ],
 "rescue:workday:etsy:JR5850-1": [
 {
@@ -80841,6 +80879,13 @@
 },
 "2026-12-08"
 ],
+"rescue:workday:nvidia:JR1978573": [
+{
+"note": "Requires extensive experience in architecture.",
+"senior": true
+},
+"2026-12-09"
+],
 "rescue:workday:nvidia:JR1980109": [
 {
 "note": "Requires significant experience in leadership roles.",
@@ -80910,6 +80955,13 @@
 "senior": true
 },
 "2026-10-21"
+],
+"rescue:workday:nvidia:JR2002857-1": [
+{
+"note": "Requires significant technical expertise and experience.",
+"senior": true
+},
+"2026-12-09"
 ],
 "rescue:workday:nvidia:JR2002944": [
 {
@@ -81169,6 +81221,13 @@
 "senior": true
 },
 "2026-10-21"
+],
+"rescue:workday:nvidia:JR2017293": [
+{
+"note": "Architect roles typically require experience.",
+"senior": true
+},
+"2026-12-09"
 ],
 "rescue:workday:nvidia:JR2017344": [
 {
@@ -82723,6 +82782,27 @@
 "senior": true
 },
 "2026-12-07"
+],
+"rescue:workday:nvidia:JR2031061": [
+{
+"note": "Role likely requires significant expertise.",
+"senior": true
+},
+"2026-12-09"
+],
+"rescue:workday:nvidia:JR2031208": [
+{
+"note": "Typically requires extensive experience.",
+"senior": true
+},
+"2026-12-09"
+],
+"rescue:workday:nvidia:JR2031217": [
+{
+"note": "Requires extensive experience and expertise.",
+"senior": true
+},
+"2026-12-09"
 ],
 "rescue:workday:nxp:R-10061875-1": [
 {
@@ -88964,6 +89044,26 @@
 "us_ok": true
 },
 "2026-10-30"
+],
+"workday:capitalone:R1001431-1|v3|73908d": [
+{
+"chance": 2,
+"level": "mid",
+"min_years": 4,
+"note": "Requires 4 years of experience, not suitable for new grads.",
+"us_ok": true
+},
+"2026-12-09"
+],
+"workday:capitalone:R1001433-1|v3|73908d": [
+{
+"chance": 2,
+"level": "mid",
+"min_years": 4,
+"note": "Requires 4 years of experience, not suitable for new grads.",
+"us_ok": true
+},
+"2026-12-09"
 ],
 "workday:capitalone:R1001437|v3|73908d": [
 {
@@ -99865,6 +99965,16 @@
 },
 "2026-11-25"
 ],
+"workday:nvidia:JR2030349-1|v3|73908d": [
+{
+"chance": 3,
+"level": "mid",
+"min_years": 2,
+"note": "Requires 2+ years of relevant experience.",
+"us_ok": true
+},
+"2026-12-09"
+],
 "workday:nvidia:JR2030579|v3|73908d": [
 {
 "chance": 3,
@@ -99884,6 +99994,16 @@
 "us_ok": true
 },
 "2026-12-01"
+],
+"workday:nvidia:JR2030999|v3|73908d": [
+{
+"chance": 8,
+"level": "entry",
+"min_years": null,
+"note": "Targets new grads; strong company reputation.",
+"us_ok": true
+},
+"2026-12-09"
 ],
 "workday:nxp:R-10063588|v3|73908d": [
 {
@@ -101955,7 +102075,7 @@
 "AMCA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 72,
+"streak": 73,
 "typical": 5
 },
 "AMD": {
@@ -101986,7 +102106,7 @@
 "Accenture": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 6,
+"streak": 7,
 "typical": 65
 },
 "Accord": {
@@ -102002,7 +102122,7 @@
 "Activision Blizzard": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 13,
+"streak": 14,
 "typical": 2
 },
 "Adaptive": {
@@ -102016,9 +102136,9 @@
 "typical": 13
 },
 "Adobe": {
-"alerted": false,
+"alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 3,
+"streak": 4,
 "typical": 9
 },
 "Affirm": {
@@ -102074,7 +102194,7 @@
 "Airgoods": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 182,
+"streak": 183,
 "typical": 3
 },
 "Airtable": {
@@ -102150,7 +102270,7 @@
 "Analog Devices": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 16
 },
 "Anchorage Digital": {
@@ -102206,7 +102326,7 @@
 "Apollo.io": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 295,
+"streak": 296,
 "typical": 39
 },
 "AppLovin": {
@@ -102277,7 +102397,7 @@
 "Arrowstreet Capital": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 79,
+"streak": 80,
 "typical": 14
 },
 "Artie": {
@@ -102508,7 +102628,7 @@
 "Box": {
 "alerted": false,
 "streak": 0,
-"typical": 137
+"typical": 136
 },
 "Brain Co": {
 "alerted": false,
@@ -102542,8 +102662,7 @@
 },
 "Broadcom": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 0,
 "typical": 40
 },
 "Bugcrowd": {
@@ -102569,7 +102688,7 @@
 "Cadence Design Systems": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 38,
+"streak": 39,
 "typical": 43
 },
 "Calm": {
@@ -102615,7 +102734,7 @@
 "Capital One": {
 "alerted": false,
 "streak": 0,
-"typical": 236
+"typical": 239
 },
 "CaptivateIQ": {
 "alerted": false,
@@ -102713,10 +102832,9 @@
 "typical": 123
 },
 "Cisco": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
-"typical": 19
+"alerted": false,
+"streak": 0,
+"typical": 21
 },
 "ClassDojo": {
 "alerted": false,
@@ -102826,7 +102944,7 @@
 "Couchbase": {
 "alerted": false,
 "streak": 0,
-"typical": 16
+"typical": 18
 },
 "Coupa": {
 "alerted": false,
@@ -102836,7 +102954,7 @@
 "Coursera": {
 "alerted": false,
 "streak": 0,
-"typical": 43
+"typical": 44
 },
 "Creatify Lab": {
 "alerted": false,
@@ -102876,7 +102994,7 @@
 "Cursor": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 422,
+"streak": 423,
 "typical": 85
 },
 "DELFI Diagnostics": {
@@ -102897,7 +103015,7 @@
 "Databricks": {
 "alerted": false,
 "streak": 0,
-"typical": 819
+"typical": 818
 },
 "Datafold": {
 "alerted": false,
@@ -103062,7 +103180,7 @@
 "ElevenLabs": {
 "alerted": false,
 "streak": 0,
-"typical": 87
+"typical": 86
 },
 "EliseAI": {
 "alerted": false,
@@ -103105,9 +103223,8 @@
 "typical": 116
 },
 "Etsy": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"alerted": false,
+"streak": 0,
 "typical": 3
 },
 "Eudia": {
@@ -103334,7 +103451,7 @@
 "Genentech": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 15,
+"streak": 16,
 "typical": 21
 },
 "General Proximity": {
@@ -103420,7 +103537,7 @@
 "Graphite": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 422,
+"streak": 423,
 "typical": 1
 },
 "Great Question": {
@@ -103454,15 +103571,14 @@
 "typical": 81
 },
 "HP": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
-"typical": 61
+"alerted": false,
+"streak": 0,
+"typical": 63
 },
 "HPE / Juniper Networks": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 88,
+"streak": 89,
 "typical": 94
 },
 "HUD": {
@@ -103613,7 +103729,7 @@
 "Illumina": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 8
 },
 "Illumio": {
@@ -103634,7 +103750,7 @@
 "Inferact": {
 "alerted": false,
 "streak": 0,
-"typical": 32
+"typical": 33
 },
 "Infineon": {
 "alerted": false,
@@ -103702,9 +103818,8 @@
 "typical": 4
 },
 "Intel": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 30,
+"alerted": false,
+"streak": 0,
 "typical": 106
 },
 "Intro": {
@@ -103714,7 +103829,8 @@
 },
 "Intuit": {
 "alerted": false,
-"streak": 0,
+"reason": "IncompleteRead: IncompleteRead(840916 bytes read)",
+"streak": 1,
 "typical": 619
 },
 "Invert": {
@@ -103774,9 +103890,8 @@
 },
 "KLA": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
-"typical": 11
+"streak": 0,
+"typical": 12
 },
 "Kaizen Labs": {
 "alerted": false,
@@ -103841,7 +103956,7 @@
 "Kraken": {
 "alerted": false,
 "streak": 0,
-"typical": 49
+"typical": 48
 },
 "Krea": {
 "alerted": false,
@@ -103849,15 +103964,14 @@
 "typical": 15
 },
 "Kyndryl": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"alerted": false,
+"streak": 0,
 "typical": 15
 },
 "Kyndryl Early Careers": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"streak": 5,
 "typical": 30
 },
 "LTSE": {
@@ -103998,7 +104112,7 @@
 "Lucid Motors": {
 "alerted": false,
 "streak": 0,
-"typical": 536
+"typical": 534
 },
 "Luma AI": {
 "alerted": false,
@@ -104007,8 +104121,7 @@
 },
 "Lumentum": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 0,
 "typical": 17
 },
 "Luminai": {
@@ -104037,10 +104150,9 @@
 "typical": 94
 },
 "Marvell": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 21,
-"typical": 23
+"alerted": false,
+"streak": 0,
+"typical": 27
 },
 "Mashgin": {
 "alerted": false,
@@ -104055,7 +104167,7 @@
 "Mastercard": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 44,
+"streak": 45,
 "typical": 52
 },
 "MatX": {
@@ -104086,7 +104198,7 @@
 "Medtronic": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 44,
+"streak": 45,
 "typical": 49
 },
 "Mercor": {
@@ -104120,15 +104232,15 @@
 "typical": 14
 },
 "Microchip Technology": {
-"alerted": false,
+"alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 3,
+"streak": 4,
 "typical": 21
 },
 "Micron": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 44,
+"streak": 45,
 "typical": 133
 },
 "Microsoft": {
@@ -104259,14 +104371,13 @@
 "NTT DATA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 26,
+"streak": 27,
 "typical": 54
 },
 "NVIDIA": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 76,
-"typical": 95
+"alerted": false,
+"streak": 0,
+"typical": 100
 },
 "NXP Semiconductors": {
 "alerted": true,
@@ -104442,7 +104553,7 @@
 "Offstream": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 1319,
+"streak": 1320,
 "typical": 1
 },
 "Oklo": {
@@ -104783,7 +104894,7 @@
 "Priceline": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 8,
+"streak": 9,
 "typical": 2
 },
 "Prime Intellect": {
@@ -104834,7 +104945,7 @@
 "Pump.co": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 93,
+"streak": 94,
 "typical": 19
 },
 "Pure Storage": {
@@ -104890,7 +105001,7 @@
 "Quip": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 1102,
+"streak": 1103,
 "typical": 5
 },
 "Quora": {
@@ -104954,9 +105065,9 @@
 "typical": 10
 },
 "Red Hat": {
-"alerted": false,
+"alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 3,
+"streak": 4,
 "typical": 16
 },
 "Reddit": {
@@ -105042,7 +105153,7 @@
 "Riot Games": {
 "alerted": false,
 "streak": 0,
-"typical": 192
+"typical": 193
 },
 "Ripple Labs": {
 "alerted": false,
@@ -105132,7 +105243,7 @@
 "Salesforce": {
 "alerted": false,
 "streak": 0,
-"typical": 133
+"typical": 135
 },
 "Salient": {
 "alerted": false,
@@ -105232,7 +105343,7 @@
 "Shield AI": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~39)",
-"streak": 1287,
+"streak": 1288,
 "typical": 39
 },
 "Short Story": {
@@ -105243,7 +105354,7 @@
 "SiFive": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 12,
+"streak": 13,
 "typical": 0
 },
 "Sieve": {
@@ -105334,7 +105445,7 @@
 "Snowflake": {
 "alerted": false,
 "streak": 0,
-"typical": 418
+"typical": 419
 },
 "SoFi": {
 "alerted": false,
@@ -105402,10 +105513,9 @@
 "typical": 59
 },
 "Spotify": {
-"alerted": true,
-"reason": "returned 0 jobs (usually ~94)",
-"streak": 11,
-"typical": 94
+"alerted": false,
+"streak": 0,
+"typical": 1
 },
 "Sprig": {
 "alerted": false,
@@ -105525,7 +105635,7 @@
 "T-Mobile": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 185
 },
 "TENEX.AI": {
@@ -105646,7 +105756,7 @@
 "Together AI": {
 "alerted": false,
 "streak": 0,
-"typical": 86
+"typical": 85
 },
 "Topline Pro": {
 "alerted": false,
@@ -105731,7 +105841,7 @@
 "Udemy": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 383,
+"streak": 384,
 "typical": 2
 },
 "Ultima Genomics": {
@@ -105850,9 +105960,8 @@
 "typical": 28
 },
 "Visa": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 4,
+"alerted": false,
+"streak": 0,
 "typical": 22
 },
 "Vitalize": {
@@ -105913,7 +106022,7 @@
 "Wells Fargo": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 110,
+"streak": 111,
 "typical": 300
 },
 "Wingspan": {
@@ -105944,7 +106053,7 @@
 "Workday": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 33,
+"streak": 34,
 "typical": 54
 },
 "World Labs": {
@@ -105985,7 +106094,7 @@
 "Zillow": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 33
 },
 "Zimperium": {
@@ -106044,10 +106153,9 @@
 "typical": 6
 },
 "eBay": {
-"alerted": true,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 23,
-"typical": 21
+"alerted": false,
+"streak": 0,
+"typical": 31
 },
 "fal": {
 "alerted": false,
@@ -106077,7 +106185,7 @@
 "xAI": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 419,
+"streak": 420,
 "typical": 298
 }
 },
@@ -110042,6 +110150,7 @@
 "ashby:impossible-foods:147696da-578a-4ec4-9aa7-571b9747317f": "2026-12-02",
 "ashby:inferact:1a871914-b3a9-4291-aac0-e9f151daa9d3": "2026-11-26",
 "ashby:inferact:2b6032f9-12a5-4083-b5e6-4bec5376cbaa": "2026-11-19",
+"ashby:inferact:74bb71b7-71a0-4fc8-a203-b752d2d03ca3": "2026-12-09",
 "ashby:inferact:ae4a4481-f0d0-40bc-8577-ff77ea7cc0cd": "2026-12-08",
 "ashby:inferact:d7955d30-afd0-47b9-b931-d534cc4057fd": "2026-11-05",
 "ashby:infinite-machine:81cb1236-83b0-427f-a883-970dfb8abb19": "2026-10-28",
@@ -113331,6 +113440,7 @@
 "ashby:snowflake:a8bca38c-2c6a-4d83-90a3-34d06124d04a": "2026-12-04",
 "ashby:snowflake:aa63e40e-e153-4cda-b8c3-249c8af5665f": "2026-12-04",
 "ashby:snowflake:aada80b0-a940-4441-89c0-08d929db38a7": "2026-11-11",
+"ashby:snowflake:ab2b1824-633b-471a-9624-f8b497a177a0": "2026-12-09",
 "ashby:snowflake:aed3879e-4337-469d-ae9a-97c9fd308f9a": "2026-12-09",
 "ashby:snowflake:b03d6227-9b7e-4159-8aa3-bac14c8eaf73": "2026-12-09",
 "ashby:snowflake:b071b406-6bd0-4def-ba95-380b1cbf6de5": "2026-10-20",
@@ -123615,6 +123725,8 @@
 "greenhouse:couchbaseinc:4730730006": "2026-11-25",
 "greenhouse:couchbaseinc:4732456006": "2026-12-01",
 "greenhouse:couchbaseinc:4732460006": "2026-12-03",
+"greenhouse:couchbaseinc:4733452006": "2026-12-09",
+"greenhouse:couchbaseinc:4733454006": "2026-12-09",
 "greenhouse:couchbaseinc:4733693006": "2026-12-08",
 "greenhouse:couchbaseinc:4733702006": "2026-12-08",
 "greenhouse:couchbaseinc:4733731006": "2026-12-09",
@@ -123683,6 +123795,7 @@
 "greenhouse:coursera:6280274004": "2026-12-09",
 "greenhouse:coursera:6281175004": "2026-12-05",
 "greenhouse:coursera:6281602004": "2026-12-08",
+"greenhouse:coursera:6281709004": "2026-12-09",
 "greenhouse:coursera:6284178004": "2026-12-09",
 "greenhouse:credible:8267115": "2026-10-20",
 "greenhouse:credible:8289175": "2026-11-02",
@@ -127743,6 +127856,7 @@
 "greenhouse:okta:8450545": "2026-12-08",
 "greenhouse:okta:8450547": "2026-12-07",
 "greenhouse:okta:8450555": "2026-12-09",
+"greenhouse:okta:8456152": "2026-12-09",
 "greenhouse:okta:8458019": "2026-12-08",
 "greenhouse:okta:8458121": "2026-12-08",
 "greenhouse:okta:8458365": "2026-12-08",
@@ -129660,6 +129774,7 @@
 "greenhouse:riotgames:8376238": "2026-11-11",
 "greenhouse:riotgames:8376240": "2026-11-11",
 "greenhouse:riotgames:8376279": "2026-11-11",
+"greenhouse:riotgames:8380055": "2026-12-09",
 "greenhouse:riotgames:8381955": "2026-11-12",
 "greenhouse:riotgames:8384236": "2026-11-16",
 "greenhouse:riotgames:8384339": "2026-11-18",
@@ -133586,6 +133701,8 @@
 "jibe:careers.amd.com:101572": "2026-12-01",
 "jibe:careers.amd.com:101637": "2026-12-02",
 "jibe:careers.amd.com:101670": "2026-12-04",
+"jibe:careers.amd.com:101672": "2026-12-09",
+"jibe:careers.amd.com:101673": "2026-12-09",
 "jibe:careers.amd.com:101675": "2026-11-26",
 "jibe:careers.amd.com:101705": "2026-11-25",
 "jibe:careers.amd.com:101736": "2026-11-20",
@@ -137988,6 +138105,7 @@
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25020495": "2026-11-26",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25020498": "2026-11-25",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25020499": "2026-11-25",
+"oracle_hcm:edbz.fa.us2.oraclecloud.com:25020504": "2026-12-09",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25020507": "2026-11-25",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25020517": "2026-11-26",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25020518": "2026-11-26",
@@ -141255,6 +141373,7 @@
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:352212": "2026-12-01",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:352218": "2026-12-01",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:352220": "2026-12-01",
+"oracle_hcm:eeho.fa.us2.oraclecloud.com:352221": "2026-12-09",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:352223": "2026-12-01",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:352225": "2026-12-01",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:352226": "2026-12-07",
@@ -141482,6 +141601,7 @@
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353125": "2026-12-08",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353126": "2026-12-09",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353127": "2026-12-09",
+"oracle_hcm:eeho.fa.us2.oraclecloud.com:353128": "2026-12-09",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353129": "2026-12-09",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353130": "2026-12-09",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353133": "2026-12-08",
@@ -141504,6 +141624,7 @@
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353170": "2026-12-08",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353171": "2026-12-09",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353173": "2026-12-08",
+"oracle_hcm:eeho.fa.us2.oraclecloud.com:353182": "2026-12-09",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353186": "2026-12-09",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353188": "2026-12-08",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:353190": "2026-12-09",
@@ -142416,6 +142537,7 @@
 "oracle_hcm:enterpriseplatform.dell.com:R277929": "2026-11-16",
 "oracle_hcm:enterpriseplatform.dell.com:R279293": "2026-12-08",
 "oracle_hcm:enterpriseplatform.dell.com:R280972": "2026-11-30",
+"oracle_hcm:enterpriseplatform.dell.com:R281328": "2026-12-09",
 "oracle_hcm:enterpriseplatform.dell.com:R281329": "2026-12-09",
 "oracle_hcm:enterpriseplatform.dell.com:R281447": "2026-10-30",
 "oracle_hcm:enterpriseplatform.dell.com:R282448": "2026-11-04",
@@ -145522,6 +145644,7 @@
 "simplify:ccab2756-570c-49fa-bace-317726f3b86a": "2026-10-20",
 "simplify:ccbad166-ed29-434d-8d0e-eff6be00e081": "2026-10-29",
 "simplify:cd348513-af72-40c0-953b-54cf68937e91": "2026-11-21",
+"simplify:cd3a08f8-9a0f-49a4-8294-6c0aaffcbe39": "2026-12-09",
 "simplify:cd99e89a-1d5f-4c16-96ba-8cb7f7ee8eec": "2026-10-20",
 "simplify:cdc35a24-ab55-44ca-90d3-c39986ed8c92": "2026-10-29",
 "simplify:ce244491-27f0-46a5-a5b8-76f1b4952100": "2026-10-29",
@@ -152722,6 +152845,8 @@
 "workday:capitalone:R1001377-1": "2026-12-04",
 "workday:capitalone:R1001394": "2026-11-17",
 "workday:capitalone:R1001399-2": "2026-10-29",
+"workday:capitalone:R1001431-1": "2026-12-09",
+"workday:capitalone:R1001433-1": "2026-12-09",
 "workday:capitalone:R1001437": "2026-11-19",
 "workday:capitalone:R1001439-1": "2026-11-20",
 "workday:capitalone:R1001444-1": "2026-11-19",
@@ -154484,6 +154609,7 @@
 "workday:cisco:2027318": "2026-11-03",
 "workday:cisco:2027428": "2026-11-02",
 "workday:cisco:2027553": "2026-10-26",
+"workday:cisco:2027554": "2026-12-09",
 "workday:cisco:2027558": "2026-10-20",
 "workday:cisco:2027560": "2026-10-22",
 "workday:cisco:2027562": "2026-10-22",
@@ -154599,6 +154725,8 @@
 "workday:cisco:2032862": "2026-12-01",
 "workday:cisco:2033013-1": "2026-12-07",
 "workday:cisco:2033019": "2026-12-08",
+"workday:cisco:2033100": "2026-12-09",
+"workday:cisco:2033102": "2026-12-09",
 "workday:cisco:2033358-1": "2026-12-07",
 "workday:cisco:2033406": "2026-12-08",
 "workday:cisco:2033590": "2026-12-07",
@@ -154926,7 +155054,14 @@
 "workday:ebay:R0077773": "2026-12-01",
 "workday:ebay:R0077774": "2026-12-01",
 "workday:ebay:R0077776": "2026-12-01",
+"workday:ebay:R0077787": "2026-12-09",
+"workday:ebay:R0077789-1": "2026-12-09",
+"workday:ebay:R0077790": "2026-12-09",
 "workday:ebay:R0077802": "2026-12-08",
+"workday:ebay:R0077824": "2026-12-09",
+"workday:ebay:R0077826": "2026-12-09",
+"workday:ebay:R0077827-1": "2026-12-09",
+"workday:ebay:R0077828": "2026-12-09",
 "workday:etsy:JR5400-1": "2026-11-13",
 "workday:etsy:JR5421-1": "2026-11-18",
 "workday:etsy:JR5680-1": "2026-10-29",
@@ -155357,6 +155492,7 @@
 "workday:hp:3160863-1": "2026-11-16",
 "workday:hp:3160909-1": "2026-10-22",
 "workday:hp:3161014": "2026-11-04",
+"workday:hp:3161153-1": "2026-12-09",
 "workday:hp:3161417-2": "2026-12-08",
 "workday:hp:3161459": "2026-10-20",
 "workday:hp:3161496-1": "2026-10-27",
@@ -155999,6 +156135,7 @@
 "workday:hp:3170277-1": "2026-11-03",
 "workday:hp:3170279-1": "2026-12-01",
 "workday:hp:3170281-1": "2026-10-26",
+"workday:hp:3170283": "2026-12-09",
 "workday:hp:3170285-2": "2026-11-18",
 "workday:hp:3170287": "2026-10-28",
 "workday:hp:3170289-1": "2026-10-30",
@@ -159208,6 +159345,7 @@
 "workday:kla:2643141": "2026-11-02",
 "workday:kla:2643171-1": "2026-11-12",
 "workday:kla:2643174": "2026-11-12",
+"workday:kla:2643178": "2026-12-09",
 "workday:kla:2643189": "2026-11-02",
 "workday:kla:2643194": "2026-11-12",
 "workday:kla:2643198": "2026-11-20",
@@ -159555,6 +159693,7 @@
 "workday:marvell:2603759": "2026-11-26",
 "workday:marvell:2603762": "2026-11-18",
 "workday:marvell:2603779": "2026-11-17",
+"workday:marvell:2603783": "2026-12-09",
 "workday:marvell:2603788-1": "2026-11-07",
 "workday:marvell:2603806-1": "2026-11-17",
 "workday:marvell:2603821": "2026-12-01",
@@ -159826,6 +159965,7 @@
 "workday:marvell:2605436": "2026-11-23",
 "workday:marvell:2605437": "2026-12-02",
 "workday:marvell:2605442": "2026-11-22",
+"workday:marvell:2605443": "2026-12-09",
 "workday:marvell:2605454": "2026-11-30",
 "workday:marvell:2605455": "2026-11-30",
 "workday:marvell:2605470": "2026-12-04",
@@ -164965,6 +165105,7 @@
 "workday:nvidia:JR1966431": "2026-10-30",
 "workday:nvidia:JR1973150": "2026-10-19",
 "workday:nvidia:JR1973423": "2026-10-21",
+"workday:nvidia:JR1978573": "2026-12-09",
 "workday:nvidia:JR1980109": "2026-10-22",
 "workday:nvidia:JR1983620": "2026-10-19",
 "workday:nvidia:JR1987356": "2026-10-30",
@@ -165040,6 +165181,7 @@
 "workday:nvidia:JR2002549": "2026-10-30",
 "workday:nvidia:JR2002670": "2026-10-30",
 "workday:nvidia:JR2002691-1": "2026-10-22",
+"workday:nvidia:JR2002857-1": "2026-12-09",
 "workday:nvidia:JR2002885": "2026-10-30",
 "workday:nvidia:JR2002943": "2026-10-30",
 "workday:nvidia:JR2002944": "2026-10-27",
@@ -165107,6 +165249,7 @@
 "workday:nvidia:JR2008695": "2026-11-17",
 "workday:nvidia:JR2008719": "2026-10-27",
 "workday:nvidia:JR2008755": "2026-10-19",
+"workday:nvidia:JR2008768": "2026-12-09",
 "workday:nvidia:JR2008771": "2026-10-30",
 "workday:nvidia:JR2008813-1": "2026-10-30",
 "workday:nvidia:JR2008904": "2026-10-30",
@@ -165391,7 +165534,9 @@
 "workday:nvidia:JR2017219": "2026-11-24",
 "workday:nvidia:JR2017254": "2026-11-19",
 "workday:nvidia:JR2017261": "2026-10-21",
+"workday:nvidia:JR2017274": "2026-12-09",
 "workday:nvidia:JR2017288": "2026-11-19",
+"workday:nvidia:JR2017293": "2026-12-09",
 "workday:nvidia:JR2017340": "2026-11-19",
 "workday:nvidia:JR2017344": "2026-10-25",
 "workday:nvidia:JR2017357": "2026-10-31",
@@ -165408,6 +165553,7 @@
 "workday:nvidia:JR2017475": "2026-10-31",
 "workday:nvidia:JR2017479": "2026-10-31",
 "workday:nvidia:JR2017486-1": "2026-11-19",
+"workday:nvidia:JR2017491": "2026-12-09",
 "workday:nvidia:JR2017507": "2026-10-30",
 "workday:nvidia:JR2017625": "2026-10-26",
 "workday:nvidia:JR2017652": "2026-10-31",
@@ -165443,6 +165589,7 @@
 "workday:nvidia:JR2018110": "2026-10-31",
 "workday:nvidia:JR2018113": "2026-10-19",
 "workday:nvidia:JR2018150": "2026-10-31",
+"workday:nvidia:JR2018162": "2026-12-09",
 "workday:nvidia:JR2018195": "2026-10-31",
 "workday:nvidia:JR2018211": "2026-11-18",
 "workday:nvidia:JR2018245": "2026-10-19",
@@ -165541,6 +165688,7 @@
 "workday:nvidia:JR2019675-1": "2026-10-31",
 "workday:nvidia:JR2019679": "2026-10-31",
 "workday:nvidia:JR2019685": "2026-10-31",
+"workday:nvidia:JR2019700": "2026-12-09",
 "workday:nvidia:JR2019717": "2026-10-30",
 "workday:nvidia:JR2019727": "2026-10-31",
 "workday:nvidia:JR2019739": "2026-10-31",
@@ -166044,6 +166192,7 @@
 "workday:nvidia:JR2024215-2": "2026-11-05",
 "workday:nvidia:JR2024219": "2026-10-30",
 "workday:nvidia:JR2024222": "2026-10-30",
+"workday:nvidia:JR2024224": "2026-12-09",
 "workday:nvidia:JR2024242": "2026-10-31",
 "workday:nvidia:JR2024245": "2026-11-16",
 "workday:nvidia:JR2024256": "2026-11-27",
@@ -166381,6 +166530,7 @@
 "workday:nvidia:JR2026499": "2026-11-25",
 "workday:nvidia:JR2026501": "2026-11-25",
 "workday:nvidia:JR2026509": "2026-11-19",
+"workday:nvidia:JR2026513": "2026-12-09",
 "workday:nvidia:JR2026517": "2026-10-28",
 "workday:nvidia:JR2026524": "2026-11-11",
 "workday:nvidia:JR2026525": "2026-11-25",
@@ -166425,6 +166575,7 @@
 "workday:nvidia:JR2026772": "2026-11-18",
 "workday:nvidia:JR2026775": "2026-10-30",
 "workday:nvidia:JR2026777-1": "2026-10-30",
+"workday:nvidia:JR2026793": "2026-12-09",
 "workday:nvidia:JR2026798": "2026-11-05",
 "workday:nvidia:JR2026799": "2026-10-29",
 "workday:nvidia:JR2026800": "2026-10-31",
@@ -166437,6 +166588,7 @@
 "workday:nvidia:JR2026859": "2026-10-19",
 "workday:nvidia:JR2026861": "2026-10-23",
 "workday:nvidia:JR2026870": "2026-11-21",
+"workday:nvidia:JR2026873": "2026-12-09",
 "workday:nvidia:JR2026874": "2026-10-21",
 "workday:nvidia:JR2026886": "2026-10-29",
 "workday:nvidia:JR2026898": "2026-11-05",
@@ -166496,6 +166648,7 @@
 "workday:nvidia:JR2027206": "2026-10-26",
 "workday:nvidia:JR2027235": "2026-10-25",
 "workday:nvidia:JR2027271": "2026-11-01",
+"workday:nvidia:JR2027289": "2026-12-09",
 "workday:nvidia:JR2027291-1": "2026-11-03",
 "workday:nvidia:JR2027299": "2026-10-31",
 "workday:nvidia:JR2027305": "2026-10-31",
@@ -166973,6 +167126,7 @@
 "workday:nvidia:JR2028823": "2026-11-03",
 "workday:nvidia:JR2028824": "2026-11-03",
 "workday:nvidia:JR2028826": "2026-11-02",
+"workday:nvidia:JR2028837-1": "2026-12-09",
 "workday:nvidia:JR2028848": "2026-10-26",
 "workday:nvidia:JR2028850": "2026-10-28",
 "workday:nvidia:JR2028854": "2026-11-02",
@@ -167132,6 +167286,7 @@
 "workday:nvidia:JR2029313": "2026-11-03",
 "workday:nvidia:JR2029324": "2026-11-18",
 "workday:nvidia:JR2029332": "2026-12-01",
+"workday:nvidia:JR2029334": "2026-12-09",
 "workday:nvidia:JR2029337": "2026-11-02",
 "workday:nvidia:JR2029338": "2026-11-09",
 "workday:nvidia:JR2029342": "2026-11-09",
@@ -167152,6 +167307,7 @@
 "workday:nvidia:JR2029384-1": "2026-11-06",
 "workday:nvidia:JR2029386": "2026-11-08",
 "workday:nvidia:JR2029393-1": "2026-11-16",
+"workday:nvidia:JR2029396": "2026-12-09",
 "workday:nvidia:JR2029400": "2026-11-04",
 "workday:nvidia:JR2029403": "2026-11-10",
 "workday:nvidia:JR2029407": "2026-11-10",
@@ -167278,6 +167434,7 @@
 "workday:nvidia:JR2029815": "2026-11-18",
 "workday:nvidia:JR2029825": "2026-11-20",
 "workday:nvidia:JR2029826": "2026-11-21",
+"workday:nvidia:JR2029829": "2026-12-09",
 "workday:nvidia:JR2029831": "2026-11-18",
 "workday:nvidia:JR2029832": "2026-11-10",
 "workday:nvidia:JR2029833-1": "2026-11-10",
@@ -167309,6 +167466,7 @@
 "workday:nvidia:JR2029897": "2026-11-13",
 "workday:nvidia:JR2029901": "2026-11-11",
 "workday:nvidia:JR2029902": "2026-11-18",
+"workday:nvidia:JR2029903": "2026-12-09",
 "workday:nvidia:JR2029905": "2026-11-11",
 "workday:nvidia:JR2029907": "2026-11-19",
 "workday:nvidia:JR2029909": "2026-11-20",
@@ -167337,6 +167495,7 @@
 "workday:nvidia:JR2029964-1": "2026-11-19",
 "workday:nvidia:JR2029966": "2026-11-19",
 "workday:nvidia:JR2029967": "2026-11-22",
+"workday:nvidia:JR2029970": "2026-12-09",
 "workday:nvidia:JR2029973": "2026-11-13",
 "workday:nvidia:JR2029975": "2026-11-17",
 "workday:nvidia:JR2029987": "2026-11-20",
@@ -167430,6 +167589,7 @@
 "workday:nvidia:JR2030345": "2026-11-24",
 "workday:nvidia:JR2030346-1": "2026-11-20",
 "workday:nvidia:JR2030348": "2026-11-30",
+"workday:nvidia:JR2030349-1": "2026-12-09",
 "workday:nvidia:JR2030350": "2026-11-25",
 "workday:nvidia:JR2030353": "2026-11-25",
 "workday:nvidia:JR2030365": "2026-12-01",
@@ -167443,6 +167603,8 @@
 "workday:nvidia:JR2030416": "2026-11-30",
 "workday:nvidia:JR2030423": "2026-11-25",
 "workday:nvidia:JR2030429": "2026-11-25",
+"workday:nvidia:JR2030436": "2026-12-09",
+"workday:nvidia:JR2030440": "2026-12-09",
 "workday:nvidia:JR2030441": "2026-11-21",
 "workday:nvidia:JR2030444": "2026-11-24",
 "workday:nvidia:JR2030452": "2026-11-30",
@@ -167508,6 +167670,7 @@
 "workday:nvidia:JR2030683": "2026-12-07",
 "workday:nvidia:JR2030685": "2026-11-25",
 "workday:nvidia:JR2030686": "2026-11-30",
+"workday:nvidia:JR2030688": "2026-12-09",
 "workday:nvidia:JR2030693": "2026-12-01",
 "workday:nvidia:JR2030702": "2026-11-25",
 "workday:nvidia:JR2030703": "2026-12-01",
@@ -167516,6 +167679,7 @@
 "workday:nvidia:JR2030716": "2026-12-01",
 "workday:nvidia:JR2030717": "2026-12-07",
 "workday:nvidia:JR2030721": "2026-12-01",
+"workday:nvidia:JR2030722": "2026-12-09",
 "workday:nvidia:JR2030723": "2026-12-01",
 "workday:nvidia:JR2030728": "2026-11-25",
 "workday:nvidia:JR2030731-1": "2026-11-30",
@@ -167531,26 +167695,49 @@
 "workday:nvidia:JR2030794": "2026-12-07",
 "workday:nvidia:JR2030820": "2026-12-07",
 "workday:nvidia:JR2030833": "2026-12-07",
+"workday:nvidia:JR2030845-1": "2026-12-09",
+"workday:nvidia:JR2030860": "2026-12-09",
 "workday:nvidia:JR2030873": "2026-12-01",
 "workday:nvidia:JR2030904-1": "2026-12-01",
 "workday:nvidia:JR2030906": "2026-12-07",
 "workday:nvidia:JR2030916": "2026-12-01",
 "workday:nvidia:JR2030917": "2026-12-01",
+"workday:nvidia:JR2030919": "2026-12-09",
 "workday:nvidia:JR2030923": "2026-12-07",
 "workday:nvidia:JR2030927-1": "2026-12-07",
 "workday:nvidia:JR2030928": "2026-12-01",
 "workday:nvidia:JR2030934": "2026-12-07",
+"workday:nvidia:JR2030952": "2026-12-09",
 "workday:nvidia:JR2030953": "2026-12-01",
 "workday:nvidia:JR2030961-1": "2026-12-01",
+"workday:nvidia:JR2030980-1": "2026-12-09",
+"workday:nvidia:JR2030999": "2026-12-09",
+"workday:nvidia:JR2031001": "2026-12-09",
 "workday:nvidia:JR2031020": "2026-12-07",
+"workday:nvidia:JR2031029": "2026-12-09",
 "workday:nvidia:JR2031042": "2026-12-07",
+"workday:nvidia:JR2031061": "2026-12-09",
 "workday:nvidia:JR2031078": "2026-12-07",
+"workday:nvidia:JR2031082": "2026-12-09",
+"workday:nvidia:JR2031111": "2026-12-09",
 "workday:nvidia:JR2031146": "2026-12-07",
 "workday:nvidia:JR2031148-1": "2026-12-07",
+"workday:nvidia:JR2031154": "2026-12-09",
 "workday:nvidia:JR2031158": "2026-12-07",
 "workday:nvidia:JR2031189-1": "2026-12-07",
+"workday:nvidia:JR2031191": "2026-12-09",
+"workday:nvidia:JR2031194": "2026-12-09",
+"workday:nvidia:JR2031197": "2026-12-09",
+"workday:nvidia:JR2031208": "2026-12-09",
 "workday:nvidia:JR2031213": "2026-12-07",
+"workday:nvidia:JR2031217": "2026-12-09",
+"workday:nvidia:JR2031234": "2026-12-09",
+"workday:nvidia:JR2031249": "2026-12-09",
+"workday:nvidia:JR2031265": "2026-12-09",
+"workday:nvidia:JR2031266": "2026-12-09",
 "workday:nvidia:JR2031271": "2026-12-07",
+"workday:nvidia:JR2031316": "2026-12-09",
+"workday:nvidia:JR2031350": "2026-12-09",
 "workday:nxp:R-10061214": "2026-10-29",
 "workday:nxp:R-10061457": "2026-10-29",
 "workday:nxp:R-10061806": "2026-11-03",
@@ -169297,6 +169484,7 @@
 "workday:salesforce:JR363598": "2026-10-27",
 "workday:salesforce:JR363608": "2026-11-25",
 "workday:salesforce:JR363610": "2026-10-22",
+"workday:salesforce:JR363618": "2026-12-09",
 "workday:salesforce:JR363642": "2026-10-27",
 "workday:salesforce:JR363667": "2026-10-29",
 "workday:salesforce:JR363677": "2026-10-30",
@@ -179701,6 +179889,7 @@
 "ast spacemobile|rf test engineer 1": "2026-11-11",
 "astera labs|full stack robotics ai engineer": "2026-10-26",
 "astera labs|mechatronics engineer": "2026-10-26",
+"astera labs|platform software diagnostics engineer": "2026-12-09",
 "astera labs|post si electrical validation engineer": "2026-11-21",
 "astera labs|research scientist viral and molecular tools": "2026-11-27",
 "astera labs|research specialist experimental neuroscience": "2026-11-11",
@@ -180703,6 +180892,7 @@
 "illumina|scientist 1": "2026-11-02",
 "illumio|physical safety security coordinator": "2026-12-01",
 "inferact|member of technical staff product security": "2026-11-05",
+"inferact|mts full stack product engineer": "2026-12-09",
 "infineon|graduate applications engineer": "2026-11-11",
 "infineon|graduate industrial equipment engineer": "2026-10-21",
 "infineon|graduate process integration engineer": "2026-11-06",
@@ -181803,12 +181993,14 @@
 "nvidia|c software engineer new grad chip design tools": "2026-12-04",
 "nvidia|cell modeling and verification engineer new college grad 2026": "2026-10-30",
 "nvidia|compiler verification engineer compute performance gpu": "2026-11-02",
+"nvidia|datacenter software systems engineer": "2026-12-09",
 "nvidia|deep learning compiler verification engineer": "2026-10-31",
 "nvidia|deep learning framework communications engineer new college grad 2026": "2026-11-15",
 "nvidia|deep learning framework communications engineer new grad": "2026-11-15",
 "nvidia|deep learning performance architect new grad": "2026-10-27",
 "nvidia|deep learning software engineer inference and model optimization new college grad 2027": "2026-12-01",
 "nvidia|deep learning software engineer new grad inference and model optimization": "2026-12-01",
+"nvidia|developer technology compute engineer compression and data processing new college grad 2027": "2026-12-09",
 "nvidia|developer technology engineer compute compression and data processing": "2026-12-04",
 "nvidia|dft engineer new college grad": "2026-11-19",
 "nvidia|document analyst": "2026-10-31",
@@ -183295,9 +183487,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 112,
+"calls": 127,
 "date": "2026-12-09",
-"usd": 0.014224
+"usd": 0.015848
 },
 "years": {
 "amazon:10583340": [
