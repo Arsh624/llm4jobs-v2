@@ -6370,6 +6370,16 @@
 },
 "2026-12-09"
 ],
+"amazon:10624278|v3|73908d": [
+{
+"chance": 2,
+"level": "mid",
+"min_years": 3,
+"note": "Requires 3+ years of experience, not suitable for new grads.",
+"us_ok": true
+},
+"2026-12-09"
+],
 "ashby:1x:0ac33259-1b12-447c-95a3-d2d0c6b1a996|v3|73908d": [
 {
 "chance": 7,
@@ -45691,6 +45701,13 @@
 },
 "2026-11-20"
 ],
+"rescue:greenhouse:figma:6282558004": [
+{
+"note": "Requires significant product management experience.",
+"senior": true
+},
+"2026-12-09"
+],
 "rescue:greenhouse:fivetran:8007245003": [
 {
 "note": "Requires significant product management experience.",
@@ -68857,6 +68874,13 @@
 "rescue:talentbrew:jobs.paloaltonetworks.com:104370076640": [
 {
 "note": "Requires significant experience in program management.",
+"senior": true
+},
+"2026-12-09"
+],
+"rescue:talentbrew:jobs.paloaltonetworks.com:104375037632": [
+{
+"note": "Principal roles typically require extensive experience.",
 "senior": true
 },
 "2026-12-09"
@@ -101910,7 +101934,7 @@
 "AMCA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 69,
+"streak": 70,
 "typical": 5
 },
 "AMD": {
@@ -101939,9 +101963,9 @@
 "typical": 42
 },
 "Accenture": {
-"alerted": false,
+"alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 3,
+"streak": 4,
 "typical": 65
 },
 "Accord": {
@@ -101957,7 +101981,7 @@
 "Activision Blizzard": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 2
 },
 "Adaptive": {
@@ -101972,7 +101996,8 @@
 },
 "Adobe": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 9
 },
 "Affirm": {
@@ -102003,7 +102028,7 @@
 "Agoda": {
 "alerted": false,
 "streak": 0,
-"typical": 304
+"typical": 305
 },
 "Ai2": {
 "alerted": false,
@@ -102028,7 +102053,7 @@
 "Airgoods": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 179,
+"streak": 180,
 "typical": 3
 },
 "Airtable": {
@@ -102104,7 +102129,7 @@
 "Analog Devices": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 2,
+"streak": 3,
 "typical": 15
 },
 "Anchorage Digital": {
@@ -102120,7 +102145,7 @@
 "Anduril": {
 "alerted": false,
 "streak": 0,
-"typical": 2627
+"typical": 2626
 },
 "AngelList": {
 "alerted": false,
@@ -102160,7 +102185,7 @@
 "Apollo.io": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 292,
+"streak": 293,
 "typical": 39
 },
 "AppLovin": {
@@ -102231,7 +102256,7 @@
 "Arrowstreet Capital": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 76,
+"streak": 77,
 "typical": 14
 },
 "Artie": {
@@ -102497,7 +102522,7 @@
 "Broadcom": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 5,
+"streak": 6,
 "typical": 39
 },
 "Bugcrowd": {
@@ -102523,7 +102548,7 @@
 "Cadence Design Systems": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 35,
+"streak": 36,
 "typical": 43
 },
 "Calm": {
@@ -102569,7 +102594,7 @@
 "Capital One": {
 "alerted": false,
 "streak": 0,
-"typical": 235
+"typical": 234
 },
 "CaptivateIQ": {
 "alerted": false,
@@ -102669,7 +102694,7 @@
 "Cisco": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 7,
+"streak": 8,
 "typical": 19
 },
 "ClassDojo": {
@@ -102695,7 +102720,7 @@
 "Cloudflare": {
 "alerted": false,
 "streak": 0,
-"typical": 543
+"typical": 544
 },
 "Cloudinary": {
 "alerted": false,
@@ -102830,7 +102855,7 @@
 "Cursor": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 419,
+"streak": 420,
 "typical": 85
 },
 "DELFI Diagnostics": {
@@ -103006,7 +103031,7 @@
 "Elastic": {
 "alerted": false,
 "streak": 0,
-"typical": 364
+"typical": 365
 },
 "Electric Air": {
 "alerted": false,
@@ -103061,7 +103086,7 @@
 "Etsy": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 7,
+"streak": 8,
 "typical": 3
 },
 "Eudia": {
@@ -103107,7 +103132,7 @@
 "Expedia Group": {
 "alerted": false,
 "streak": 0,
-"typical": 25
+"typical": 24
 },
 "Extreme Networks": {
 "alerted": false,
@@ -103162,7 +103187,7 @@
 "Figma": {
 "alerted": false,
 "streak": 0,
-"typical": 143
+"typical": 144
 },
 "Figure AI": {
 "alerted": false,
@@ -103193,7 +103218,7 @@
 "Fivetran": {
 "alerted": false,
 "streak": 0,
-"typical": 177
+"typical": 176
 },
 "Flagright": {
 "alerted": false,
@@ -103288,7 +103313,7 @@
 "Genentech": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 12,
+"streak": 13,
 "typical": 21
 },
 "General Proximity": {
@@ -103374,7 +103399,7 @@
 "Graphite": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 419,
+"streak": 420,
 "typical": 1
 },
 "Great Question": {
@@ -103410,13 +103435,13 @@
 "HP": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 7,
+"streak": 8,
 "typical": 61
 },
 "HPE / Juniper Networks": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 85,
+"streak": 86,
 "typical": 94
 },
 "HUD": {
@@ -103567,7 +103592,7 @@
 "Illumina": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 5,
+"streak": 6,
 "typical": 8
 },
 "Illumio": {
@@ -103658,7 +103683,7 @@
 "Intel": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 27,
+"streak": 28,
 "typical": 106
 },
 "Intro": {
@@ -103728,7 +103753,8 @@
 },
 "KLA": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 11
 },
 "Kaizen Labs": {
@@ -103804,13 +103830,13 @@
 "Kyndryl": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 15
 },
 "Kyndryl Early Careers": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 30
 },
 "LTSE": {
@@ -103961,7 +103987,7 @@
 "Lumentum": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 10,
+"streak": 11,
 "typical": 17
 },
 "Luminai": {
@@ -103992,7 +104018,7 @@
 "Marvell": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 18,
+"streak": 19,
 "typical": 23
 },
 "Mashgin": {
@@ -104008,7 +104034,7 @@
 "Mastercard": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 41,
+"streak": 42,
 "typical": 52
 },
 "MatX": {
@@ -104039,7 +104065,7 @@
 "Medtronic": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 41,
+"streak": 42,
 "typical": 49
 },
 "Mercor": {
@@ -104074,13 +104100,14 @@
 },
 "Microchip Technology": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 21
 },
 "Micron": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 41,
+"streak": 42,
 "typical": 133
 },
 "Microsoft": {
@@ -104211,13 +104238,13 @@
 "NTT DATA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 23,
+"streak": 24,
 "typical": 54
 },
 "NVIDIA": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 73,
+"streak": 74,
 "typical": 95
 },
 "NXP Semiconductors": {
@@ -104394,7 +104421,7 @@
 "Offstream": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 1316,
+"streak": 1317,
 "typical": 1
 },
 "Oklo": {
@@ -104535,7 +104562,7 @@
 "Palo Alto Networks": {
 "alerted": false,
 "streak": 0,
-"typical": 1186
+"typical": 1180
 },
 "Panasonic North America": {
 "alerted": false,
@@ -104735,7 +104762,7 @@
 "Priceline": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 5,
+"streak": 6,
 "typical": 2
 },
 "Prime Intellect": {
@@ -104786,13 +104813,13 @@
 "Pump.co": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 90,
+"streak": 91,
 "typical": 19
 },
 "Pure Storage": {
 "alerted": false,
 "streak": 0,
-"typical": 450
+"typical": 449
 },
 "Pylon": {
 "alerted": false,
@@ -104832,7 +104859,7 @@
 "QuinStreet": {
 "alerted": false,
 "streak": 0,
-"typical": 24
+"typical": 25
 },
 "Quindar": {
 "alerted": false,
@@ -104842,7 +104869,7 @@
 "Quip": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 1099,
+"streak": 1100,
 "typical": 5
 },
 "Quora": {
@@ -104907,7 +104934,8 @@
 },
 "Red Hat": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 16
 },
 "Reddit": {
@@ -105048,7 +105076,7 @@
 "Rubrik": {
 "alerted": false,
 "streak": 0,
-"typical": 234
+"typical": 233
 },
 "Runpod": {
 "alerted": false,
@@ -105098,7 +105126,7 @@
 "Samsara": {
 "alerted": false,
 "streak": 0,
-"typical": 309
+"typical": 311
 },
 "Samsung Research America": {
 "alerted": false,
@@ -105183,7 +105211,7 @@
 "Shield AI": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~39)",
-"streak": 1284,
+"streak": 1285,
 "typical": 39
 },
 "Short Story": {
@@ -105194,7 +105222,7 @@
 "SiFive": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 9,
+"streak": 10,
 "typical": 0
 },
 "Sieve": {
@@ -105220,7 +105248,7 @@
 "SimplifyJobs (new grad list)": {
 "alerted": false,
 "streak": 0,
-"typical": 3130
+"typical": 3126
 },
 "SimplyInsured": {
 "alerted": false,
@@ -105355,7 +105383,7 @@
 "Spotify": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~94)",
-"streak": 8,
+"streak": 9,
 "typical": 94
 },
 "Sprig": {
@@ -105476,7 +105504,7 @@
 "T-Mobile": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 7,
+"streak": 8,
 "typical": 185
 },
 "TENEX.AI": {
@@ -105682,7 +105710,7 @@
 "Udemy": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 380,
+"streak": 381,
 "typical": 2
 },
 "Ultima Genomics": {
@@ -105803,7 +105831,7 @@
 "Visa": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 22
 },
 "Vitalize": {
@@ -105864,7 +105892,7 @@
 "Wells Fargo": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 107,
+"streak": 108,
 "typical": 300
 },
 "Wingspan": {
@@ -105895,7 +105923,7 @@
 "Workday": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 30,
+"streak": 31,
 "typical": 54
 },
 "World Labs": {
@@ -105936,7 +105964,7 @@
 "Zillow": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 7,
+"streak": 8,
 "typical": 33
 },
 "Zimperium": {
@@ -105967,7 +105995,7 @@
 "Zscaler": {
 "alerted": false,
 "streak": 0,
-"typical": 358
+"typical": 359
 },
 "Zuora": {
 "alerted": false,
@@ -105997,7 +106025,7 @@
 "eBay": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 20,
+"streak": 21,
 "typical": 21
 },
 "fal": {
@@ -106028,7 +106056,7 @@
 "xAI": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 416,
+"streak": 417,
 "typical": 298
 }
 },
@@ -110960,6 +110988,7 @@
 "ashby:notion:c2492e50-496c-41b1-8b41-77100f826c26": "2026-11-30",
 "ashby:notion:c25bba57-f0f2-4d2b-8363-fbe04bc1fba0": "2026-11-11",
 "ashby:notion:c413d063-add4-4c55-aebd-704d49fb54c1": "2026-10-22",
+"ashby:notion:c64a2cda-4c84-45bd-823d-f9141c316733": "2026-12-09",
 "ashby:notion:c777ed1e-e23f-4b76-bc21-039aaf06c1de": "2026-11-25",
 "ashby:notion:ccce61b3-ad12-4ef6-a4b3-b8169b7bbd99": "2026-10-30",
 "ashby:notion:d27acf46-d250-4c23-a95d-1480eab74b0a": "2026-10-28",
@@ -123164,6 +123193,7 @@
 "greenhouse:cloudflare:8448304": "2026-12-07",
 "greenhouse:cloudflare:8448412": "2026-12-07",
 "greenhouse:cloudflare:8456718": "2026-12-09",
+"greenhouse:cloudflare:8456958": "2026-12-09",
 "greenhouse:cloudflare:8457916": "2026-12-07",
 "greenhouse:cloudflare:8462205": "2026-12-09",
 "greenhouse:cloudflare:8462429": "2026-12-09",
@@ -124789,6 +124819,7 @@
 "greenhouse:elastic:8429134": "2026-11-30",
 "greenhouse:elastic:8429139": "2026-11-30",
 "greenhouse:elastic:8429707": "2026-12-02",
+"greenhouse:elastic:8433032": "2026-12-09",
 "greenhouse:elastic:8433057": "2026-12-07",
 "greenhouse:elastic:8435426": "2026-12-07",
 "greenhouse:elastic:8435432": "2026-12-04",
@@ -125030,6 +125061,7 @@
 "greenhouse:figma:6280488004": "2026-12-09",
 "greenhouse:figma:6281209004": "2026-12-08",
 "greenhouse:figma:6282461004": "2026-12-09",
+"greenhouse:figma:6282558004": "2026-12-09",
 "greenhouse:figureai:4724194006": "2026-10-22",
 "greenhouse:figureai:4724384006": "2026-10-29",
 "greenhouse:figureai:4724521006": "2026-10-24",
@@ -129397,6 +129429,7 @@
 "greenhouse:quinstreet:8384819": "2026-11-13",
 "greenhouse:quinstreet:8398630": "2026-11-19",
 "greenhouse:quinstreet:8404572": "2026-11-20",
+"greenhouse:quinstreet:8435175": "2026-12-09",
 "greenhouse:quinstreet:8440035": "2026-12-04",
 "greenhouse:quinstreet:8447308": "2026-12-04",
 "greenhouse:quinstreet:8448630": "2026-12-05",
@@ -133563,6 +133596,7 @@
 "jibe:careers.amd.com:102466": "2026-11-30",
 "jibe:careers.amd.com:102468": "2026-12-08",
 "jibe:careers.amd.com:102495": "2026-12-07",
+"jibe:careers.amd.com:102561": "2026-12-09",
 "jibe:careers.amd.com:102562": "2026-12-01",
 "jibe:careers.amd.com:102594": "2026-11-25",
 "jibe:careers.amd.com:102595": "2026-11-24",
@@ -133582,6 +133616,7 @@
 "jibe:careers.amd.com:102825": "2026-12-04",
 "jibe:careers.amd.com:102826": "2026-12-04",
 "jibe:careers.amd.com:102827": "2026-12-04",
+"jibe:careers.amd.com:102891": "2026-12-09",
 "jibe:careers.amd.com:102957": "2026-11-30",
 "jibe:careers.amd.com:102990": "2026-11-24",
 "jibe:careers.amd.com:103057": "2026-11-25",
@@ -133727,6 +133762,7 @@
 "jibe:careers.amd.com:109458": "2026-12-08",
 "jibe:careers.amd.com:109491": "2026-12-09",
 "jibe:careers.amd.com:109889": "2026-12-08",
+"jibe:careers.amd.com:110217": "2026-12-09",
 "jibe:careers.amd.com:71190": "2026-11-03",
 "jibe:careers.amd.com:73004": "2026-11-09",
 "jibe:careers.amd.com:78139": "2026-12-03",
@@ -150678,6 +150714,7 @@
 "talentbrew:jobs.paloaltonetworks.com:104370075680": "2026-12-09",
 "talentbrew:jobs.paloaltonetworks.com:104370076640": "2026-12-09",
 "talentbrew:jobs.paloaltonetworks.com:104370076752": "2026-12-09",
+"talentbrew:jobs.paloaltonetworks.com:104375037632": "2026-12-09",
 "talentbrew:jobs.paloaltonetworks.com:91053594240": "2026-10-28",
 "talentbrew:jobs.paloaltonetworks.com:91238619968": "2026-10-29",
 "talentbrew:jobs.paloaltonetworks.com:92187821472": "2026-11-10",
@@ -183214,9 +183251,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 106,
+"calls": 109,
 "date": "2026-12-09",
-"usd": 0.013713
+"usd": 0.014016
 },
 "years": {
 "amazon:10583340": [
