@@ -15,7 +15,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20   # Workday calls are throttled to avoid HTTP 429; runs take ~4-7 min
     steps:
       - uses: actions/checkout@v4
 

@@ -334,6 +334,8 @@ def run(config_path: Path, state_path: Path, out_dir: Path, *, send: bool) -> di
 def _update_feed_health(state: State, health: dict, settings: dict) -> tuple[list, list]:
     """Track failure streaks per source. Returns (newly broken [(label, reason)], recovered [label])."""
     broken, recovered = [], []
+    for gone in [k for k in state.feeds if k not in health]:     # source disabled/removed: forget its streak
+        del state.feeds[gone]
     for label, h in health.items():
         f = state.feeds.get(label, {"streak": 0, "alerted": False, "typical": 0})
         # date-filtered feeds (Workday, Jibe, ...) legitimately return 0 when nothing new was posted

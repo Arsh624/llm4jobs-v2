@@ -1,6 +1,7 @@
 """Tiny stdlib HTTP client with retries and backoff (no third-party deps)."""
 from __future__ import annotations
 
+import http.client
 import json
 import logging
 import random
@@ -33,7 +34,7 @@ def request_json(url: str, body: dict | None = None, *, headers: dict | None = N
             wait = _retry_after(e) or (2 ** attempt) + random.random()
             LOG.debug("http %s on %s, retry in %.1fs", e.code, url, wait)
             time.sleep(wait)
-        except (urllib.error.URLError, TimeoutError) as e:
+        except (urllib.error.URLError, TimeoutError, http.client.IncompleteRead, ConnectionError) as e:
             if attempt == retries:
                 raise
             time.sleep((2 ** attempt) + random.random())
