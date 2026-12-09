@@ -112,6 +112,7 @@ def _wd_age_days(posted_on: str) -> int:
 
 
 import threading as _threading
+import urllib.error
 import time as _time
 
 # All Workday tenants share Workday's servers, which rate-limit (HTTP 429) a single IP that sends
@@ -129,7 +130,13 @@ def _wd_request(url: str, body: dict | None = None) -> dict:
             if wait > 0:
                 _time.sleep(wait)
             _WD_LAST[0] = _time.monotonic()
-        return request_json(url, body, retries=5)
+        for attempt in range(4):           # on 429 Workday wants us to back off for a while: 20s, 40s, 60s
+            try:
+                return request_json(url, body, retries=2)
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or attempt == 3:
+                    raise
+                _time.sleep(20 * (attempt + 1))
 
 
 def workday(cfg, max_age_days: int = 3, max_pages: int = 3) -> list[Job]:

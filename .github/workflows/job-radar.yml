@@ -44,8 +44,14 @@ jobs:
             echo "state unchanged"
           else
             git commit -m "state: update seen jobs [skip ci]"
-            git pull --rebase --quiet
-            git push
+            # Another run or a code push may have landed meanwhile. Rebase onto it, keeping THIS
+            # run's state files on conflict (they're the newest), and retry the push a few times.
+            for i in 1 2 3 4 5; do
+              if git pull --rebase -X theirs --quiet && git push --quiet; then echo "state saved"; exit 0; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((i * 5))
+            done
+            echo "could not save state after 5 tries"; exit 1
           fi
 
       - name: Keep latest digest as a downloadable artifact
