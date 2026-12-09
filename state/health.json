@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-09T18:02:33+00:00",
+ "run_at": "2026-12-09T18:32:25+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -88,12 +88,12 @@
   },
   "Adobe": {
    "type": "workday",
-   "jobs": 13,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Affirm": {
    "type": "greenhouse",
-   "jobs": 225,
+   "jobs": 223,
    "error": null
   },
   "AfterQuery": {
@@ -128,7 +128,7 @@
   },
   "AiPrise": {
    "type": "ashby",
-   "jobs": 19,
+   "jobs": 18,
    "error": null
   },
   "AirGarage": {
@@ -218,8 +218,8 @@
   },
   "Analog Devices": {
    "type": "workday",
-   "jobs": 18,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Anchorage Digital": {
    "type": "lever",
@@ -233,7 +233,7 @@
   },
   "Anduril": {
    "type": "greenhouse",
-   "jobs": 2636,
+   "jobs": 2638,
    "error": null
   },
   "AngelList": {
@@ -253,7 +253,7 @@
   },
   "Anthropic": {
    "type": "greenhouse",
-   "jobs": 681,
+   "jobs": 682,
    "error": null
   },
   "Anyscale": {
@@ -283,7 +283,7 @@
   },
   "Applied Intuition": {
    "type": "ashby",
-   "jobs": 304,
+   "jobs": 302,
    "error": null
   },
   "Applied Materials": {
@@ -318,7 +318,7 @@
   },
   "Arista Networks": {
    "type": "smartrecruiters",
-   "jobs": 115,
+   "jobs": 114,
    "error": null
   },
   "Arize AI": {
@@ -363,7 +363,7 @@
   },
   "Ashby": {
    "type": "ashby",
-   "jobs": 74,
+   "jobs": 73,
    "error": null
   },
   "Asimov": {
@@ -393,7 +393,7 @@
   },
   "Astro Mechanica": {
    "type": "ashby",
-   "jobs": 47,
+   "jobs": 48,
    "error": null
   },
   "Atari": {
@@ -403,7 +403,7 @@
   },
   "Athelas (now Commure)": {
    "type": "ashby",
-   "jobs": 73,
+   "jobs": 74,
    "error": null
   },
   "AthenaHQ": {
@@ -478,7 +478,7 @@
   },
   "Baseten": {
    "type": "ashby",
-   "jobs": 114,
+   "jobs": 113,
    "error": null
   },
   "Bastion": {
@@ -543,7 +543,7 @@
   },
   "Block": {
    "type": "greenhouse",
-   "jobs": 180,
+   "jobs": 181,
    "error": null
   },
   "Boku": {
@@ -608,8 +608,8 @@
   },
   "Broadcom": {
    "type": "workday",
-   "jobs": 45,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Bugcrowd": {
    "type": "greenhouse",
@@ -678,7 +678,7 @@
   },
   "Capital One": {
    "type": "workday",
-   "jobs": 272,
+   "jobs": 278,
    "error": null
   },
   "CaptivateIQ": {
@@ -793,7 +793,7 @@
   },
   "ClickHouse": {
    "type": "ashby",
-   "jobs": 210,
+   "jobs": 211,
    "error": null
   },
   "ClickUp": {
@@ -838,7 +838,7 @@
   },
   "Coinbase": {
    "type": "greenhouse",
-   "jobs": 252,
+   "jobs": 250,
    "error": null
   },
   "Color Health": {
@@ -888,7 +888,7 @@
   },
   "Couchbase": {
    "type": "greenhouse",
-   "jobs": 18,
+   "jobs": 19,
    "error": null
   },
   "Coupa": {
@@ -958,7 +958,7 @@
   },
   "Databricks": {
    "type": "greenhouse",
-   "jobs": 820,
+   "jobs": 821,
    "error": null
   },
   "Datafold": {
@@ -978,12 +978,12 @@
   },
   "Decagon": {
    "type": "ashby",
-   "jobs": 90,
+   "jobs": 88,
    "error": null
   },
   "Deepgram": {
    "type": "ashby",
-   "jobs": 39,
+   "jobs": 40,
    "error": null
   },
   "Degreed": {
@@ -1098,7 +1098,7 @@
   },
   "EarnIn": {
    "type": "greenhouse",
-   "jobs": 29,
+   "jobs": 30,
    "error": null
   },
   "Earnest": {
@@ -1248,7 +1248,7 @@
   },
   "Faros AI": {
    "type": "ashby",
-   "jobs": 12,
+   "jobs": 11,
    "error": null
   },
   "Fastly": {
@@ -1293,7 +1293,7 @@
   },
   "Fivetran": {
    "type": "greenhouse",
-   "jobs": 176,
+   "jobs": 179,
    "error": null
   },
   "Flagright": {
@@ -1368,7 +1368,7 @@
   },
   "Garage": {
    "type": "ashby",
-   "jobs": 15,
+   "jobs": 16,
    "error": null
   },
   "Gather AI": {
@@ -1388,8 +1388,8 @@
   },
   "Genentech": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 31,
+   "error": null
   },
   "General Proximity": {
    "type": "greenhouse",
@@ -1448,7 +1448,7 @@
   },
   "Gong": {
    "type": "greenhouse",
-   "jobs": 76,
+   "jobs": 75,
    "error": null
   },
   "GoodLeap": {
@@ -1848,7 +1848,7 @@
   },
   "Kikoff": {
    "type": "greenhouse",
-   "jobs": 33,
+   "jobs": 35,
    "error": null
   },
   "KiloForge": {
@@ -1904,7 +1904,7 @@
   "Kyndryl Early Careers": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "LTSE": {
    "type": "greenhouse",
@@ -2008,7 +2008,7 @@
   },
   "LinkedIn": {
    "type": "smartrecruiters",
-   "jobs": 129,
+   "jobs": 128,
    "error": null
   },
   "Liquid AI": {
@@ -2063,7 +2063,7 @@
   },
   "Lyft": {
    "type": "greenhouse",
-   "jobs": 139,
+   "jobs": 140,
    "error": null
   },
   "Mach9": {
@@ -2258,7 +2258,7 @@
   },
   "Morpho Labs": {
    "type": "ashby",
-   "jobs": 11,
+   "jobs": 10,
    "error": null
   },
   "Mosaic (deal modeling)": {
@@ -2443,7 +2443,7 @@
   },
   "Nuro": {
    "type": "greenhouse",
-   "jobs": 92,
+   "jobs": 91,
    "error": null
   },
   "OP Labs": {
@@ -2483,7 +2483,7 @@
   },
   "Okta": {
    "type": "greenhouse",
-   "jobs": 347,
+   "jobs": 346,
    "error": null
   },
   "Olly": {
@@ -2518,7 +2518,7 @@
   },
   "OpenAI": {
    "type": "ashby",
-   "jobs": 881,
+   "jobs": 882,
    "error": null
   },
   "OpenEvidence": {
@@ -2723,7 +2723,7 @@
   },
   "Pinecone": {
    "type": "ashby",
-   "jobs": 9,
+   "jobs": 10,
    "error": null
   },
   "Pinterest": {
@@ -2823,7 +2823,7 @@
   },
   "Promise": {
    "type": "ashby",
-   "jobs": 12,
+   "jobs": 10,
    "error": null
   },
   "Propel": {
@@ -2863,7 +2863,7 @@
   },
   "Pure Storage": {
    "type": "greenhouse",
-   "jobs": 454,
+   "jobs": 453,
    "error": null
   },
   "Pylon": {
@@ -2978,8 +2978,8 @@
   },
   "Red Hat": {
    "type": "workday",
-   "jobs": 18,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Reddit": {
    "type": "greenhouse",
@@ -3003,7 +3003,7 @@
   },
   "Renesas": {
    "type": "smartrecruiters",
-   "jobs": 79,
+   "jobs": 78,
    "error": null
   },
   "Replit": {
@@ -3093,7 +3093,7 @@
   },
   "Rocket Lab": {
    "type": "greenhouse",
-   "jobs": 550,
+   "jobs": 551,
    "error": null
   },
   "Rocket Lawyer": {
@@ -3168,7 +3168,7 @@
   },
   "Samsara": {
    "type": "greenhouse",
-   "jobs": 310,
+   "jobs": 313,
    "error": null
   },
   "Samsung Research America": {
@@ -3178,7 +3178,7 @@
   },
   "Samsung Semiconductor": {
    "type": "greenhouse",
-   "jobs": 72,
+   "jobs": 71,
    "error": null
   },
   "Sandbox VR": {
@@ -3193,7 +3193,7 @@
   },
   "Saronic": {
    "type": "ashby",
-   "jobs": 323,
+   "jobs": 321,
    "error": null
   },
   "Sauce Labs": {
@@ -3203,7 +3203,7 @@
   },
   "Scale AI": {
    "type": "greenhouse",
-   "jobs": 160,
+   "jobs": 161,
    "error": null
   },
   "Scality": {
@@ -3264,7 +3264,7 @@
   "SiFive": {
    "type": "workday",
    "jobs": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Sieve": {
    "type": "ashby",
@@ -3288,7 +3288,7 @@
   },
   "SimplifyJobs (new grad list)": {
    "type": "simplify",
-   "jobs": 3121,
+   "jobs": 3115,
    "error": null
   },
   "SimplyInsured": {
@@ -3483,7 +3483,7 @@
   },
   "Stripe": {
    "type": "greenhouse",
-   "jobs": 735,
+   "jobs": 736,
    "error": null
   },
   "Stuut": {
@@ -3628,7 +3628,7 @@
   },
   "The Trade Desk": {
    "type": "greenhouse",
-   "jobs": 147,
+   "jobs": 148,
    "error": null
   },
   "Thera": {
@@ -3723,7 +3723,7 @@
   },
   "Twilio": {
    "type": "greenhouse",
-   "jobs": 105,
+   "jobs": 108,
    "error": null
   },
   "Twist Bioscience": {
@@ -3828,7 +3828,7 @@
   },
   "Vercel": {
    "type": "greenhouse",
-   "jobs": 81,
+   "jobs": 80,
    "error": null
   },
   "Verifone": {
@@ -3843,7 +3843,7 @@
   },
   "Verkada": {
    "type": "greenhouse",
-   "jobs": 346,
+   "jobs": 347,
    "error": null
   },
   "Verse Medical": {
@@ -3868,8 +3868,8 @@
   },
   "Visa": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 31,
+   "error": null
   },
   "Vitalize": {
    "type": "ashby",
@@ -4013,7 +4013,7 @@
   },
   "Zipline": {
    "type": "greenhouse",
-   "jobs": 298,
+   "jobs": 299,
    "error": null
   },
   "ZoomInfo": {
@@ -4058,8 +4058,8 @@
   },
   "eBay": {
    "type": "workday",
-   "jobs": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "jobs": 34,
+   "error": null
   },
   "fal": {
    "type": "ashby",
