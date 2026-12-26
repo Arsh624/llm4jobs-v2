@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-26T08:11:49+00:00",
+ "run_at": "2026-12-26T08:44:32+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
@@ -58,7 +58,7 @@
   },
   "Accenture": {
    "type": "workday",
-   "jobs": 40,
+   "jobs": 5,
    "error": null
   },
   "Accord": {
@@ -604,7 +604,7 @@
   "Broadcom": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Bugcrowd": {
    "type": "greenhouse",
@@ -2289,7 +2289,7 @@
   "NTT DATA": {
    "type": "workday",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "NVIDIA": {
    "type": "workday",
