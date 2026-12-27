@@ -44203,6 +44203,13 @@
 },
 "2026-12-12"
 ],
+"rescue:eightfold:qualcomm.com:446722999609": [
+{
+"note": "Requires 4+ years of experience.",
+"senior": true
+},
+"2026-12-27"
+],
 "rescue:greenhouse:affirm:8011130003": [
 {
 "note": "Lead roles typically require more experience.",
@@ -109027,7 +109034,7 @@
 "AMD": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 14,
+"streak": 15,
 "typical": 100
 },
 "Abacum": {
@@ -109053,7 +109060,7 @@
 "Accenture": {
 "alerted": false,
 "streak": 0,
-"typical": 2
+"typical": 37
 },
 "Accord": {
 "alerted": false,
@@ -109548,7 +109555,7 @@
 "Booking.com": {
 "alerted": true,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
-"streak": 14,
+"streak": 15,
 "typical": 100
 },
 "Bosch": {
@@ -109669,7 +109676,7 @@
 "Capital One": {
 "alerted": false,
 "streak": 0,
-"typical": 9
+"typical": 10
 },
 "CaptivateIQ": {
 "alerted": false,
@@ -109859,7 +109866,7 @@
 "Context": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 17,
+"streak": 18,
 "typical": 3
 },
 "Conversica": {
@@ -109890,7 +109897,7 @@
 "Coursera": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 14,
+"streak": 15,
 "typical": 44
 },
 "Creatify Lab": {
@@ -110016,7 +110023,7 @@
 "DocuSign": {
 "alerted": true,
 "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"streak": 14,
+"streak": 15,
 "typical": 100
 },
 "Dodo": {
@@ -110312,7 +110319,7 @@
 "Formation Bio": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~24)",
-"streak": 14,
+"streak": 15,
 "typical": 24
 },
 "Fortinet": {
@@ -110403,7 +110410,7 @@
 "Gillig": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 14,
+"streak": 15,
 "typical": 6
 },
 "Gimlet Labs": {
@@ -110834,7 +110841,7 @@
 "Keysight": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 14,
+"streak": 15,
 "typical": 100
 },
 "Kikoff": {
@@ -111289,7 +111296,8 @@
 },
 "NTT DATA": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 3
 },
 "NVIDIA": {
@@ -111600,7 +111608,7 @@
 "Panasonic North America": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 406: Not Acceptable",
-"streak": 14,
+"streak": 15,
 "typical": 100
 },
 "PandaDoc": {
@@ -112051,7 +112059,7 @@
 "Rivian": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
-"streak": 14,
+"streak": 15,
 "typical": 100
 },
 "Robinhood": {
@@ -112377,7 +112385,7 @@
 "SpaceX / xAI": {
 "alerted": false,
 "streak": 0,
-"typical": 3625
+"typical": 3621
 },
 "Spacial AI": {
 "alerted": false,
@@ -112907,7 +112915,7 @@
 "Wells Fargo": {
 "alerted": false,
 "streak": 0,
-"typical": 55
+"typical": 56
 },
 "Wingspan": {
 "alerted": false,
@@ -127780,6 +127788,7 @@
 "eightfold:qualcomm.com:446722651191": "2026-12-12",
 "eightfold:qualcomm.com:446722925889": "2026-12-26",
 "eightfold:qualcomm.com:446722980571": "2026-12-26",
+"eightfold:qualcomm.com:446722999609": "2026-12-27",
 "greenhouse:31stunion:8034993003": "2026-10-22",
 "greenhouse:31stunion:8181280003": "2026-11-10",
 "greenhouse:31stunion:8181285003": "2026-11-10",
@@ -190087,6 +190096,7 @@
 "workday:wf:R-590458": "2026-12-05",
 "workday:wf:R-590460": "2026-12-05",
 "workday:wf:R-590468": "2026-12-05",
+"workday:wf:R-590470": "2026-12-27",
 "workday:wf:R-590482": "2026-12-05",
 "workday:wf:R-590491": "2026-12-05",
 "workday:wf:R-590494": "2026-12-05",
@@ -196072,9 +196082,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 10,
+"calls": 11,
 "date": "2026-12-27",
-"usd": 0.000916
+"usd": 0.000992
 },
 "years": {
 "amazon:10583340": [
