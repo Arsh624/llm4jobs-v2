@@ -108975,7 +108975,7 @@
 "AMD": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 7,
+"streak": 8,
 "typical": 100
 },
 "Abacum": {
@@ -109001,7 +109001,7 @@
 "Accenture": {
 "alerted": false,
 "streak": 0,
-"typical": 40
+"typical": 37
 },
 "Accord": {
 "alerted": false,
@@ -109496,7 +109496,7 @@
 "Booking.com": {
 "alerted": true,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
-"streak": 7,
+"streak": 8,
 "typical": 100
 },
 "Bosch": {
@@ -109572,7 +109572,7 @@
 "Cadence Design Systems": {
 "alerted": false,
 "streak": 0,
-"typical": 9
+"typical": 4
 },
 "Calm": {
 "alerted": false,
@@ -109617,7 +109617,7 @@
 "Capital One": {
 "alerted": false,
 "streak": 0,
-"typical": 32
+"typical": 9
 },
 "CaptivateIQ": {
 "alerted": false,
@@ -109717,7 +109717,7 @@
 "Cisco": {
 "alerted": false,
 "streak": 0,
-"typical": 4
+"typical": 2
 },
 "ClassDojo": {
 "alerted": false,
@@ -109807,7 +109807,7 @@
 "Context": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 10,
+"streak": 11,
 "typical": 3
 },
 "Conversica": {
@@ -109838,7 +109838,7 @@
 "Coursera": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 7,
+"streak": 8,
 "typical": 44
 },
 "Creatify Lab": {
@@ -109964,7 +109964,7 @@
 "DocuSign": {
 "alerted": true,
 "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"streak": 7,
+"streak": 8,
 "typical": 100
 },
 "Dodo": {
@@ -110150,7 +110150,7 @@
 "Expedia Group": {
 "alerted": false,
 "streak": 0,
-"typical": 3
+"typical": 1
 },
 "Extreme Networks": {
 "alerted": false,
@@ -110260,7 +110260,7 @@
 "Formation Bio": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~24)",
-"streak": 7,
+"streak": 8,
 "typical": 24
 },
 "Fortinet": {
@@ -110325,7 +110325,8 @@
 },
 "Genentech": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 9
 },
 "General Proximity": {
@@ -110351,7 +110352,7 @@
 "Gillig": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 7,
+"streak": 8,
 "typical": 6
 },
 "Gimlet Labs": {
@@ -110447,12 +110448,12 @@
 "HP": {
 "alerted": false,
 "streak": 0,
-"typical": 16
+"typical": 7
 },
 "HPE / Juniper Networks": {
 "alerted": false,
 "streak": 0,
-"typical": 26
+"typical": 16
 },
 "HUD": {
 "alerted": false,
@@ -110692,7 +110693,7 @@
 "Intel": {
 "alerted": false,
 "streak": 0,
-"typical": 18
+"typical": 14
 },
 "Intro": {
 "alerted": false,
@@ -110702,7 +110703,7 @@
 "Intuit": {
 "alerted": false,
 "streak": 0,
-"typical": 593
+"typical": 591
 },
 "Invert": {
 "alerted": false,
@@ -110762,7 +110763,7 @@
 "KLA": {
 "alerted": false,
 "streak": 0,
-"typical": 2
+"typical": 1
 },
 "Kaizen Labs": {
 "alerted": false,
@@ -110782,7 +110783,7 @@
 "Keysight": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 7,
+"streak": 8,
 "typical": 100
 },
 "Kikoff": {
@@ -110993,7 +110994,7 @@
 "Lumentum": {
 "alerted": false,
 "streak": 0,
-"typical": 8
+"typical": 4
 },
 "Luminai": {
 "alerted": false,
@@ -111023,7 +111024,7 @@
 "Marvell": {
 "alerted": false,
 "streak": 0,
-"typical": 30
+"typical": 4
 },
 "Mashgin": {
 "alerted": false,
@@ -111038,7 +111039,7 @@
 "Mastercard": {
 "alerted": false,
 "streak": 0,
-"typical": 25
+"typical": 9
 },
 "MatX": {
 "alerted": false,
@@ -111068,7 +111069,7 @@
 "Medtronic": {
 "alerted": false,
 "streak": 0,
-"typical": 22
+"typical": 1
 },
 "Mercor": {
 "alerted": false,
@@ -111108,7 +111109,7 @@
 "Micron": {
 "alerted": false,
 "streak": 0,
-"typical": 60
+"typical": 27
 },
 "Microsoft": {
 "alerted": false,
@@ -111238,12 +111239,12 @@
 "NTT DATA": {
 "alerted": false,
 "streak": 0,
-"typical": 14
+"typical": 3
 },
 "NVIDIA": {
 "alerted": false,
 "streak": 0,
-"typical": 27
+"typical": 13
 },
 "Nabis": {
 "alerted": false,
@@ -111548,7 +111549,7 @@
 "Panasonic North America": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 406: Not Acceptable",
-"streak": 7,
+"streak": 8,
 "typical": 100
 },
 "PandaDoc": {
@@ -111743,7 +111744,8 @@
 },
 "Priceline": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 2
 },
 "Prime Intellect": {
@@ -111904,7 +111906,7 @@
 "Red Hat": {
 "alerted": false,
 "streak": 0,
-"typical": 8
+"typical": 4
 },
 "Reddit": {
 "alerted": false,
@@ -111999,7 +112001,7 @@
 "Rivian": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
-"streak": 7,
+"streak": 8,
 "typical": 100
 },
 "Robinhood": {
@@ -112080,7 +112082,7 @@
 "Salesforce": {
 "alerted": false,
 "streak": 0,
-"typical": 37
+"typical": 7
 },
 "Salient": {
 "alerted": false,
@@ -112095,7 +112097,7 @@
 "Samsara": {
 "alerted": false,
 "streak": 0,
-"typical": 289
+"typical": 324
 },
 "Samsung Research America": {
 "alerted": false,
@@ -112215,7 +112217,7 @@
 "SimplifyJobs (new grad list)": {
 "alerted": false,
 "streak": 0,
-"typical": 3410
+"typical": 3407
 },
 "SimplyInsured": {
 "alerted": false,
@@ -112475,7 +112477,7 @@
 "T-Mobile": {
 "alerted": false,
 "streak": 0,
-"typical": 60
+"typical": 34
 },
 "TENEX.AI": {
 "alerted": false,
@@ -112795,7 +112797,7 @@
 "Visa": {
 "alerted": false,
 "streak": 0,
-"typical": 12
+"typical": 3
 },
 "Vitalize": {
 "alerted": false,
@@ -112855,7 +112857,7 @@
 "Wells Fargo": {
 "alerted": false,
 "streak": 0,
-"typical": 60
+"typical": 55
 },
 "Wingspan": {
 "alerted": false,
@@ -112885,7 +112887,7 @@
 "Workday": {
 "alerted": false,
 "streak": 0,
-"typical": 13
+"typical": 2
 },
 "World Labs": {
 "alerted": false,
@@ -112985,7 +112987,7 @@
 "eBay": {
 "alerted": false,
 "streak": 0,
-"typical": 8
+"typical": 2
 },
 "fal": {
 "alerted": false,
