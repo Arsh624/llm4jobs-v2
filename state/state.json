@@ -59351,6 +59351,13 @@
 },
 "2026-11-25"
 ],
+"rescue:lever:cloudinary:b5ab94b1-655c-4fe1-a1d7-1a1a15b504d9": [
+{
+"note": "Requires significant experience and leadership skills.",
+"senior": true
+},
+"2026-12-27"
+],
 "rescue:lever:coupa:896e39bc-6675-47d3-99cb-390ff9e53cd1": [
 {
 "note": "Requires 8+ years of experience.",
@@ -108975,7 +108982,7 @@
 "AMD": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 10,
+"streak": 11,
 "typical": 100
 },
 "Abacum": {
@@ -109000,9 +109007,8 @@
 },
 "Accenture": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
-"typical": 2
+"streak": 0,
+"typical": 37
 },
 "Accord": {
 "alerted": false,
@@ -109497,7 +109503,7 @@
 "Booking.com": {
 "alerted": true,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
-"streak": 10,
+"streak": 11,
 "typical": 100
 },
 "Bosch": {
@@ -109748,7 +109754,7 @@
 "Cloudinary": {
 "alerted": false,
 "streak": 0,
-"typical": 15
+"typical": 16
 },
 "Clouted": {
 "alerted": false,
@@ -109808,7 +109814,7 @@
 "Context": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 13,
+"streak": 14,
 "typical": 3
 },
 "Conversica": {
@@ -109839,7 +109845,7 @@
 "Coursera": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 10,
+"streak": 11,
 "typical": 44
 },
 "Creatify Lab": {
@@ -109965,7 +109971,7 @@
 "DocuSign": {
 "alerted": true,
 "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"streak": 10,
+"streak": 11,
 "typical": 100
 },
 "Dodo": {
@@ -110261,7 +110267,7 @@
 "Formation Bio": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~24)",
-"streak": 10,
+"streak": 11,
 "typical": 24
 },
 "Fortinet": {
@@ -110352,7 +110358,7 @@
 "Gillig": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 10,
+"streak": 11,
 "typical": 6
 },
 "Gimlet Labs": {
@@ -110563,7 +110569,7 @@
 "HoneyBook": {
 "alerted": false,
 "streak": 0,
-"typical": 8
+"typical": 9
 },
 "Honor": {
 "alerted": false,
@@ -110783,7 +110789,7 @@
 "Keysight": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 10,
+"streak": 11,
 "typical": 100
 },
 "Kikoff": {
@@ -110949,7 +110955,7 @@
 "LinkedIn": {
 "alerted": false,
 "streak": 0,
-"typical": 117
+"typical": 116
 },
 "Liquid AI": {
 "alerted": false,
@@ -111103,8 +111109,7 @@
 },
 "Microchip Technology": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 0,
 "typical": 7
 },
 "Micron": {
@@ -111545,12 +111550,12 @@
 "Palo Alto Networks": {
 "alerted": false,
 "streak": 0,
-"typical": 1177
+"typical": 1176
 },
 "Panasonic North America": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 406: Not Acceptable",
-"streak": 10,
+"streak": 11,
 "typical": 100
 },
 "PandaDoc": {
@@ -112001,7 +112006,7 @@
 "Rivian": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
-"streak": 10,
+"streak": 11,
 "typical": 100
 },
 "Robinhood": {
@@ -112182,7 +112187,7 @@
 "Shield AI": {
 "alerted": false,
 "streak": 0,
-"typical": 726
+"typical": 727
 },
 "Short Story": {
 "alerted": false,
@@ -112217,7 +112222,7 @@
 "SimplifyJobs (new grad list)": {
 "alerted": false,
 "streak": 0,
-"typical": 3413
+"typical": 3414
 },
 "SimplyInsured": {
 "alerted": false,
@@ -112417,7 +112422,7 @@
 "Stripe": {
 "alerted": false,
 "streak": 0,
-"typical": 721
+"typical": 722
 },
 "Stuut": {
 "alerted": false,
@@ -112822,7 +112827,7 @@
 "WalkMe": {
 "alerted": false,
 "streak": 0,
-"typical": 38
+"typical": 37
 },
 "Walleye Capital": {
 "alerted": false,
@@ -112856,8 +112861,7 @@
 },
 "Wells Fargo": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 0,
 "typical": 55
 },
 "Wingspan": {
@@ -117318,6 +117322,7 @@
 "ashby:homebase:b80a239e-8ea6-4380-8933-b31fb5ca4af6": "2026-11-23",
 "ashby:homebase:e8614e2d-6294-4daf-b952-2effdc05b51f": "2026-10-26",
 "ashby:homebase:ea629d02-cdfc-4d7c-b0f6-1e40e604af3f": "2026-12-08",
+"ashby:honeybook:016007c5-b5c7-4798-a8f3-09880f7d098e": "2026-12-27",
 "ashby:honeybook:11c2194c-ef0d-4565-9563-2ee381229f3f": "2026-12-07",
 "ashby:honeybook:45559db8-fa15-4d30-82e8-10e214e3e4d3": "2026-11-30",
 "ashby:honeybook:51f60adf-2c76-40f7-a462-1f03d96911c8": "2026-11-05",
@@ -120384,6 +120389,7 @@
 "ashby:shield:13ce734f-dd4d-4e6d-b0a5-638bc7803482": "2026-12-09",
 "ashby:shield:14a2245a-428b-4ae9-826c-0550a9f7ae10": "2026-12-09",
 "ashby:shield:1e587c13-dfdc-4f65-9100-91b7ad03854d": "2026-12-12",
+"ashby:shield:21cc782c-c00f-4227-a5e0-0f335ec565bb": "2026-12-27",
 "ashby:shield:280543d6-9660-495c-b349-f7d204e6e0b8": "2026-12-26",
 "ashby:shield:286a04bb-3409-4510-938d-98b183864d55": "2026-12-12",
 "ashby:shield:3167edda-8c9d-4734-85ad-6ca4e3ebf1ff": "2026-12-12",
@@ -147094,6 +147100,7 @@
 "lever:cloudinary:786c7266-d1fa-40b2-9772-18dd68d859a2": "2026-12-07",
 "lever:cloudinary:a24bff9c-0b9e-4084-9be9-fc9de916b9b3": "2026-11-24",
 "lever:cloudinary:a3d26afd-4a4f-4f74-9b54-2f7fcf7ee04b": "2026-11-25",
+"lever:cloudinary:b5ab94b1-655c-4fe1-a1d7-1a1a15b504d9": "2026-12-27",
 "lever:cloudinary:b82a7907-b582-4f22-9ba0-9a2506a26e15": "2026-11-26",
 "lever:cloudinary:d797b9c7-5fe7-45f7-a80e-9bbc7db82ef3": "2026-10-21",
 "lever:cloudinary:e8b76222-c0ac-40c5-b589-81a26f1830e7": "2026-11-04",
@@ -154528,6 +154535,7 @@
 "simplify:1583766b-60b6-44e5-b135-0ebadcdcaee0": "2026-10-20",
 "simplify:15c0e485-4da6-47c8-811b-c7adfc1cd7ff": "2026-10-26",
 "simplify:15e23407-a0a7-450d-a80f-24de322a64d2": "2026-11-14",
+"simplify:15f44fe3-53a7-40ff-933f-753f8442c1b9": "2026-12-27",
 "simplify:162dc4f9-1a33-43d2-b587-000b4a9499eb": "2026-12-07",
 "simplify:16ad3a34-6129-4b40-897e-41b2af48883c": "2026-11-05",
 "simplify:16c2d7a3-1fe5-4717-afa8-6f92a77428c4": "2026-11-24",
@@ -162192,6 +162200,7 @@
 "talentbrew:jobs.paloaltonetworks.com:105009308528": "2026-12-26",
 "talentbrew:jobs.paloaltonetworks.com:105016746144": "2026-12-26",
 "talentbrew:jobs.paloaltonetworks.com:105016747536": "2026-12-26",
+"talentbrew:jobs.paloaltonetworks.com:105127792736": "2026-12-27",
 "talentbrew:jobs.paloaltonetworks.com:91053594240": "2026-10-28",
 "talentbrew:jobs.paloaltonetworks.com:91238619968": "2026-10-29",
 "talentbrew:jobs.paloaltonetworks.com:92187821472": "2026-11-10",
@@ -194718,6 +194727,7 @@
 "pinecone|developer advocate": "2026-10-20",
 "pinecone|full stack software engineer experience": "2026-10-21",
 "pinterest|solutions engineer ads product innovation": "2026-11-20",
+"pioneering evolution|junior software engineer net angular": "2026-12-27",
 "plaid|data scientist credit retros": "2026-11-02",
 "plaid|integrations operations engineer": "2026-12-01",
 "plaid|machine learning engineer lendscore": "2026-11-02",
@@ -195997,9 +196007,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 3,
+"calls": 4,
 "date": "2026-12-27",
-"usd": 0.000219
+"usd": 0.000287
 },
 "years": {
 "amazon:10583340": [
