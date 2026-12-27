@@ -53688,6 +53688,13 @@
 },
 "2026-11-09"
 ],
+"rescue:greenhouse:scaleai:4767076005": [
+{
+"note": "Requires significant experience and leadership skills.",
+"senior": true
+},
+"2026-12-27"
+],
 "rescue:greenhouse:schonfeld:8367044": [
 {
 "note": "Requires extensive experience in data curation.",
@@ -78572,6 +78579,13 @@
 "senior": false
 },
 "2026-12-12"
+],
+"rescue:workday:capitalone:R1007628-1": [
+{
+"note": "Manager role typically requires more experience.",
+"senior": true
+},
+"2026-12-27"
 ],
 "rescue:workday:capitalone:R221589-1": [
 {
@@ -108961,7 +108975,7 @@
 "AMD": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 6,
+"streak": 7,
 "typical": 100
 },
 "Abacum": {
@@ -109482,7 +109496,7 @@
 "Booking.com": {
 "alerted": true,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
-"streak": 6,
+"streak": 7,
 "typical": 100
 },
 "Bosch": {
@@ -109603,7 +109617,7 @@
 "Capital One": {
 "alerted": false,
 "streak": 0,
-"typical": 25
+"typical": 32
 },
 "CaptivateIQ": {
 "alerted": false,
@@ -109728,7 +109742,7 @@
 "Cloudflare": {
 "alerted": false,
 "streak": 0,
-"typical": 542
+"typical": 541
 },
 "Cloudinary": {
 "alerted": false,
@@ -109793,7 +109807,7 @@
 "Context": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 9,
+"streak": 10,
 "typical": 3
 },
 "Conversica": {
@@ -109824,7 +109838,7 @@
 "Coursera": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 6,
+"streak": 7,
 "typical": 44
 },
 "Creatify Lab": {
@@ -109880,7 +109894,7 @@
 "Databricks": {
 "alerted": false,
 "streak": 0,
-"typical": 719
+"typical": 717
 },
 "Datafold": {
 "alerted": false,
@@ -109950,7 +109964,7 @@
 "DocuSign": {
 "alerted": true,
 "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"streak": 6,
+"streak": 7,
 "typical": 100
 },
 "Dodo": {
@@ -110006,7 +110020,7 @@
 "Dyna Robotics": {
 "alerted": false,
 "streak": 0,
-"typical": 27
+"typical": 28
 },
 "Dyno Therapeutics": {
 "alerted": false,
@@ -110246,7 +110260,7 @@
 "Formation Bio": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~24)",
-"streak": 6,
+"streak": 7,
 "typical": 24
 },
 "Fortinet": {
@@ -110311,8 +110325,7 @@
 },
 "Genentech": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 0,
 "typical": 9
 },
 "General Proximity": {
@@ -110338,7 +110351,7 @@
 "Gillig": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 6,
+"streak": 7,
 "typical": 6
 },
 "Gimlet Labs": {
@@ -110769,7 +110782,7 @@
 "Keysight": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 6,
+"streak": 7,
 "typical": 100
 },
 "Kikoff": {
@@ -111224,9 +111237,8 @@
 },
 "NTT DATA": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
-"typical": 15
+"streak": 0,
+"typical": 14
 },
 "NVIDIA": {
 "alerted": false,
@@ -111291,7 +111303,7 @@
 "New Relic": {
 "alerted": false,
 "streak": 0,
-"typical": 34
+"typical": 33
 },
 "NewsBreak": {
 "alerted": false,
@@ -111536,7 +111548,7 @@
 "Panasonic North America": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 406: Not Acceptable",
-"streak": 6,
+"streak": 7,
 "typical": 100
 },
 "PandaDoc": {
@@ -111887,7 +111899,7 @@
 "Recidiviz": {
 "alerted": false,
 "streak": 0,
-"typical": 13
+"typical": 12
 },
 "Red Hat": {
 "alerted": false,
@@ -111987,7 +111999,7 @@
 "Rivian": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
-"streak": 6,
+"streak": 7,
 "typical": 100
 },
 "Robinhood": {
@@ -112083,7 +112095,7 @@
 "Samsara": {
 "alerted": false,
 "streak": 0,
-"typical": 314
+"typical": 289
 },
 "Samsung Research America": {
 "alerted": false,
@@ -112118,7 +112130,7 @@
 "Scale AI": {
 "alerted": false,
 "streak": 0,
-"typical": 145
+"typical": 150
 },
 "Scality": {
 "alerted": false,
@@ -112203,7 +112215,7 @@
 "SimplifyJobs (new grad list)": {
 "alerted": false,
 "streak": 0,
-"typical": 3406
+"typical": 3410
 },
 "SimplyInsured": {
 "alerted": false,
@@ -116218,6 +116230,7 @@
 "ashby:dyna-robotics:477872e8-44ba-430f-8efc-ad239e7acd69": "2026-11-20",
 "ashby:dyna-robotics:7c33b1a8-f4cc-4150-9caa-049d7ca87987": "2026-11-17",
 "ashby:dyna-robotics:807a15e2-5ce3-4429-a804-efc2e94eb67c": "2026-11-02",
+"ashby:dyna-robotics:82eaa835-7562-4abb-854c-58d584b14e5e": "2026-12-27",
 "ashby:dyna-robotics:8fd3c601-011b-46f8-8a57-33e877e95615": "2026-12-12",
 "ashby:dyna-robotics:a4fef068-2845-41b2-ac3e-3db93d67ef9e": "2026-12-02",
 "ashby:dyna-robotics:bc5afa6f-ac9e-4290-8f9f-944fb96545e1": "2026-11-13",
@@ -140530,6 +140543,11 @@
 "greenhouse:scaleai:4761519005": "2026-12-08",
 "greenhouse:scaleai:4761821005": "2026-12-08",
 "greenhouse:scaleai:4761957005": "2026-12-09",
+"greenhouse:scaleai:4767068005": "2026-12-27",
+"greenhouse:scaleai:4767070005": "2026-12-27",
+"greenhouse:scaleai:4767072005": "2026-12-27",
+"greenhouse:scaleai:4767074005": "2026-12-27",
+"greenhouse:scaleai:4767076005": "2026-12-27",
 "greenhouse:schonfeld:8167740": "2026-11-19",
 "greenhouse:schonfeld:8171694": "2026-10-28",
 "greenhouse:schonfeld:8171705": "2026-11-13",
@@ -154328,6 +154346,7 @@
 "simplify:04cfedf5-93bb-406c-a1d6-c509d96a04e3": "2026-11-28",
 "simplify:04eb3a23-ce51-4cd6-98d8-d07da555aff7": "2026-10-23",
 "simplify:04f19d9e-583b-4508-8c9a-b60f84d7de84": "2026-10-19",
+"simplify:04f2cf6d-b01c-4770-a9ce-3cfed21abe28": "2026-12-27",
 "simplify:051ca827-dbb6-4bda-8a2f-5ea582f0baf0": "2026-12-26",
 "simplify:052ad342-427b-4b09-b6eb-18744520238c": "2026-10-23",
 "simplify:054da04d-ea85-44dd-91f1-24a5aa93bc5a": "2026-12-26",
@@ -155029,6 +155048,7 @@
 "simplify:45a2b445-1d5d-40f7-ad7b-110c434896d3": "2026-11-11",
 "simplify:4615d228-d005-4f9e-ba72-3d7baadcf0a1": "2026-12-26",
 "simplify:464d4ec9-f20c-41a8-a77f-65db9bb46626": "2026-12-03",
+"simplify:466fb522-b3d0-4055-ba43-527bfc401302": "2026-12-27",
 "simplify:468a6f15-0956-4b03-8d5f-f896c5eb5b9e": "2026-10-28",
 "simplify:469edce5-b7e8-4d3c-87d9-cd86cb5977c2": "2026-12-02",
 "simplify:46a34168-7e0a-4689-af1e-92e12d1e2411": "2026-11-10",
@@ -165544,6 +165564,7 @@
 "workday:capitalone:R1006715-1": "2026-12-01",
 "workday:capitalone:R1006716-1": "2026-12-01",
 "workday:capitalone:R1006717-1": "2026-12-01",
+"workday:capitalone:R1006726-1": "2026-12-27",
 "workday:capitalone:R1006727-1": "2026-12-01",
 "workday:capitalone:R1006728-1": "2026-12-01",
 "workday:capitalone:R1006729-1": "2026-12-04",
@@ -165806,6 +165827,7 @@
 "workday:capitalone:R1007549-1": "2026-12-12",
 "workday:capitalone:R1007567-1": "2026-12-12",
 "workday:capitalone:R1007568": "2026-12-12",
+"workday:capitalone:R1007628-1": "2026-12-27",
 "workday:capitalone:R221589-1": "2026-12-04",
 "workday:capitalone:R225512-1": "2026-11-02",
 "workday:capitalone:R225766-1": "2026-11-04",
@@ -192660,6 +192682,7 @@
 "docusign|cloud platform engineer": "2026-10-22",
 "docusign|software engineer": "2026-10-20",
 "dominion energy|associate business performance analyst contact intelligence": "2026-11-07",
+"domino s|research scientist experience intelligence": "2026-12-27",
 "doordash|associate manager dashmart operational analytics": "2026-12-26",
 "doordash|autonomy simulation engineer": "2026-11-11",
 "doordash|full stack engineer applied ai": "2026-11-05",
@@ -195961,9 +195984,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 1,
+"calls": 3,
 "date": "2026-12-27",
-"usd": 7.4e-05
+"usd": 0.000219
 },
 "years": {
 "amazon:10583340": [
