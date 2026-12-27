@@ -35670,6 +35670,13 @@
 },
 "2026-10-22"
 ],
+"rescue:ashby:perplexity:e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2": [
+{
+"note": "Requires foundational experience in research roles.",
+"senior": true
+},
+"2026-12-27"
+],
 "rescue:ashby:physicalintelligence:b17fe406-ef13-4eb2-9ebc-e90979321c4e": [
 {
 "note": "Requires significant experience in security engineering.",
@@ -108954,7 +108961,7 @@
 "AMD": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 5,
+"streak": 6,
 "typical": 100
 },
 "Abacum": {
@@ -109170,7 +109177,7 @@
 "Anthropic": {
 "alerted": false,
 "streak": 0,
-"typical": 737
+"typical": 738
 },
 "Anyscale": {
 "alerted": false,
@@ -109205,7 +109212,7 @@
 "Applied Materials": {
 "alerted": false,
 "streak": 0,
-"typical": 30
+"typical": 10
 },
 "AppsFlyer": {
 "alerted": false,
@@ -109475,7 +109482,7 @@
 "Booking.com": {
 "alerted": true,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
-"streak": 5,
+"streak": 6,
 "typical": 100
 },
 "Bosch": {
@@ -109786,7 +109793,7 @@
 "Context": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 8,
+"streak": 9,
 "typical": 3
 },
 "Conversica": {
@@ -109817,7 +109824,7 @@
 "Coursera": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 5,
+"streak": 6,
 "typical": 44
 },
 "Creatify Lab": {
@@ -109943,7 +109950,7 @@
 "DocuSign": {
 "alerted": true,
 "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"streak": 5,
+"streak": 6,
 "typical": 100
 },
 "Dodo": {
@@ -110109,7 +110116,7 @@
 "Everlane": {
 "alerted": false,
 "streak": 0,
-"typical": 24
+"typical": 25
 },
 "Everlaw": {
 "alerted": false,
@@ -110239,7 +110246,7 @@
 "Formation Bio": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~24)",
-"streak": 5,
+"streak": 6,
 "typical": 24
 },
 "Fortinet": {
@@ -110304,7 +110311,8 @@
 },
 "Genentech": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 9
 },
 "General Proximity": {
@@ -110330,7 +110338,7 @@
 "Gillig": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 5,
+"streak": 6,
 "typical": 6
 },
 "Gimlet Labs": {
@@ -110761,7 +110769,7 @@
 "Keysight": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 5,
+"streak": 6,
 "typical": 100
 },
 "Kikoff": {
@@ -110927,7 +110935,7 @@
 "LinkedIn": {
 "alerted": false,
 "streak": 0,
-"typical": 116
+"typical": 117
 },
 "Liquid AI": {
 "alerted": false,
@@ -111017,7 +111025,7 @@
 "Mastercard": {
 "alerted": false,
 "streak": 0,
-"typical": 26
+"typical": 25
 },
 "MatX": {
 "alerted": false,
@@ -111216,7 +111224,8 @@
 },
 "NTT DATA": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 15
 },
 "NVIDIA": {
@@ -111417,7 +111426,7 @@
 "One Medical": {
 "alerted": false,
 "streak": 0,
-"typical": 285
+"typical": 284
 },
 "OneSchema": {
 "alerted": false,
@@ -111527,7 +111536,7 @@
 "Panasonic North America": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 406: Not Acceptable",
-"streak": 5,
+"streak": 6,
 "typical": 100
 },
 "PandaDoc": {
@@ -111593,7 +111602,7 @@
 "Perplexity": {
 "alerted": false,
 "streak": 0,
-"typical": 152
+"typical": 153
 },
 "Phantom": {
 "alerted": false,
@@ -111978,7 +111987,7 @@
 "Rivian": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
-"streak": 5,
+"streak": 6,
 "typical": 100
 },
 "Robinhood": {
@@ -112074,7 +112083,7 @@
 "Samsara": {
 "alerted": false,
 "streak": 0,
-"typical": 313
+"typical": 314
 },
 "Samsung Research America": {
 "alerted": false,
@@ -112194,7 +112203,7 @@
 "SimplifyJobs (new grad list)": {
 "alerted": false,
 "streak": 0,
-"typical": 3383
+"typical": 3406
 },
 "SimplyInsured": {
 "alerted": false,
@@ -112304,7 +112313,7 @@
 "SpaceX / xAI": {
 "alerted": false,
 "streak": 0,
-"typical": 3636
+"typical": 3635
 },
 "Spacial AI": {
 "alerted": false,
@@ -112929,7 +112938,7 @@
 "Zoox": {
 "alerted": false,
 "streak": 0,
-"typical": 285
+"typical": 284
 },
 "Zscaler": {
 "alerted": false,
@@ -119444,6 +119453,7 @@
 "ashby:perplexity:da212c9c-3c11-4e8e-8f97-e176b4876bea": "2026-10-19",
 "ashby:perplexity:db7270c8-3eeb-45aa-b759-b65b9638c4a0": "2026-11-30",
 "ashby:perplexity:e03bf342-0407-45aa-b084-9aaf6939eea5": "2026-10-30",
+"ashby:perplexity:e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2": "2026-12-27",
 "ashby:perplexity:e148b984-eafe-48fa-a679-78a55d371f37": "2026-11-17",
 "ashby:perplexity:e916f0c8-5a31-4bb6-b4e3-7c4a64b95fda": "2026-11-13",
 "ashby:perplexity:ec527647-fa98-4a40-bd7b-531daceab188": "2026-11-30",
@@ -130137,6 +130147,7 @@
 "greenhouse:anthropic:5516474008": "2026-12-26",
 "greenhouse:anthropic:5519123008": "2026-12-26",
 "greenhouse:anthropic:5519125008": "2026-12-26",
+"greenhouse:anthropic:5519901008": "2026-12-27",
 "greenhouse:anthropic:5519906008": "2026-12-26",
 "greenhouse:anthropic:5519911008": "2026-12-26",
 "greenhouse:apolloio:6254952004": "2026-11-12",
@@ -133652,6 +133663,8 @@
 "greenhouse:everlane:8203949003": "2026-11-13",
 "greenhouse:everlane:8204013003": "2026-11-13",
 "greenhouse:everlane:8207617003": "2026-11-18",
+"greenhouse:everlane:8243573003": "2026-12-27",
+"greenhouse:everlane:8243574003": "2026-12-27",
 "greenhouse:everlaw:4724960006": "2026-10-28",
 "greenhouse:everlaw:4725935006": "2026-10-29",
 "greenhouse:everlaw:4726321006": "2026-11-02",
@@ -148843,6 +148856,7 @@
 "oracle_hcm:edel.fa.us2.oraclecloud.com:25496": "2026-12-26",
 "oracle_hcm:edel.fa.us2.oraclecloud.com:25500": "2026-12-26",
 "oracle_hcm:edel.fa.us2.oraclecloud.com:25501": "2026-12-26",
+"oracle_hcm:edel.fa.us2.oraclecloud.com:25502": "2026-12-27",
 "oracle_hcm:edel.fa.us2.oraclecloud.com:25511": "2026-12-26",
 "oracle_hcm:edel.fa.us2.oraclecloud.com:25521": "2026-12-26",
 "oracle_hcm:eeho.fa.us2.oraclecloud.com:220656": "2026-12-08",
@@ -154649,6 +154663,7 @@
 "simplify:2598ba6a-238d-4150-9ce0-3d34ef2fb37f": "2026-10-29",
 "simplify:25cd8e49-d652-4af4-bc04-405430bb8cad": "2026-11-24",
 "simplify:25dc3b6b-70ca-46d8-9c35-046bc4d3b551": "2026-12-26",
+"simplify:25f5e76c-7caa-4cc3-918a-15383036a3d5": "2026-12-27",
 "simplify:25fa6318-f60b-4be3-b96b-93d74f7e8aef": "2026-10-29",
 "simplify:2624ed0f-9c5d-47c2-9cea-8e77199913ae": "2026-11-20",
 "simplify:2628fc10-2621-4fa5-81bd-7907359b951a": "2026-12-07",
@@ -154673,6 +154688,7 @@
 "simplify:286fbf36-adc1-4693-8f1b-4fe176a15d23": "2026-12-07",
 "simplify:28965fd6-c62b-40e3-bfd8-db8f0bb6d15e": "2026-11-17",
 "simplify:28a6d724-694f-4d54-bdcf-31f2fe1ccf6a": "2026-12-09",
+"simplify:28a7e0bd-0383-492d-a4a1-94cc30071c8c": "2026-12-27",
 "simplify:28aae0c2-d80b-44a5-a6a7-7ecabb7e51af": "2026-11-20",
 "simplify:28c9ad11-c524-400c-a923-30ef55704eac": "2026-12-26",
 "simplify:28c9d6ac-521d-4567-8028-517a9fdd717a": "2026-12-01",
@@ -154717,9 +154733,11 @@
 "simplify:2c9bdfa1-a4ff-475d-8ed9-933d576f73ca": "2026-11-24",
 "simplify:2ca476b1-e283-4e45-8f5d-12dcfa6b20e8": "2026-10-27",
 "simplify:2cde737f-e861-46bc-b7ac-daee0debbfa5": "2026-11-13",
+"simplify:2cf7da49-f371-4a5b-9a65-6cd393ddf515": "2026-12-27",
 "simplify:2cfb374c-f2cc-4038-a831-a9a8c67eb5fe": "2026-10-29",
 "simplify:2d026822-f952-431a-983d-291911b64c11": "2026-12-26",
 "simplify:2d1238fb-2af9-4739-a593-36590b27419a": "2026-12-12",
+"simplify:2d220da6-e5d7-4211-aea6-e84345f2b26e": "2026-12-27",
 "simplify:2d42317b-c10d-4927-bc20-dd43c84db244": "2026-11-07",
 "simplify:2d57759a-b96a-4e83-8d08-bc86a0dd5f66": "2026-11-09",
 "simplify:2d745317-fa1f-439d-8164-15f67400c02b": "2026-10-24",
@@ -154740,6 +154758,7 @@
 "simplify:2ebe6dc0-7a17-40c2-a840-c58c312185d9": "2026-11-18",
 "simplify:2ed6f5ef-9ec5-455f-b7df-59d3272f49fd": "2026-11-13",
 "simplify:2eeaf899-7a03-48cc-bac4-923fadf3aace": "2026-11-17",
+"simplify:2ef21775-ab13-4abd-a33c-3bfbb4d5d18f": "2026-12-27",
 "simplify:2f04cf36-aee9-49fa-845e-326106818d30": "2026-10-27",
 "simplify:2f44c662-b26c-432c-8491-65321c6b1ce5": "2026-11-18",
 "simplify:2f49a679-e4b5-41e5-9ff7-7c3cf645c769": "2026-10-26",
@@ -154897,6 +154916,7 @@
 "simplify:3aee7711-aa7b-4592-8a52-0ad74d7c0fba": "2026-11-14",
 "simplify:3aef27f1-81a0-4132-86e8-047f408b4c2c": "2026-10-29",
 "simplify:3af1c40c-bee2-4e35-b456-9f362654cf4e": "2026-11-07",
+"simplify:3afaf3dd-923c-4440-8685-d6b446c86cbd": "2026-12-27",
 "simplify:3b02378c-9648-415b-b534-23055904c610": "2026-11-26",
 "simplify:3b10814e-767c-43f1-9b1e-62bb4837ad5a": "2026-12-26",
 "simplify:3b272b1f-b74a-4f84-a04c-1beb318cb081": "2026-12-01",
@@ -155160,6 +155180,7 @@
 "simplify:54aef459-d701-4023-bc0e-76ae00aee635": "2026-12-05",
 "simplify:54b1cf3f-9b4c-46ec-9663-be5e21f35505": "2026-11-05",
 "simplify:54bc8d6d-379d-4fa0-b179-4376f9bafa46": "2026-12-26",
+"simplify:54c121e1-409d-4558-a2a8-3880f85cd8ed": "2026-12-27",
 "simplify:54d4a844-307b-4185-9bb6-938e3d8bc05f": "2026-11-11",
 "simplify:54dc105e-04a3-467e-8c7f-b6bf88166ddc": "2026-11-06",
 "simplify:54dd45eb-01de-42be-9798-b18c78227e80": "2026-12-26",
@@ -155355,6 +155376,7 @@
 "simplify:66a1d6b2-c15c-4b0e-a2bf-b9cf5efde5db": "2026-12-26",
 "simplify:66a3fd3d-a721-4dc6-9c48-bb23e6e6e507": "2026-11-12",
 "simplify:66b5f868-e23e-4db7-a1bc-da9f545cd01a": "2026-11-13",
+"simplify:67016db8-0255-4fb7-8575-dce6c5699622": "2026-12-27",
 "simplify:6704e15c-6161-42cf-8aae-65ff90853a42": "2026-12-26",
 "simplify:673d31c7-a215-4c46-9e47-14c342dd33fe": "2026-11-10",
 "simplify:67522462-66e8-4ad0-af94-102f769210e5": "2026-10-29",
@@ -155458,6 +155480,7 @@
 "simplify:700d3a35-4abc-4ee4-b603-d2547a1f716f": "2026-11-11",
 "simplify:707ed5dc-6192-4ca5-a554-0bd0ec3ee69f": "2026-12-26",
 "simplify:7091a4f2-60c5-478f-b408-4819e922d483": "2026-10-29",
+"simplify:70afa913-db89-4628-8864-09665fd6e0af": "2026-12-27",
 "simplify:70be8c12-1e31-40d4-b773-cfa2cb618468": "2026-12-12",
 "simplify:70d534f6-17e9-4d90-adc3-7dcc940dedca": "2026-12-26",
 "simplify:70e82cc3-75ea-49cc-ba32-56ba5b297758": "2026-10-27",
@@ -155747,6 +155770,7 @@
 "simplify:88d084be-2fbe-4e84-bc8e-0cac901f9f1d": "2026-11-19",
 "simplify:890dcdde-3935-4128-b529-55d5c5bec77f": "2026-12-08",
 "simplify:89106bcb-16f3-478d-bb3f-866e6814415d": "2026-10-23",
+"simplify:89272695-78e7-4486-b393-3d56a9b96da8": "2026-12-27",
 "simplify:8968d304-01c6-416c-88d0-482f24d4aec2": "2026-12-12",
 "simplify:89717400-09b8-4fd3-b0c5-1bbb1df0f58b": "2026-10-21",
 "simplify:8971f2a6-9bfe-4671-bdc4-f2006c2c2a98": "2026-12-26",
@@ -155803,6 +155827,7 @@
 "simplify:8e07e3cb-d68c-4970-9f6e-7ad7f27dacb7": "2026-12-26",
 "simplify:8e0d5348-1daa-4067-bb02-d5f4da33e06a": "2026-12-02",
 "simplify:8e0dafd5-3711-43fa-bbe8-8856ce9d0c60": "2026-12-26",
+"simplify:8e242020-2d94-4220-851a-85be8755a785": "2026-12-27",
 "simplify:8e37e26a-be7e-49c5-bf48-3b363ba97af3": "2026-12-12",
 "simplify:8e9609eb-7fd2-4363-8d9b-729e5f9d3542": "2026-12-02",
 "simplify:8e9da5b6-9746-4b8c-b22f-29ab6a8c1364": "2026-12-01",
@@ -155956,6 +155981,7 @@
 "simplify:9b386e16-749c-4876-a27c-d34a2e909395": "2026-12-07",
 "simplify:9b3e35b3-eed8-4d2f-8223-e7f08312d1f5": "2026-11-10",
 "simplify:9b46a2b8-ed52-44d4-98c8-1869132cd397": "2026-11-03",
+"simplify:9b4a5f88-6170-4ed3-91d9-04475a3c2857": "2026-12-27",
 "simplify:9bb6de6a-b21e-4db2-bf00-bf515d122b99": "2026-12-26",
 "simplify:9bf6d1ba-adef-4f74-9343-9e9d9dfba88e": "2026-11-24",
 "simplify:9c007171-49c7-45fe-ae89-8fbe69996d96": "2026-11-26",
@@ -156043,6 +156069,7 @@
 "simplify:a53f9299-fee6-486c-a628-b8cca1cc9164": "2026-11-04",
 "simplify:a55e4844-4169-43c8-9491-237fc3cf74f5": "2026-12-08",
 "simplify:a5631234-0f85-4ae4-9354-052664dc0f8e": "2026-12-26",
+"simplify:a5636420-53ec-4fa7-9f65-7dad52501a62": "2026-12-27",
 "simplify:a5683c5a-9b84-4ff9-972e-b22ba427faed": "2026-10-20",
 "simplify:a5734bd7-e591-4403-819e-5adf5ccc95c8": "2026-11-28",
 "simplify:a59f96ff-0aeb-4a1c-a392-2f75c543daae": "2026-12-03",
@@ -156092,6 +156119,7 @@
 "simplify:aa10db51-ae8e-4b11-8902-b7b5f4cf6d96": "2026-11-01",
 "simplify:aa2ac712-d6a4-43d6-a62c-0d3634bb35d1": "2026-11-07",
 "simplify:aa3ce33b-edab-4e89-b813-30144925affe": "2026-11-11",
+"simplify:aa428437-002e-4c26-84f7-2b65d92231cd": "2026-12-27",
 "simplify:aa4ccb0b-1b6c-46f1-a0ac-bb75c4298b6d": "2026-11-03",
 "simplify:aa8366d2-0d8d-4fbf-bd5f-73df7af19577": "2026-12-02",
 "simplify:aa93b84d-ea08-44b1-a1fc-4bca090131e2": "2026-12-04",
@@ -156256,6 +156284,7 @@
 "simplify:b896e697-15c0-4bc7-af36-5f73f952eb4e": "2026-12-09",
 "simplify:b8b1c86d-5736-41e7-b40d-b0f22da261a6": "2026-11-04",
 "simplify:b8b208fc-1a24-46b3-a41b-b69249a8b359": "2026-10-20",
+"simplify:b8b9b587-b5f4-408f-b309-454ddb7b530d": "2026-12-27",
 "simplify:b8bf7448-3cd3-4a6c-b49a-fd97fee6ab4f": "2026-11-18",
 "simplify:b8d15034-d277-4733-98e2-47ca82089a3a": "2026-11-06",
 "simplify:b8d5facb-1c08-4c2f-b1e4-6d803ca1e682": "2026-11-17",
@@ -156420,6 +156449,7 @@
 "simplify:c763166c-2212-4438-9ae6-e1b6c8f07794": "2026-11-05",
 "simplify:c7693c27-b654-4f6b-a1aa-7437f09193c5": "2026-11-05",
 "simplify:c76bdf45-b985-490a-83f2-38586bb77ae5": "2026-10-28",
+"simplify:c77f8420-7208-4029-9150-e1ddeb5131b2": "2026-12-27",
 "simplify:c78b2b49-4b52-4a32-8e3a-d71f1fb3df2e": "2026-11-24",
 "simplify:c7a67833-979c-4af3-83e1-d17ea4ec0a14": "2026-11-21",
 "simplify:c811d7ff-7c90-4b1c-9188-04267d2273a4": "2026-12-03",
@@ -156619,6 +156649,7 @@
 "simplify:d89d9cb0-d6d1-4e1e-a0a5-4a67ab6ede4b": "2026-11-05",
 "simplify:d8b1d436-8cf4-4446-bf74-98f594102146": "2026-11-21",
 "simplify:d8cd700c-b61b-4045-ae4e-bb3f5821e6da": "2026-10-22",
+"simplify:d8dd6e80-015c-48ee-ba98-805d6da69327": "2026-12-27",
 "simplify:d8f21ef1-4169-4356-87bd-389c62a60c00": "2026-11-11",
 "simplify:d8fc2aed-7724-4a66-999c-fadcd1da5162": "2026-11-06",
 "simplify:d92ade5b-88f7-47df-9f1f-ba50026faa6b": "2026-12-02",
@@ -156864,6 +156895,7 @@
 "simplify:eff6e46f-68bb-46cd-b491-ae901b415a6d": "2026-10-24",
 "simplify:eff77924-3a66-4e74-97fe-a82c3f014f68": "2026-11-06",
 "simplify:f0056630-4271-461e-8d6f-fcc066c9c144": "2026-10-27",
+"simplify:f00ba83c-5d00-42cc-b1e9-c3d8b41f49b7": "2026-12-27",
 "simplify:f0287e21-f042-4bf3-9116-1fa258442bea": "2026-12-12",
 "simplify:f0382436-0267-450a-acc3-09c6a7127964": "2026-12-07",
 "simplify:f0518227-634a-49fb-8e4e-eba9d347a10e": "2026-10-29",
@@ -156896,6 +156928,7 @@
 "simplify:f28d6b4b-050d-4633-9c70-a151a189e20e": "2026-11-07",
 "simplify:f28de8cd-1902-4fee-969b-6defdce6acd3": "2026-11-13",
 "simplify:f29ad5c1-7ba3-4ef5-8641-9a8f9376305a": "2026-12-05",
+"simplify:f2a1e927-c441-408c-813f-f69537e25f9b": "2026-12-27",
 "simplify:f2b2cde1-b298-41ff-9e65-1d49be171918": "2026-12-03",
 "simplify:f2c4d7fa-fb4e-4a8a-8c49-31f4d2cc9e03": "2026-10-20",
 "simplify:f2c614f4-bff4-41d8-be2b-11737e7be62f": "2026-12-12",
@@ -157603,6 +157636,7 @@
 "smartrecruiters:LinkedIn3:744000168796859": "2026-12-26",
 "smartrecruiters:LinkedIn3:744000168797929": "2026-12-26",
 "smartrecruiters:LinkedIn3:744000168804929": "2026-12-26",
+"smartrecruiters:LinkedIn3:744000169011399": "2026-12-27",
 "smartrecruiters:ServiceNow:744000156092779": "2026-10-19",
 "smartrecruiters:ServiceNow:744000156092859": "2026-10-19",
 "smartrecruiters:ServiceNow:744000156093019": "2026-10-19",
@@ -189316,6 +189350,7 @@
 "workday:wf:R-588708-1": "2026-11-20",
 "workday:wf:R-588710": "2026-11-20",
 "workday:wf:R-588712-1": "2026-11-20",
+"workday:wf:R-588714": "2026-12-27",
 "workday:wf:R-588716": "2026-12-01",
 "workday:wf:R-588717": "2026-11-20",
 "workday:wf:R-588719-1": "2026-11-20",
@@ -192138,6 +192173,7 @@
 "boeing|entry level software engineer": "2026-10-22",
 "boeing|entry level software engineer developers": "2026-12-12",
 "booking com|data analyst i grand rapids mi": "2026-10-29",
+"boost llc|software developer": "2026-12-27",
 "booz allen|business and data analyst": "2026-10-28",
 "booz allen|data scientist": "2026-10-22",
 "booz allen|data scientist junior": "2026-12-01",
@@ -192184,6 +192220,7 @@
 "braintrust|detection and response engineer": "2026-10-24",
 "braintrust|grc engineer": "2026-11-24",
 "branch|compliance analyst": "2026-11-17",
+"brewer science|data scientist 1 2 or 3": "2026-12-27",
 "brex|analyst banking operations domestic": "2026-10-29",
 "brex|commissions analyst": "2026-12-12",
 "brex|embedded implementation consultant": "2026-11-25",
@@ -194141,6 +194178,7 @@
 "mixpanel|deal desk analyst": "2026-11-20",
 "mixpanel|software engineer fullstack": "2026-10-27",
 "mobility global|associate data analyst mobility": "2026-11-12",
+"mobility ideal health|software engineer 1": "2026-12-27",
 "modal|customer engineer": "2026-11-25",
 "modal|security field engineer": "2026-11-23",
 "modernfi|forward deployed engineer": "2026-12-12",
@@ -194481,6 +194519,7 @@
 "openai|technical operations analyst user safety risk operations": "2026-11-13",
 "openai|technical product manager grc systems": "2026-11-18",
 "openai|visual merchant hardware": "2026-11-24",
+"openbots|junior ai engineer": "2026-12-27",
 "opengov|product engineer ii": "2026-12-12",
 "opengov|software engineer i": "2026-11-30",
 "openrouter|multimodal developer relations": "2026-11-19",
@@ -195922,9 +195961,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 184,
-"date": "2026-12-26",
-"usd": 0.02183
+"calls": 1,
+"date": "2026-12-27",
+"usd": 7.4e-05
 },
 "years": {
 "amazon:10583340": [
