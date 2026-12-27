@@ -108975,7 +108975,7 @@
 "AMD": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 9,
+"streak": 10,
 "typical": 100
 },
 "Abacum": {
@@ -109000,7 +109000,8 @@
 },
 "Accenture": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 2
 },
 "Accord": {
@@ -109061,7 +109062,7 @@
 "Agoda": {
 "alerted": false,
 "streak": 0,
-"typical": 295
+"typical": 294
 },
 "Ai2": {
 "alerted": false,
@@ -109231,7 +109232,7 @@
 "AppsFlyer": {
 "alerted": false,
 "streak": 0,
-"typical": 40
+"typical": 39
 },
 "Aptos Labs": {
 "alerted": false,
@@ -109276,7 +109277,7 @@
 "Armadin": {
 "alerted": false,
 "streak": 0,
-"typical": 38
+"typical": 36
 },
 "Arrowstreet Capital": {
 "alerted": false,
@@ -109496,7 +109497,7 @@
 "Booking.com": {
 "alerted": true,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
-"streak": 9,
+"streak": 10,
 "typical": 100
 },
 "Bosch": {
@@ -109747,7 +109748,7 @@
 "Cloudinary": {
 "alerted": false,
 "streak": 0,
-"typical": 17
+"typical": 15
 },
 "Clouted": {
 "alerted": false,
@@ -109807,7 +109808,7 @@
 "Context": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 12,
+"streak": 13,
 "typical": 3
 },
 "Conversica": {
@@ -109838,7 +109839,7 @@
 "Coursera": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 9,
+"streak": 10,
 "typical": 44
 },
 "Creatify Lab": {
@@ -109964,7 +109965,7 @@
 "DocuSign": {
 "alerted": true,
 "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"streak": 9,
+"streak": 10,
 "typical": 100
 },
 "Dodo": {
@@ -110260,7 +110261,7 @@
 "Formation Bio": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~24)",
-"streak": 9,
+"streak": 10,
 "typical": 24
 },
 "Fortinet": {
@@ -110351,7 +110352,7 @@
 "Gillig": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 9,
+"streak": 10,
 "typical": 6
 },
 "Gimlet Labs": {
@@ -110447,7 +110448,7 @@
 "HP": {
 "alerted": false,
 "streak": 0,
-"typical": 7
+"typical": 8
 },
 "HPE / Juniper Networks": {
 "alerted": false,
@@ -110782,7 +110783,7 @@
 "Keysight": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 9,
+"streak": 10,
 "typical": 100
 },
 "Kikoff": {
@@ -111102,7 +111103,8 @@
 },
 "Microchip Technology": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 7
 },
 "Micron": {
@@ -111548,7 +111550,7 @@
 "Panasonic North America": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 406: Not Acceptable",
-"streak": 9,
+"streak": 10,
 "typical": 100
 },
 "PandaDoc": {
@@ -111999,7 +112001,7 @@
 "Rivian": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
-"streak": 9,
+"streak": 10,
 "typical": 100
 },
 "Robinhood": {
@@ -112065,7 +112067,7 @@
 "SafeBreach": {
 "alerted": false,
 "streak": 0,
-"typical": 12
+"typical": 11
 },
 "SafetyKit": {
 "alerted": false,
@@ -112095,7 +112097,7 @@
 "Samsara": {
 "alerted": false,
 "streak": 0,
-"typical": 324
+"typical": 319
 },
 "Samsung Research America": {
 "alerted": false,
@@ -112215,7 +112217,7 @@
 "SimplifyJobs (new grad list)": {
 "alerted": false,
 "streak": 0,
-"typical": 3408
+"typical": 3413
 },
 "SimplyInsured": {
 "alerted": false,
@@ -112854,7 +112856,8 @@
 },
 "Wells Fargo": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 55
 },
 "Wingspan": {
@@ -112955,7 +112958,7 @@
 "Zscaler": {
 "alerted": false,
 "streak": 0,
-"typical": 320
+"typical": 319
 },
 "Zuora": {
 "alerted": false,
@@ -154364,6 +154367,7 @@
 "simplify:062331a8-f84b-4a25-9c39-ccabcb6a0371": "2026-10-20",
 "simplify:065058c2-54dc-4886-8c9b-b8b3487fa044": "2026-11-18",
 "simplify:069a1391-030d-413e-89d3-b446297502a3": "2026-12-04",
+"simplify:06ab8185-decc-4de6-bcec-c5ff55188aae": "2026-12-27",
 "simplify:06bc1ba8-e07d-4215-a643-556d31d6e8f8": "2026-11-12",
 "simplify:06df6dbc-9aa6-4cf6-bdda-7690876ed58d": "2026-12-04",
 "simplify:06f0b873-f9bb-451e-9ca2-4ff2262d4bf7": "2026-11-02",
@@ -156698,6 +156702,7 @@
 "simplify:dad4f37f-c017-4f05-82a4-52de0ab189cd": "2026-10-22",
 "simplify:dad99dce-1c60-47ed-9aa3-333d1f59d3fb": "2026-11-12",
 "simplify:db05776a-2628-4410-af1f-982cb5c9fb72": "2026-11-21",
+"simplify:db113000-3723-471f-b155-58369f70308f": "2026-12-27",
 "simplify:db2e73d9-53a4-44ad-8d27-d8c6bc00acd8": "2026-10-30",
 "simplify:db760eeb-1dca-424c-9880-1d786564b04a": "2026-11-17",
 "simplify:dba9449a-a882-46e5-aa03-ccde8756be41": "2026-12-26",
@@ -157048,6 +157053,7 @@
 "simplify:fb9cc829-2767-40a8-bca6-eeec81ba3135": "2026-11-05",
 "simplify:fc06ed0b-a996-451e-9d6c-887960b7e1c7": "2026-12-02",
 "simplify:fc0ea2ce-b818-47a7-af19-eeb426077d5a": "2026-12-03",
+"simplify:fc11b1ba-e30d-40df-98fc-5e93802147b0": "2026-12-27",
 "simplify:fc607c0a-9a8e-4911-a4e1-19dc064a941d": "2026-12-09",
 "simplify:fc7dea4f-3945-4de4-a630-62d74a3935a3": "2026-11-06",
 "simplify:fc90c5a8-7767-41a3-bb14-ce11b92f0a7a": "2026-12-09",
@@ -157659,6 +157665,7 @@
 "smartrecruiters:LinkedIn3:744000168797929": "2026-12-26",
 "smartrecruiters:LinkedIn3:744000168804929": "2026-12-26",
 "smartrecruiters:LinkedIn3:744000169011399": "2026-12-27",
+"smartrecruiters:LinkedIn3:744000169044579": "2026-12-27",
 "smartrecruiters:ServiceNow:744000156092779": "2026-10-19",
 "smartrecruiters:ServiceNow:744000156092859": "2026-10-19",
 "smartrecruiters:ServiceNow:744000156093019": "2026-10-19",
@@ -167990,6 +167997,7 @@
 "workday:hp:3171472-1": "2026-11-24",
 "workday:hp:3171473-1": "2026-11-24",
 "workday:hp:3171476-1": "2026-12-07",
+"workday:hp:3171478-1": "2026-12-27",
 "workday:hp:3171483-1": "2026-12-08",
 "workday:hp:3171484": "2026-12-03",
 "workday:hp:3171504-2": "2026-12-07",
@@ -192850,6 +192858,7 @@
 "farcast|electrical engineer early career": "2026-10-26",
 "fastly|security support engineer": "2026-11-12",
 "fedex freight|full stack developer 1": "2026-12-04",
+"fedwriters|data engineer": "2026-12-27",
 "ferrovial|toll operations analyst": "2026-11-04",
 "fhlbank chicago|model risk analyst": "2026-12-09",
 "fico|analytic scientist 1": "2026-11-04",
@@ -193579,6 +193588,7 @@
 "leidos|software engineer": "2026-11-13",
 "lexisnexis risk solutions|software engineer 1 new grad software engineer i": "2026-11-04",
 "lg electronics|development engineer hw": "2026-11-19",
+"lg energy solution|engineer 1 ess development": "2026-12-27",
 "liberty university|software developer 1": "2026-12-12",
 "life fitness|software engineer 1": "2026-12-09",
 "life360|end user services engineer ii": "2026-11-10",
