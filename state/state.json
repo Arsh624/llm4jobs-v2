@@ -76501,6 +76501,13 @@
 },
 "2026-12-09"
 ],
+"rescue:workday:cadence:R55245": [
+{
+"note": "Requires significant experience and leadership skills.",
+"senior": true
+},
+"2026-12-28"
+],
 "rescue:workday:cadence:R55323": [
 {
 "note": "Lead implies significant experience required.",
@@ -109069,7 +109076,7 @@
 "AMD": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 19,
+"streak": 20,
 "typical": 100
 },
 "Abacum": {
@@ -109130,7 +109137,7 @@
 "Affirm": {
 "alerted": false,
 "streak": 0,
-"typical": 200
+"typical": 199
 },
 "AfterQuery": {
 "alerted": false,
@@ -109155,7 +109162,7 @@
 "Agoda": {
 "alerted": false,
 "streak": 0,
-"typical": 297
+"typical": 298
 },
 "Ai2": {
 "alerted": false,
@@ -109590,7 +109597,7 @@
 "Booking.com": {
 "alerted": true,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
-"streak": 19,
+"streak": 20,
 "typical": 100
 },
 "Bosch": {
@@ -109666,7 +109673,7 @@
 "Cadence Design Systems": {
 "alerted": false,
 "streak": 0,
-"typical": 8
+"typical": 9
 },
 "Calm": {
 "alerted": false,
@@ -109836,12 +109843,12 @@
 "Cloudflare": {
 "alerted": false,
 "streak": 0,
-"typical": 541
+"typical": 540
 },
 "Cloudinary": {
 "alerted": false,
 "streak": 0,
-"typical": 16
+"typical": 15
 },
 "Clouted": {
 "alerted": false,
@@ -109901,7 +109908,7 @@
 "Context": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 22,
+"streak": 23,
 "typical": 3
 },
 "Conversica": {
@@ -109927,12 +109934,12 @@
 "Coupa": {
 "alerted": false,
 "streak": 0,
-"typical": 41
+"typical": 39
 },
 "Coursera": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 19,
+"streak": 20,
 "typical": 44
 },
 "Creatify Lab": {
@@ -109988,7 +109995,7 @@
 "Databricks": {
 "alerted": false,
 "streak": 0,
-"typical": 715
+"typical": 716
 },
 "Datafold": {
 "alerted": false,
@@ -110058,7 +110065,7 @@
 "DocuSign": {
 "alerted": true,
 "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"streak": 19,
+"streak": 20,
 "typical": 100
 },
 "Dodo": {
@@ -110354,7 +110361,7 @@
 "Formation Bio": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~24)",
-"streak": 19,
+"streak": 20,
 "typical": 24
 },
 "Fortinet": {
@@ -110445,7 +110452,7 @@
 "Gillig": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 19,
+"streak": 20,
 "typical": 6
 },
 "Gimlet Labs": {
@@ -110876,7 +110883,7 @@
 "Keysight": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 19,
+"streak": 20,
 "typical": 100
 },
 "Kikoff": {
@@ -111332,12 +111339,12 @@
 "NTT DATA": {
 "alerted": false,
 "streak": 0,
-"typical": 8
+"typical": 9
 },
 "NVIDIA": {
 "alerted": false,
 "streak": 0,
-"typical": 29
+"typical": 28
 },
 "Nabis": {
 "alerted": false,
@@ -111637,12 +111644,12 @@
 "Palo Alto Networks": {
 "alerted": false,
 "streak": 0,
-"typical": 1174
+"typical": 1167
 },
 "Panasonic North America": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 406: Not Acceptable",
-"streak": 19,
+"streak": 20,
 "typical": 100
 },
 "PandaDoc": {
@@ -111997,9 +112004,8 @@
 },
 "Red Hat": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
-"typical": 7
+"streak": 0,
+"typical": 5
 },
 "Reddit": {
 "alerted": false,
@@ -112009,7 +112015,7 @@
 "Redis": {
 "alerted": false,
 "streak": 0,
-"typical": 26
+"typical": 25
 },
 "Reducto": {
 "alerted": false,
@@ -112094,7 +112100,7 @@
 "Rivian": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
-"streak": 19,
+"streak": 20,
 "typical": 100
 },
 "Robinhood": {
@@ -112915,7 +112921,7 @@
 "WalkMe": {
 "alerted": false,
 "streak": 0,
-"typical": 36
+"typical": 37
 },
 "Walleye Capital": {
 "alerted": false,
@@ -128215,6 +128221,7 @@
 "greenhouse:agoda:8511076": "2026-12-26",
 "greenhouse:agoda:8512749": "2026-12-26",
 "greenhouse:agoda:8512768": "2026-12-28",
+"greenhouse:agoda:8517187": "2026-12-28",
 "greenhouse:airbnb:7763610": "2026-10-20",
 "greenhouse:airbnb:7978040": "2026-10-23",
 "greenhouse:airbnb:8052792": "2026-10-23",
@@ -132640,6 +132647,7 @@
 "greenhouse:databricks:8908544002": "2026-10-26",
 "greenhouse:databricks:8909208002": "2026-11-16",
 "greenhouse:databricks:8909305002": "2026-10-22",
+"greenhouse:databricks:8910828002": "2026-12-28",
 "greenhouse:databricks:8910834002": "2026-11-26",
 "greenhouse:databricks:8910838002": "2026-11-13",
 "greenhouse:databricks:8910840002": "2026-10-28",
@@ -163997,6 +164005,7 @@
 "workday:cadence:R55211": "2026-12-09",
 "workday:cadence:R55216": "2026-12-01",
 "workday:cadence:R55242-1": "2026-11-04",
+"workday:cadence:R55245": "2026-12-28",
 "workday:cadence:R55320": "2026-11-18",
 "workday:cadence:R55322": "2026-11-19",
 "workday:cadence:R55323": "2026-10-29",
@@ -166725,6 +166734,8 @@
 "workday:ebay:R0077826": "2026-12-09",
 "workday:ebay:R0077827-1": "2026-12-09",
 "workday:ebay:R0077828": "2026-12-09",
+"workday:ebay:R0077831": "2026-12-28",
+"workday:ebay:R0078131": "2026-12-28",
 "workday:etsy:JR5400-1": "2026-11-13",
 "workday:etsy:JR5421-1": "2026-11-18",
 "workday:etsy:JR5680-1": "2026-10-29",
@@ -177100,6 +177111,7 @@
 "workday:nttlimited:R-153731": "2026-12-28",
 "workday:nttlimited:R-153836": "2026-12-28",
 "workday:nttlimited:R-153945": "2026-12-28",
+"workday:nttlimited:R-154067-1": "2026-12-28",
 "workday:nttlimited:R-154142-1": "2026-12-28",
 "workday:nvidia:JR1966156": "2026-10-30",
 "workday:nvidia:JR1966157": "2026-10-30",
@@ -196217,9 +196229,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 5,
+"calls": 6,
 "date": "2026-12-28",
-"usd": 0.000342
+"usd": 0.000395
 },
 "years": {
 "amazon:10583340": [
