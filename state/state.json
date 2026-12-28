@@ -65882,6 +65882,13 @@
 },
 "2026-11-02"
 ],
+"rescue:oracle_hcm:enterpriseplatform.dell.com:299972": [
+{
+"note": "Requires significant experience in architecture.",
+"senior": true
+},
+"2026-12-28"
+],
 "rescue:oracle_hcm:enterpriseplatform.dell.com:299980": [
 {
 "note": "Requires extensive experience in AI networking.",
@@ -109055,7 +109062,7 @@
 "AMD": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 17,
+"streak": 18,
 "typical": 100
 },
 "Abacum": {
@@ -109080,8 +109087,7 @@
 },
 "Accenture": {
 "alerted": false,
-"reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 0,
 "typical": 37
 },
 "Accord": {
@@ -109142,7 +109148,7 @@
 "Agoda": {
 "alerted": false,
 "streak": 0,
-"typical": 293
+"typical": 296
 },
 "Ai2": {
 "alerted": false,
@@ -109577,7 +109583,7 @@
 "Booking.com": {
 "alerted": true,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
-"streak": 17,
+"streak": 18,
 "typical": 100
 },
 "Bosch": {
@@ -109593,7 +109599,7 @@
 "Box": {
 "alerted": false,
 "streak": 0,
-"typical": 130
+"typical": 134
 },
 "Brain Co": {
 "alerted": false,
@@ -109888,7 +109894,7 @@
 "Context": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 20,
+"streak": 21,
 "typical": 3
 },
 "Conversica": {
@@ -109919,7 +109925,7 @@
 "Coursera": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 17,
+"streak": 18,
 "typical": 44
 },
 "Creatify Lab": {
@@ -110045,7 +110051,7 @@
 "DocuSign": {
 "alerted": true,
 "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"streak": 17,
+"streak": 18,
 "typical": 100
 },
 "Dodo": {
@@ -110326,7 +110332,7 @@
 "Flexport": {
 "alerted": false,
 "streak": 0,
-"typical": 232
+"typical": 233
 },
 "Flock Homes": {
 "alerted": false,
@@ -110341,7 +110347,7 @@
 "Formation Bio": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~24)",
-"streak": 17,
+"streak": 18,
 "typical": 24
 },
 "Fortinet": {
@@ -110432,7 +110438,7 @@
 "Gillig": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 17,
+"streak": 18,
 "typical": 6
 },
 "Gimlet Labs": {
@@ -110533,7 +110539,7 @@
 "HPE / Juniper Networks": {
 "alerted": false,
 "streak": 0,
-"typical": 22
+"typical": 23
 },
 "HUD": {
 "alerted": false,
@@ -110863,7 +110869,7 @@
 "Keysight": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 17,
+"streak": 18,
 "typical": 100
 },
 "Kikoff": {
@@ -111119,7 +111125,7 @@
 "Mastercard": {
 "alerted": false,
 "streak": 0,
-"typical": 10
+"typical": 11
 },
 "MatX": {
 "alerted": false,
@@ -111189,7 +111195,7 @@
 "Micron": {
 "alerted": false,
 "streak": 0,
-"typical": 29
+"typical": 30
 },
 "Microsoft": {
 "alerted": false,
@@ -111269,7 +111275,7 @@
 "MongoDB": {
 "alerted": false,
 "streak": 0,
-"typical": 441
+"typical": 440
 },
 "Monolithic Power Systems": {
 "alerted": false,
@@ -111319,13 +111325,13 @@
 "NTT DATA": {
 "alerted": false,
 "reason": "HTTPError: HTTP Error 429: Too Many Requests",
-"streak": 1,
+"streak": 2,
 "typical": 3
 },
 "NVIDIA": {
 "alerted": false,
 "streak": 0,
-"typical": 30
+"typical": 31
 },
 "Nabis": {
 "alerted": false,
@@ -111630,7 +111636,7 @@
 "Panasonic North America": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 406: Not Acceptable",
-"streak": 17,
+"streak": 18,
 "typical": 100
 },
 "PandaDoc": {
@@ -111986,7 +111992,7 @@
 "Red Hat": {
 "alerted": false,
 "streak": 0,
-"typical": 4
+"typical": 7
 },
 "Reddit": {
 "alerted": false,
@@ -112081,7 +112087,7 @@
 "Rivian": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
-"streak": 17,
+"streak": 18,
 "typical": 100
 },
 "Robinhood": {
@@ -112127,7 +112133,7 @@
 "Rubrik": {
 "alerted": false,
 "streak": 0,
-"typical": 234
+"typical": 233
 },
 "Runpod": {
 "alerted": false,
@@ -112162,7 +112168,7 @@
 "Salesforce": {
 "alerted": false,
 "streak": 0,
-"typical": 10
+"typical": 8
 },
 "Salient": {
 "alerted": false,
@@ -112297,7 +112303,7 @@
 "SimplifyJobs (new grad list)": {
 "alerted": false,
 "streak": 0,
-"typical": 3420
+"typical": 3419
 },
 "SimplyInsured": {
 "alerted": false,
@@ -112497,7 +112503,7 @@
 "Stripe": {
 "alerted": false,
 "streak": 0,
-"typical": 722
+"typical": 721
 },
 "Stuut": {
 "alerted": false,
@@ -112937,7 +112943,7 @@
 "Wells Fargo": {
 "alerted": false,
 "streak": 0,
-"typical": 55
+"typical": 53
 },
 "Wingspan": {
 "alerted": false,
@@ -130897,10 +130903,14 @@
 "greenhouse:boxinc:8477404": "2026-12-12",
 "greenhouse:boxinc:8477407": "2026-12-12",
 "greenhouse:boxinc:8477408": "2026-12-12",
+"greenhouse:boxinc:8493935": "2026-12-28",
+"greenhouse:boxinc:8500483": "2026-12-28",
 "greenhouse:boxinc:8508393": "2026-12-28",
 "greenhouse:boxinc:8509340": "2026-12-26",
+"greenhouse:boxinc:8510390": "2026-12-28",
 "greenhouse:boxinc:8510986": "2026-12-26",
 "greenhouse:boxinc:8511221": "2026-12-26",
+"greenhouse:boxinc:8512529": "2026-12-28",
 "greenhouse:branch:8044391003": "2026-10-26",
 "greenhouse:branch:8205839003": "2026-11-16",
 "greenhouse:branch:8207537003": "2026-11-17",
@@ -147945,6 +147955,7 @@
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25011587": "2026-11-19",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25011799": "2026-11-06",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25011801": "2026-11-20",
+"oracle_hcm:edbz.fa.us2.oraclecloud.com:25011895": "2026-12-28",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25011907": "2026-11-18",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25011910": "2026-10-29",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25012045": "2026-10-29",
@@ -147980,6 +147991,8 @@
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25016014": "2026-12-12",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25016015": "2026-11-13",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25016016": "2026-12-03",
+"oracle_hcm:edbz.fa.us2.oraclecloud.com:25016158": "2026-12-28",
+"oracle_hcm:edbz.fa.us2.oraclecloud.com:25016235": "2026-12-28",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25016327": "2026-12-04",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25016331": "2026-11-19",
 "oracle_hcm:edbz.fa.us2.oraclecloud.com:25016332": "2026-11-30",
@@ -152305,6 +152318,7 @@
 "oracle_hcm:enterpriseplatform.dell.com:297379": "2026-11-02",
 "oracle_hcm:enterpriseplatform.dell.com:297383": "2026-11-04",
 "oracle_hcm:enterpriseplatform.dell.com:297384": "2026-11-30",
+"oracle_hcm:enterpriseplatform.dell.com:297386": "2026-12-28",
 "oracle_hcm:enterpriseplatform.dell.com:297391": "2026-11-18",
 "oracle_hcm:enterpriseplatform.dell.com:297421": "2026-11-06",
 "oracle_hcm:enterpriseplatform.dell.com:297455": "2026-11-10",
@@ -152444,6 +152458,7 @@
 "oracle_hcm:enterpriseplatform.dell.com:299962": "2026-11-02",
 "oracle_hcm:enterpriseplatform.dell.com:299964": "2026-11-05",
 "oracle_hcm:enterpriseplatform.dell.com:299966": "2026-11-03",
+"oracle_hcm:enterpriseplatform.dell.com:299972": "2026-12-28",
 "oracle_hcm:enterpriseplatform.dell.com:299973": "2026-11-16",
 "oracle_hcm:enterpriseplatform.dell.com:299974": "2026-11-02",
 "oracle_hcm:enterpriseplatform.dell.com:299977": "2026-11-05",
@@ -153869,6 +153884,7 @@
 "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:304423": "2026-11-13",
 "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:304424": "2026-11-11",
 "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:304425": "2026-11-11",
+"oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:304427": "2026-12-28",
 "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:304428": "2026-12-08",
 "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:304430": "2026-11-19",
 "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com:304438": "2026-12-01",
@@ -169708,6 +169724,7 @@
 "workday:hpe:1219981-2": "2026-12-09",
 "workday:hpe:1220016-2": "2026-12-12",
 "workday:hpe:1220017-2": "2026-12-12",
+"workday:hpe:1220172-2": "2026-12-28",
 "workday:hpe:1220343-1": "2026-12-12",
 "workday:hpe:1220541": "2026-12-26",
 "workday:hpe:1220543": "2026-12-26",
@@ -172633,6 +172650,7 @@
 "workday:mastercard:R-296404": "2026-12-09",
 "workday:mastercard:R-296483": "2026-12-09",
 "workday:mastercard:R-296630": "2026-12-26",
+"workday:mastercard:R-297053": "2026-12-28",
 "workday:mastercard:R-297091-1": "2026-12-28",
 "workday:medtronic:R49015-2": "2026-10-26",
 "workday:medtronic:R62761-1": "2026-10-23",
@@ -180101,6 +180119,7 @@
 "workday:redhat:R-060311-1": "2026-11-03",
 "workday:redhat:R-060313-1": "2026-11-09",
 "workday:redhat:R-060315-1": "2026-11-17",
+"workday:redhat:R-060317-1": "2026-12-28",
 "workday:redhat:R-060318": "2026-11-12",
 "workday:redhat:R-060320": "2026-12-08",
 "workday:redhat:R-060321-12": "2026-11-18",
@@ -180149,7 +180168,9 @@
 "workday:redhat:R-060621-1": "2026-12-07",
 "workday:redhat:R-060635": "2026-11-24",
 "workday:redhat:R-060650-1": "2026-12-07",
+"workday:redhat:R-060665-1": "2026-12-28",
 "workday:redhat:R-060671": "2026-11-25",
+"workday:redhat:R-060767-2": "2026-12-28",
 "workday:redhat:R-060856-1": "2026-12-26",
 "workday:redhat:R-061035-2": "2026-12-26",
 "workday:roche:202509-124686": "2026-10-30",
@@ -196166,9 +196187,9 @@
 "zuru|business analyst": "2026-11-16"
 },
 "usage": {
-"calls": 3,
+"calls": 4,
 "date": "2026-12-28",
-"usd": 0.000204
+"usd": 0.00027
 },
 "years": {
 "amazon:10583340": [
