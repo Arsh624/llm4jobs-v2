@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-28T14:13:15+00:00",
+ "run_at": "2026-12-28T17:41:51+00:00",
  "sources": {
   "1X Technologies": {
    "type": "ashby",
-   "jobs": 144,
+   "jobs": 143,
    "error": null
   },
   "31st Union": {
@@ -58,8 +58,8 @@
   },
   "Accenture": {
    "type": "workday",
-   "jobs": 1,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "Accord": {
    "type": "ashby",
@@ -93,7 +93,7 @@
   },
   "Affirm": {
    "type": "greenhouse",
-   "jobs": 199,
+   "jobs": 198,
    "error": null
   },
   "AfterQuery": {
@@ -118,7 +118,7 @@
   },
   "Agoda": {
    "type": "greenhouse",
-   "jobs": 297,
+   "jobs": 295,
    "error": null
   },
   "Ai2": {
@@ -183,7 +183,7 @@
   },
   "Alpaca": {
    "type": "greenhouse",
-   "jobs": 72,
+   "jobs": 71,
    "error": null
   },
   "Amazon": {
@@ -228,7 +228,7 @@
   },
   "Anduril": {
    "type": "greenhouse",
-   "jobs": 2646,
+   "jobs": 2648,
    "error": null
   },
   "AngelList": {
@@ -248,7 +248,7 @@
   },
   "Anthropic": {
    "type": "greenhouse",
-   "jobs": 737,
+   "jobs": 738,
    "error": null
   },
   "Anyscale": {
@@ -288,7 +288,7 @@
   },
   "AppsFlyer": {
    "type": "greenhouse",
-   "jobs": 40,
+   "jobs": 39,
    "error": null
   },
   "Aptos Labs": {
@@ -673,7 +673,7 @@
   },
   "Capital One": {
    "type": "workday",
-   "jobs": 9,
+   "jobs": 18,
    "error": null
   },
   "CaptivateIQ": {
@@ -798,7 +798,7 @@
   },
   "Cloudflare": {
    "type": "greenhouse",
-   "jobs": 540,
+   "jobs": 537,
    "error": null
   },
   "Cloudinary": {
@@ -833,7 +833,7 @@
   },
   "Coinbase": {
    "type": "greenhouse",
-   "jobs": 214,
+   "jobs": 213,
    "error": null
   },
   "Color Health": {
@@ -853,7 +853,7 @@
   },
   "Confido": {
    "type": "ashby",
-   "jobs": 35,
+   "jobs": 36,
    "error": null
   },
   "Contentful": {
@@ -878,7 +878,7 @@
   },
   "CoreWeave": {
    "type": "greenhouse",
-   "jobs": 333,
+   "jobs": 334,
    "error": null
   },
   "Couchbase": {
@@ -923,12 +923,12 @@
   },
   "Crusoe": {
    "type": "ashby",
-   "jobs": 243,
+   "jobs": 241,
    "error": null
   },
   "Curri": {
    "type": "ashby",
-   "jobs": 34,
+   "jobs": 33,
    "error": null
   },
   "DELFI Diagnostics": {
@@ -948,7 +948,7 @@
   },
   "Databricks": {
    "type": "greenhouse",
-   "jobs": 715,
+   "jobs": 714,
    "error": null
   },
   "Datafold": {
@@ -968,7 +968,7 @@
   },
   "Decagon": {
    "type": "ashby",
-   "jobs": 87,
+   "jobs": 86,
    "error": null
   },
   "Deepgram": {
@@ -1013,7 +1013,7 @@
   },
   "Ditto": {
    "type": "ashby",
-   "jobs": 8,
+   "jobs": 6,
    "error": null
   },
   "DocuSign": {
@@ -1038,12 +1038,12 @@
   },
   "DoorDash": {
    "type": "greenhouse",
-   "jobs": 395,
+   "jobs": 396,
    "error": null
   },
   "Doppel": {
    "type": "greenhouse",
-   "jobs": 22,
+   "jobs": 21,
    "error": null
   },
   "Doximity": {
@@ -1098,12 +1098,12 @@
   },
   "Eight Sleep": {
    "type": "ashby",
-   "jobs": 33,
+   "jobs": 34,
    "error": null
   },
   "Elastic": {
    "type": "greenhouse",
-   "jobs": 315,
+   "jobs": 312,
    "error": null
   },
   "Electric Air": {
@@ -1378,7 +1378,7 @@
   },
   "Genentech": {
    "type": "workday",
-   "jobs": 0,
+   "jobs": 2,
    "error": null
   },
   "General Proximity": {
@@ -1418,12 +1418,12 @@
   },
   "GitLab": {
    "type": "greenhouse",
-   "jobs": 245,
+   "jobs": 244,
    "error": null
   },
   "GiveCampus": {
    "type": "greenhouse",
-   "jobs": 13,
+   "jobs": 12,
    "error": null
   },
   "Glimpse": {
@@ -1443,12 +1443,12 @@
   },
   "GoodLeap": {
    "type": "lever",
-   "jobs": 11,
+   "jobs": 10,
    "error": null
   },
   "Google Fiber": {
    "type": "greenhouse",
-   "jobs": 69,
+   "jobs": 67,
    "error": null
   },
   "GovDash": {
@@ -1498,13 +1498,13 @@
   },
   "HP": {
    "type": "workday",
-   "jobs": 2,
+   "jobs": 3,
    "error": null
   },
   "HPE / Juniper Networks": {
    "type": "workday",
-   "jobs": 11,
-   "error": null
+   "jobs": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "HUD": {
    "type": "ashby",
@@ -1548,7 +1548,7 @@
   },
   "Harvey": {
    "type": "ashby",
-   "jobs": 328,
+   "jobs": 325,
    "error": null
   },
   "Headlands Technologies": {
@@ -1588,7 +1588,7 @@
   },
   "Hippocratic AI": {
    "type": "ashby",
-   "jobs": 53,
+   "jobs": 52,
    "error": null
   },
   "Hire Hangar": {
@@ -1628,12 +1628,12 @@
   },
   "Hudson River Trading": {
    "type": "greenhouse",
-   "jobs": 80,
+   "jobs": 76,
    "error": null
   },
   "Human Interest": {
    "type": "greenhouse",
-   "jobs": 45,
+   "jobs": 49,
    "error": null
   },
   "Hume AI": {
@@ -1723,7 +1723,7 @@
   },
   "InstaLILY": {
    "type": "greenhouse",
-   "jobs": 23,
+   "jobs": 21,
    "error": null
   },
   "Instacart": {
@@ -1753,7 +1753,7 @@
   },
   "Intuit": {
    "type": "talentbrew",
-   "jobs": 593,
+   "jobs": 592,
    "error": null
   },
   "Invert": {
@@ -1788,7 +1788,7 @@
   },
   "Juicebox": {
    "type": "ashby",
-   "jobs": 40,
+   "jobs": 41,
    "error": null
   },
   "Julius AI": {
@@ -2033,7 +2033,7 @@
   },
   "Lucid Motors": {
    "type": "greenhouse",
-   "jobs": 621,
+   "jobs": 614,
    "error": null
   },
   "Luma AI": {
@@ -2053,7 +2053,7 @@
   },
   "Lyft": {
    "type": "greenhouse",
-   "jobs": 153,
+   "jobs": 151,
    "error": null
   },
   "Mach9": {
@@ -2068,7 +2068,7 @@
   },
   "Mariana Minerals": {
    "type": "ashby",
-   "jobs": 95,
+   "jobs": 93,
    "error": null
   },
   "Marvell": {
@@ -2088,7 +2088,7 @@
   },
   "Mastercard": {
    "type": "workday",
-   "jobs": 4,
+   "jobs": 5,
    "error": null
   },
   "MatX": {
@@ -2118,7 +2118,7 @@
   },
   "Medtronic": {
    "type": "workday",
-   "jobs": 0,
+   "jobs": 1,
    "error": null
   },
   "Mercor": {
@@ -2158,12 +2158,12 @@
   },
   "Micron": {
    "type": "workday",
-   "jobs": 4,
+   "jobs": 6,
    "error": null
   },
   "Microsoft": {
    "type": "eightfold",
-   "jobs": 10,
+   "jobs": 20,
    "error": null
   },
   "Middesk": {
@@ -2238,7 +2238,7 @@
   },
   "MongoDB": {
    "type": "greenhouse",
-   "jobs": 439,
+   "jobs": 436,
    "error": null
   },
   "Monolithic Power Systems": {
@@ -2268,7 +2268,7 @@
   },
   "Motive": {
    "type": "greenhouse",
-   "jobs": 187,
+   "jobs": 188,
    "error": null
   },
   "Mutiny": {
@@ -2353,7 +2353,7 @@
   },
   "New Relic": {
    "type": "greenhouse",
-   "jobs": 34,
+   "jobs": 33,
    "error": null
   },
   "NewsBreak": {
@@ -2383,12 +2383,12 @@
   },
   "Northwood Space": {
    "type": "ashby",
-   "jobs": 73,
+   "jobs": 72,
    "error": null
   },
   "Notabene": {
    "type": "ashby",
-   "jobs": 3,
+   "jobs": 2,
    "error": null
   },
   "Notion": {
@@ -2398,7 +2398,7 @@
   },
   "Nourish": {
    "type": "greenhouse",
-   "jobs": 79,
+   "jobs": 77,
    "error": null
   },
   "Nous Research": {
@@ -2443,7 +2443,7 @@
   },
   "Odeko": {
    "type": "greenhouse",
-   "jobs": 32,
+   "jobs": 34,
    "error": null
   },
   "Odyssey": {
@@ -2468,7 +2468,7 @@
   },
   "Okta": {
    "type": "greenhouse",
-   "jobs": 312,
+   "jobs": 311,
    "error": null
   },
   "Olly": {
@@ -2488,7 +2488,7 @@
   },
   "One Medical": {
    "type": "greenhouse",
-   "jobs": 281,
+   "jobs": 285,
    "error": null
   },
   "OneSchema": {
@@ -2498,7 +2498,7 @@
   },
   "Ooma": {
    "type": "greenhouse",
-   "jobs": 11,
+   "jobs": 12,
    "error": null
   },
   "OpenAI": {
@@ -2513,7 +2513,7 @@
   },
   "OpenGov": {
    "type": "ashby",
-   "jobs": 68,
+   "jobs": 69,
    "error": null
   },
   "OpenRouter": {
@@ -2593,7 +2593,7 @@
   },
   "Palo Alto Networks": {
    "type": "talentbrew",
-   "jobs": 1167,
+   "jobs": 1168,
    "error": null
   },
   "Panasonic North America": {
@@ -2638,7 +2638,7 @@
   },
   "Pearl Health": {
    "type": "ashby",
-   "jobs": 7,
+   "jobs": 8,
    "error": null
   },
   "Pelago": {
@@ -2658,7 +2658,7 @@
   },
   "PermitFlow": {
    "type": "ashby",
-   "jobs": 25,
+   "jobs": 23,
    "error": null
   },
   "Perplexity": {
@@ -2728,7 +2728,7 @@
   },
   "Planet Labs": {
    "type": "greenhouse",
-   "jobs": 122,
+   "jobs": 121,
    "error": null
   },
   "PlanetScale": {
@@ -2778,7 +2778,7 @@
   },
   "Postscript": {
    "type": "greenhouse",
-   "jobs": 6,
+   "jobs": 5,
    "error": null
   },
   "Preference Model": {
@@ -2908,7 +2908,7 @@
   },
   "Radiant (nuclear)": {
    "type": "ashby",
-   "jobs": 128,
+   "jobs": 129,
    "error": null
   },
   "Rally": {
@@ -2958,7 +2958,7 @@
   },
   "Reddit": {
    "type": "greenhouse",
-   "jobs": 170,
+   "jobs": 169,
    "error": null
   },
   "Redis": {
@@ -2978,7 +2978,7 @@
   },
   "Renesas": {
    "type": "smartrecruiters",
-   "jobs": 72,
+   "jobs": 69,
    "error": null
   },
   "Replit": {
@@ -3053,12 +3053,12 @@
   },
   "Robinhood": {
    "type": "greenhouse",
-   "jobs": 218,
+   "jobs": 217,
    "error": null
   },
   "Roblox": {
    "type": "greenhouse",
-   "jobs": 254,
+   "jobs": 253,
    "error": null
   },
   "Roboflow": {
@@ -3068,7 +3068,7 @@
   },
   "Rocket Lab": {
    "type": "greenhouse",
-   "jobs": 583,
+   "jobs": 585,
    "error": null
   },
   "Rocket Lawyer": {
@@ -3113,7 +3113,7 @@
   },
   "SafeBreach": {
    "type": "greenhouse",
-   "jobs": 13,
+   "jobs": 11,
    "error": null
   },
   "SafetyKit": {
@@ -3128,7 +3128,7 @@
   },
   "Salesforce": {
    "type": "workday",
-   "jobs": 9,
+   "jobs": 10,
    "error": null
   },
   "Salient": {
@@ -3143,7 +3143,7 @@
   },
   "Samsara": {
    "type": "greenhouse",
-   "jobs": 321,
+   "jobs": 320,
    "error": null
   },
   "Samsung Research America": {
@@ -3163,7 +3163,7 @@
   },
   "Sardine": {
    "type": "ashby",
-   "jobs": 36,
+   "jobs": 34,
    "error": null
   },
   "Saronic": {
@@ -3188,7 +3188,7 @@
   },
   "Schonfeld": {
    "type": "greenhouse",
-   "jobs": 62,
+   "jobs": 64,
    "error": null
   },
   "SentiLink": {
@@ -3213,7 +3213,7 @@
   },
   "Sesame": {
    "type": "ashby",
-   "jobs": 19,
+   "jobs": 18,
    "error": null
   },
   "Setpoint": {
@@ -3228,7 +3228,7 @@
   },
   "Shield AI": {
    "type": "ashby",
-   "jobs": 727,
+   "jobs": 731,
    "error": null
   },
   "Short Story": {
@@ -3263,7 +3263,7 @@
   },
   "SimplifyJobs (new grad list)": {
    "type": "simplify",
-   "jobs": 3419,
+   "jobs": 3421,
    "error": null
   },
   "SimplyInsured": {
@@ -3328,12 +3328,12 @@
   },
   "Snowflake": {
    "type": "ashby",
-   "jobs": 396,
+   "jobs": 392,
    "error": null
   },
   "SoFi": {
    "type": "greenhouse",
-   "jobs": 70,
+   "jobs": 72,
    "error": null
   },
   "Socket": {
@@ -3358,7 +3358,7 @@
   },
   "SonicWall": {
    "type": "greenhouse",
-   "jobs": 43,
+   "jobs": 44,
    "error": null
   },
   "Sony Interactive (PlayStation)": {
@@ -3373,7 +3373,7 @@
   },
   "SpaceX / xAI": {
    "type": "greenhouse",
-   "jobs": 3616,
+   "jobs": 3623,
    "error": null
   },
   "Spacial AI": {
@@ -3438,7 +3438,7 @@
   },
   "Starburst": {
    "type": "greenhouse",
-   "jobs": 29,
+   "jobs": 28,
    "error": null
   },
   "Stepful": {
@@ -3493,7 +3493,7 @@
   },
   "Surge AI": {
    "type": "ashby",
-   "jobs": 35,
+   "jobs": 34,
    "error": null
   },
   "SurveyMonkey": {
@@ -3523,7 +3523,7 @@
   },
   "T-Mobile": {
    "type": "workday",
-   "jobs": 4,
+   "jobs": 20,
    "error": null
   },
   "TENEX.AI": {
@@ -3563,7 +3563,7 @@
   },
   "Tekion": {
    "type": "ashby",
-   "jobs": 45,
+   "jobs": 43,
    "error": null
   },
   "Tempo": {
@@ -3843,7 +3843,7 @@
   },
   "Visa": {
    "type": "workday",
-   "jobs": 1,
+   "jobs": 5,
    "error": null
   },
   "Vitalize": {
@@ -3883,7 +3883,7 @@
   },
   "Waymo": {
    "type": "greenhouse",
-   "jobs": 302,
+   "jobs": 300,
    "error": null
   },
   "Wealthfront": {
@@ -3903,7 +3903,7 @@
   },
   "Wells Fargo": {
    "type": "workday",
-   "jobs": 12,
+   "jobs": 60,
    "error": null
   },
   "Wingspan": {
@@ -3933,7 +3933,7 @@
   },
   "Workday": {
    "type": "workday",
-   "jobs": 3,
+   "jobs": 5,
    "error": null
   },
   "World Labs": {
@@ -3948,7 +3948,7 @@
   },
   "Wrike": {
    "type": "greenhouse",
-   "jobs": 59,
+   "jobs": 60,
    "error": null
   },
   "Yelp": {
@@ -3973,7 +3973,7 @@
   },
   "Zillow": {
    "type": "workday",
-   "jobs": 1,
+   "jobs": 3,
    "error": null
   },
   "Zimperium": {
@@ -3983,12 +3983,12 @@
   },
   "Zip": {
    "type": "ashby",
-   "jobs": 112,
+   "jobs": 111,
    "error": null
   },
   "Zipline": {
    "type": "greenhouse",
-   "jobs": 250,
+   "jobs": 251,
    "error": null
   },
   "ZoomInfo": {
@@ -4003,7 +4003,7 @@
   },
   "Zscaler": {
    "type": "greenhouse",
-   "jobs": 315,
+   "jobs": 311,
    "error": null
   },
   "Zuora": {
@@ -4028,12 +4028,12 @@
   },
   "doola": {
    "type": "lever",
-   "jobs": 5,
+   "jobs": 6,
    "error": null
   },
   "eBay": {
    "type": "workday",
-   "jobs": 2,
+   "jobs": 3,
    "error": null
   },
   "fal": {
