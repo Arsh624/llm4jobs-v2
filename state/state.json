@@ -111298,7 +111298,7 @@
 "AMD": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 35,
+"streak": 36,
 "typical": 100
 },
 "Abacum": {
@@ -111324,7 +111324,7 @@
 "Accenture": {
 "alerted": false,
 "streak": 0,
-"typical": 36
+"typical": 16
 },
 "Accord": {
 "alerted": false,
@@ -111644,7 +111644,7 @@
 "Astera Labs": {
 "alerted": false,
 "streak": 0,
-"typical": 47
+"typical": 48
 },
 "Astranis": {
 "alerted": false,
@@ -111819,7 +111819,7 @@
 "Booking.com": {
 "alerted": true,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
-"streak": 35,
+"streak": 36,
 "typical": 100
 },
 "Bosch": {
@@ -112130,7 +112130,7 @@
 "Context": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 38,
+"streak": 39,
 "typical": 3
 },
 "Conversica": {
@@ -112161,7 +112161,7 @@
 "Coursera": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 35,
+"streak": 36,
 "typical": 44
 },
 "Creatify Lab": {
@@ -112287,7 +112287,7 @@
 "DocuSign": {
 "alerted": true,
 "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"streak": 35,
+"streak": 36,
 "typical": 100
 },
 "Dodo": {
@@ -112583,7 +112583,7 @@
 "Formation Bio": {
 "alerted": true,
 "reason": "returned 0 jobs (usually ~24)",
-"streak": 35,
+"streak": 36,
 "typical": 24
 },
 "Fortinet": {
@@ -112648,7 +112648,8 @@
 },
 "Genentech": {
 "alerted": false,
-"streak": 0,
+"reason": "HTTPError: HTTP Error 429: Too Many Requests",
+"streak": 1,
 "typical": 12
 },
 "General Proximity": {
@@ -112674,7 +112675,7 @@
 "Gillig": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 35,
+"streak": 36,
 "typical": 6
 },
 "Gimlet Labs": {
@@ -113105,7 +113106,7 @@
 "Keysight": {
 "alerted": true,
 "reason": "URLError: <urlopen error timed out>",
-"streak": 35,
+"streak": 36,
 "typical": 100
 },
 "Kikoff": {
@@ -113336,7 +113337,7 @@
 "Magic Patterns": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 9,
+"streak": 10,
 "typical": 7
 },
 "Mariana Minerals": {
@@ -113562,7 +113563,7 @@
 "NTT DATA": {
 "alerted": false,
 "streak": 0,
-"typical": 42
+"typical": 40
 },
 "NVIDIA": {
 "alerted": false,
@@ -113872,13 +113873,13 @@
 "Panasonic North America": {
 "alerted": true,
 "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-"streak": 35,
+"streak": 36,
 "typical": 100
 },
 "PandaDoc": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 404: Not Found",
-"streak": 9,
+"streak": 10,
 "typical": 14
 },
 "Parallel Bio": {
@@ -114324,7 +114325,7 @@
 "Rivian": {
 "alerted": true,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
-"streak": 35,
+"streak": 36,
 "typical": 100
 },
 "Robinhood": {
@@ -117213,6 +117214,7 @@
 "ashby:astera:961e401e-a633-408c-85d2-af9cdf529d6a": "2026-10-26",
 "ashby:astera:98f94182-e1c2-4fd8-9a3a-aa8a54a4e2ae": "2026-12-12",
 "ashby:astera:9d738ba6-a9bf-469a-993b-df33f56f0a73": "2026-12-03",
+"ashby:astera:a05e20b3-d506-4b4c-9909-081aa65b9e1c": "2027-01-01",
 "ashby:astera:b5272d53-8833-4840-8b8b-eb13c858b6ea": "2026-10-20",
 "ashby:astera:c3ebd007-cf6c-4c2c-9618-9365d71ca5e9": "2026-10-26",
 "ashby:astera:c9759b92-da67-497d-8da7-22c7986770b1": "2026-12-12",
@@ -157991,6 +157993,7 @@
 "simplify:0e49c0d2-980b-4b17-b93a-beee19cec818": "2026-12-03",
 "simplify:0e5bab81-2a1e-4d4d-8960-3f6bbb527ab9": "2026-11-18",
 "simplify:0e727a56-e0b0-44e1-a7a0-82895a0122cc": "2026-11-28",
+"simplify:0e85fffa-a0d7-4f9f-a5bd-1414b09814be": "2027-01-01",
 "simplify:0e9101fd-5e85-4911-b076-604e6c2fc6ef": "2026-10-31",
 "simplify:0e961056-83ab-48ac-b418-5d457f9c4031": "2026-11-20",
 "simplify:0ec07291-13ab-4c54-9e72-6cd5860c6f55": "2026-12-12",
